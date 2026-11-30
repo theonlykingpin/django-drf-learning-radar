@@ -4,8 +4,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-11-29 14:15 UTC  
-**Unique resources:** 225
+**Last updated:** 2026-11-30 16:54 UTC  
+**Unique resources:** 228
 
 ## Start here
 
@@ -186,17 +186,19 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2025-05-06</sub>
 - [LearnDjango - Django for APIs (5th Edition) - Buttondown](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUh6YjVPcDBpUDZaTUJvbjkzQ3ZvX3VFbUpTRWNoa2l6TTJqdTNsWTFiVVk0QVN2S2NzUDlYZ2R1dHlaSU94cVF5RVN4cGduOVI0a19rSHkwcEJlX2djNFh0TWFOUG5sRlNzUkFKejBHRWFzMTRFeVVQSUI3Qk9QX3pTVUFSSmlfeDQ4?oc=5) — LearnDjango - Django for APIs (5th Edition) Buttondown  
   <sub>Source: Google News search: Django REST framework course training · Discovered: 2025-03-06</sub>
+- [Django first steps for the total beginners: a quick tutorial - Towards Data Science](https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzQxRXpod0xfakxfdGk3Vjdud3hwdkx2cDIyY2tpc3ZVdmg0Zkxad0pFNXFtbTRVTzRHTmJYcFRrZFRPaGFwNkJUdWN3U3FqQ2xjczhFeUN1N09BeElsM0NTYUZuT0tkUUJxc3NFN1E2WGc5dmxuYzVYQ29FMUZYeXVHd0xPcWw4VEhtMEhkU1M2Nnp5WWlzUm03WWRaTVJNMmY1UTJocw?oc=5) — Django first steps for the total beginners: a quick tutorial Towards Data Science  
+  <sub>Source: Google News search: Django tutorial advanced · Discovered: 2025-02-04</sub>
 - [Create a Fullstack and Responsive Todo List Web Application With Django and React - YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRmlQZDkyUmRhQ2xvVmpGc2xkZ3B0dEdoMkhnSHQ0RWdxMk5VeGUza3ZQcWwycmRjTENxVmwzclYtd0E2aVlRQktIcTVyYmFBZkxfN1dGbDdmMmVf?oc=5) — Create a Fullstack and Responsive Todo List Web Application With Django and React YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2024-03-25</sub>
 - [Understanding Signals in Django - SitePoint](https://news.google.com/rss/articles/CBMiakFVX3lxTE12SDRucld3Tm1CZW5HU0I2S2pQV0Fycm5DNWNrN2xjWDNENk1GYTVLV0cxOG1OaW5jS1ZtZHkzcGowNjh4eEdJaFJCR1MyaE9KSWctVjB3ZzFoOVpGdXVxb2FtT0thWjhaSEE?oc=5) — Understanding Signals in Django SitePoint  
   <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2024-01-30</sub>
 - [DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IWS05M2c3cWNBOGtBYW9zNWs5d29CdUJ1VWJqVzU4WUFZMVhYTlhPSm9PV2hyQ2huRnlLYW1DSnFsU1MxMnNhSDFn?oc=5) — DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOHNqWnpsdU1TcTZaYXZrdFhCMU5oSkRkZzRMdmdXNUlsbm5Ra2RKQmJlQzRaYnRJc0p0NVV0dkl4cmVoXzV4aGNfQQ?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
+- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
 - [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQk1aMjVpdWNBTGVuZlZoZUc3c0hNZkx3bkE3eWYzaWpDMEMxcERUMWt4dDlXTTgxVW5RdUtzdm1KWU9sVTVfNDczbw?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
+- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOHNqWnpsdU1TcTZaYXZrdFhCMU5oSkRkZzRMdmdXNUlsbm5Ra2RKQmJlQzRaYnRJc0p0NVV0dkl4cmVoXzV4aGNfQQ?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
 - [DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kSUM1cDk5QVRTaEVOT2NlS0ZTOFczRnJnZkgtZkJvaEJNWWc4dHBzWTJ1ZzhYZVN6SFJNTXVXODRCOGFQVDloUWlB?oc=5) — DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
@@ -323,6 +325,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Generating Python Tests With AI: A Suite You Can Trust](https://realpython.com/ai-python-test-generation) — Generating Python tests with AI can retrofit an untested project. Build a reviewed pytest suite, measure branch coverage, and check it with mutmut.  
+  <sub>Source: Real Python · Discovered: 2026-11-30</sub>
+- [Quiz: Generating Python Tests With AI: A Suite You Can Trust](https://realpython.com/quizzes/ai-python-test-generation) — Check how well you can generate Python tests with AI, from behavior tables and branch coverage to mutation testing with mutmut.  
+  <sub>Source: Real Python · Discovered: 2026-11-30</sub>
 - [Quiz: What Are Python Wheels and Why Should You Care?](https://realpython.com/quizzes/python-wheels) — Test your understanding of Python wheels, how they compare to source distributions, and how to build portable wheels for your own packages.  
   <sub>Source: Real Python · Discovered: 2026-11-29</sub>
 - [Quiz: What Are Python Asterisk and Slash Special Parameters For?](https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters) — Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.  
