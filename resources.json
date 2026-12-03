@@ -1,5 +1,13 @@
 [
   {
+    "title": "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases",
+    "source": "Django Blog",
+    "category": "API Security \u0026 Authentication",
+    "discovered": "2026-12-02T13:00:00Z",
+    "description": "In accordance with our security release policy , the Django team is issuing releases for Django 6.1.4 , Django 6.0.11 , and Django 5.2.20 . These releases address the security issues detailed below. We encourage all users of Django to upgr…"
+  },
+  {
     "title": "Django security releases issued: 6.1.3, 6.0.10, and 5.2.19",
     "url": "https://www.djangoproject.com/weblog/2026/nov/03/security-releases",
     "source": "Django Blog",
@@ -422,6 +430,38 @@
     "category": "Official Documentation",
     "discovered": "2026-10-30T05:42:46.45323262Z",
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
+  },
+  {
+    "title": "Amazon Ergo Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-amazon-ergo",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-02T14:00:00Z",
+    "description": "Explore Amazon Ergo's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "GLM 5.4 Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-glm-5-4",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-02T14:00:00Z",
+    "description": "Explore GLM 5.4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop",
+    "url": "https://realpython.com/quizzes/agentic-loop",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-02T12:00:00Z",
+    "description": "Test your understanding of how an AI agent works in Python, from the harness and conversation context to tool calls and the agentic loop."
+  },
+  {
+    "title": "Python Microservices With gRPC",
+    "url": "https://realpython.com/python-microservices-grpc",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-01T14:00:00Z",
+    "description": "Learn to build robust, developer-friendly Python microservices with gRPC and Kubernetes, then add interceptors, integration tests, and TLS."
   },
   {
     "title": "Step 5 Draws a Python Reading a Book",
@@ -1760,6 +1800,14 @@
     "description": "Understanding Signals in Django SitePoint"
   },
   {
+    "title": "Django for Data Scientists - An Introduction to Django and Django's ORM - Towards Data Science",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUxLaVdPZVNSUmFqeXRJb3pOY05tTEx2QncwV0Z4MGg1RUJldkRfbG9XRlFXRC1WWWlkMkI0eWlGMktqNjRQNlI1OXdOQ1h1c2hPdUYyUkpNWUZ1a0ZNa0pDWTcyLWxkNTJIRlVxZ0QzemJqWmcyRGY4eHNkVWFUa0RWR3hVXzkyLS1hWWhoWGZsUDdoaG5IUVJHbjVpSlpjanNrUUVuYThNSDc4S2Q5bG9QQzhpUHc?oc=5",
+    "source": "Google News search: Django tutorial advanced",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2021-02-07T08:00:00Z",
+    "description": "Django for Data Scientists - An Introduction to Django and Django's ORM Towards Data Science"
+  },
+  {
     "title": "DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor - YouTube",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IWS05M2c3cWNBOGtBYW9zNWs5d29CdUJ1VWJqVzU4WUFZMVhYTlhPSm9PV2hyQ2huRnlLYW1DSnFsU1MxMnNhSDFn?oc=5",
     "source": "Google News search: Django REST framework YouTube",
@@ -1817,7 +1865,7 @@
   },
   {
     "title": "DjangoCon 2014- Digging Into Django's Migrations - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XLVFTQWs0Tm5BTkNyQ29tcDRTbXdCM0RsMm5DMjhWdy14UC1SbHplNnpzMlBqTmxoZDhIN0pmLWhhZmdKZGIteTd3Yw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFclpUdXFSSl9FM180TFFQNXhXZE1pa1hhMGFtSWw4dnVhYjdrQ3RTNkN5SzdSMXVRdmRRcHcxWVRaNnlxdHRmZXFR?oc=5",
     "source": "Google News search: Django REST framework YouTube",
     "category": "Tutorials \u0026 Articles",
     "discovered": "2014-09-16T07:00:00Z",
@@ -1825,7 +1873,7 @@
   },
   {
     "title": "DjangoCon 2014- Digging Into Django's Migrations - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFclpUdXFSSl9FM180TFFQNXhXZE1pa1hhMGFtSWw4dnVhYjdrQ3RTNkN5SzdSMXVRdmRRcHcxWVRaNnlxdHRmZXFR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XLVFTQWs0Tm5BTkNyQ29tcDRTbXdCM0RsMm5DMjhWdy14UC1SbHplNnpzMlBqTmxoZDhIN0pmLWhhZmdKZGIteTd3Yw?oc=5",
     "source": "Google News search: Django REST framework YouTube",
     "category": "Tutorials \u0026 Articles",
     "discovered": "2014-09-16T07:00:00Z",

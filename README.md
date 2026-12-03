@@ -4,8 +4,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-01 23:53 UTC  
-**Unique resources:** 232
+**Last updated:** 2026-12-03 05:00 UTC  
+**Unique resources:** 238
 
 ## Start here
 
@@ -194,6 +194,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2024-03-25</sub>
 - [Understanding Signals in Django - SitePoint](https://news.google.com/rss/articles/CBMiakFVX3lxTE12SDRucld3Tm1CZW5HU0I2S2pQV0Fycm5DNWNrN2xjWDNENk1GYTVLV0cxOG1OaW5jS1ZtZHkzcGowNjh4eEdJaFJCR1MyaE9KSWctVjB3ZzFoOVpGdXVxb2FtT0thWjhaSEE?oc=5) — Understanding Signals in Django SitePoint  
   <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2024-01-30</sub>
+- [Django for Data Scientists - An Introduction to Django and Django's ORM - Towards Data Science](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUxLaVdPZVNSUmFqeXRJb3pOY05tTEx2QncwV0Z4MGg1RUJldkRfbG9XRlFXRC1WWWlkMkI0eWlGMktqNjRQNlI1OXdOQ1h1c2hPdUYyUkpNWUZ1a0ZNa0pDWTcyLWxkNTJIRlVxZ0QzemJqWmcyRGY4eHNkVWFUa0RWR3hVXzkyLS1hWWhoWGZsUDdoaG5IUVJHbjVpSlpjanNrUUVuYThNSDc4S2Q5bG9QQzhpUHc?oc=5) — Django for Data Scientists - An Introduction to Django and Django's ORM Towards Data Science  
+  <sub>Source: Google News search: Django tutorial advanced · Discovered: 2021-02-07</sub>
 - [DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IWS05M2c3cWNBOGtBYW9zNWs5d29CdUJ1VWJqVzU4WUFZMVhYTlhPSm9PV2hyQ2huRnlLYW1DSnFsU1MxMnNhSDFn?oc=5) — DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
 - [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQk1aMjVpdWNBTGVuZlZoZUc3c0hNZkx3bkE3eWYzaWpDMEMxcERUMWt4dDlXTTgxVW5RdUtzdm1KWU9sVTVfNDczbw?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
@@ -208,13 +210,15 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2016-11-16</sub>
 - [DjangoCon US 2016 - Building JSON APIS With Django / Pinax by Brian Rosner - YouTube](https://news.google.com/rss/articles/CBMiR0FVX3lxTE8taTVRMzdHVVRXYTZtckdDZGcwMExVODRKb0lPQTRMbG5Rcmx3a0s3c1NQWXBLWElBQ1J3TWl5ZllsRXBsTGY4?oc=5) — DjangoCon US 2016 - Building JSON APIS With Django / Pinax by Brian Rosner YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2016-08-12</sub>
-- [DjangoCon 2014- Digging Into Django's Migrations - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XLVFTQWs0Tm5BTkNyQ29tcDRTbXdCM0RsMm5DMjhWdy14UC1SbHplNnpzMlBqTmxoZDhIN0pmLWhhZmdKZGIteTd3Yw?oc=5) — DjangoCon 2014- Digging Into Django's Migrations YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2014-09-16</sub>
 - [DjangoCon 2014- Digging Into Django's Migrations - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFclpUdXFSSl9FM180TFFQNXhXZE1pa1hhMGFtSWw4dnVhYjdrQ3RTNkN5SzdSMXVRdmRRcHcxWVRaNnlxdHRmZXFR?oc=5) — DjangoCon 2014- Digging Into Django's Migrations YouTube  
+  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2014-09-16</sub>
+- [DjangoCon 2014- Digging Into Django's Migrations - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XLVFTQWs0Tm5BTkNyQ29tcDRTbXdCM0RsMm5DMjhWdy14UC1SbHplNnpzMlBqTmxoZDhIN0pmLWhhZmdKZGIteTd3Yw?oc=5) — DjangoCon 2014- Digging Into Django's Migrations YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2014-09-16</sub>
 
 ## API Security & Authentication
 
+- [Django security releases issued: 6.1.4, 6.0.11, and 5.2.20](https://www.djangoproject.com/weblog/2026/dec/02/security-releases) — In accordance with our security release policy , the Django team is issuing releases for Django 6.1.4 , Django 6.0.11 , and Django 5.2.20 . These releases address the security issues detailed below. We encourage all users of Django to upgr…  
+  <sub>Source: Django Blog · Discovered: 2026-12-02</sub>
 - [Django security releases issued: 6.1.3, 6.0.10, and 5.2.19](https://www.djangoproject.com/weblog/2026/nov/03/security-releases) — In accordance with our security release policy , the Django team is issuing releases for Django 6.1.3 , Django 6.0.10 , and Django 5.2.19 . These releases address the security issues detailed below. We encourage all users of Django to upgr…  
   <sub>Source: Django Blog · Discovered: 2026-11-03</sub>
 - [Django security documentation](https://docs.djangoproject.com/en/stable/topics/security) — Official guidance for common Django security concerns.  
@@ -329,6 +333,14 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Amazon Ergo Draws a Python Reading a Book](https://realpython.com/ai-benchmark-amazon-ergo) — Explore Amazon Ergo's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-02</sub>
+- [GLM 5.4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-glm-5-4) — Explore GLM 5.4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-02</sub>
+- [Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop](https://realpython.com/quizzes/agentic-loop) — Test your understanding of how an AI agent works in Python, from the harness and conversation context to tool calls and the agentic loop.  
+  <sub>Source: Real Python · Discovered: 2026-12-02</sub>
+- [Python Microservices With gRPC](https://realpython.com/python-microservices-grpc) — Learn to build robust, developer-friendly Python microservices with gRPC and Kubernetes, then add interceptors, integration tests, and TLS.  
+  <sub>Source: Real Python · Discovered: 2026-12-01</sub>
 - [Step 5 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-step-5) — Explore Step 5's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
   <sub>Source: Real Python · Discovered: 2026-12-01</sub>
 - [Quiz: Using Python for Data Analysis](https://realpython.com/quizzes/using-python-for-data-analysis) — Test your understanding of a Python data analysis workflow, from cleansing data with pandas to running a linear regression with scikit-learn.  
