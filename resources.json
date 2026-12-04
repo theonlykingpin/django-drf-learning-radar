@@ -432,6 +432,62 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Async Programming in Python: From Generators to asyncio",
+    "url": "https://realpython.com/python-async-features",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Learn how Python async programming works. Write async functions with async and await, and run slow I/O operations concurrently with asyncio."
+  },
+  {
+    "title": "Introducing RealJS: The Real Python Approach, Now for JavaScript",
+    "url": "https://realpython.com/introducing-realjs",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "RealJS, the JavaScript sibling of Real Python, is live. Here's why we built it, what it means for Real Python, and where Python developers can start."
+  },
+  {
+    "title": "Iterators and Iterables in Python: Run Efficient Iterations",
+    "url": "https://realpython.com/python-iterators-iterables",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Learn what Python iterators and iterables are, how they differ, and how to write your own to make your data processing more efficient."
+  },
+  {
+    "title": "Natural Language Processing With spaCy in Python",
+    "url": "https://realpython.com/natural-language-processing-spacy-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Use spaCy for natural language processing in Python. Learn tokenization, lemmatization, part-of-speech tagging, and named-entity recognition."
+  },
+  {
+    "title": "Python Constants: Improve Your Code's Maintainability",
+    "url": "https://realpython.com/python-constants",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "In this tutorial, you'll learn how to properly define constants in Python. By coding a bunch of practical example, you'll also learn how Python constants can improve your code's readability, reusability, and maintainability."
+  },
+  {
+    "title": "Python's min() and max(): Find Smallest and Largest Values",
+    "url": "https://realpython.com/python-min-and-max",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Use Python's max() and min() to find the largest and smallest values, customize comparisons with a key function, and handle empty iterables."
+  },
+  {
+    "title": "What You Need to Know to Manage Users in Django Admin",
+    "url": "https://realpython.com/manage-users-in-django-admin",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Learn how to manage users in Django admin safely. Protect your Python web app from permission escalation and keep user permissions tidy with groups."
+  },
+  {
     "title": "Amazon Ergo Draws a Python Reading a Book",
     "url": "https://realpython.com/ai-benchmark-amazon-ergo",
     "source": "Real Python",
@@ -1168,6 +1224,22 @@
     "description": "Why do AI systems silently fail? How can you set up a system that produces results while also reviewing and validating the work? This week on the show, Calvin Hendryx-Parker returns to discuss his recent talk \"Orchestrate Agentic AI: Conte…"
   },
   {
+    "title": "Quiz: Python itertools By Example",
+    "url": "https://realpython.com/quizzes/python-itertools",
+    "source": "Real Python",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-03T12:00:00Z",
+    "description": "Test your understanding of Python's itertools module by working with batched(), combinations(), accumulate(), groupby(), and other iterator tools."
+  },
+  {
+    "title": "GSoC 2027 with Django: Call for Mentors and Projects",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects",
+    "source": "Django Blog",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-03T06:00:00Z",
+    "description": "Google Summer of Code (GSoC) has benefited Django in many ways over the years. It has brought us new contributors, shipped features, and strengthened the community around the framework and its ecosystem. We're looking for mentors and proje…"
+  },
+  {
     "title": "Welcome Our Executive Director",
     "url": "https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director",
     "source": "Django Blog",
@@ -1406,6 +1478,30 @@
     "category": "Testing \u0026 Quality",
     "discovered": "2026-09-16T07:00:00Z",
     "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
+  },
+  {
+    "title": "How to Iterate Through a Dictionary in Python",
+    "url": "https://realpython.com/iterate-through-dictionary-python",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Learn how to iterate through a dictionary in Python with .items(), .keys(), and .values(), plus comprehensions, sorting, and built-in functions."
+  },
+  {
+    "title": "Python sleep(): How to Add Time Delays to Your Code",
+    "url": "https://realpython.com/python-sleep",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Learn how to use Python's sleep() function to add time delays and pause your code with time.sleep(), decorators, threads, and asyncio."
+  },
+  {
+    "title": "Your Guide to the Python print() Function",
+    "url": "https://realpython.com/python-print",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-03T14:00:00Z",
+    "description": "Learn how Python's print() function works, avoid common pitfalls, and explore powerful alternatives and hidden features that can improve your code."
   },
   {
     "title": "K-Means Clustering in Python: A Practical Guide",
@@ -1825,7 +1921,7 @@
   },
   {
     "title": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOHNqWnpsdU1TcTZaYXZrdFhCMU5oSkRkZzRMdmdXNUlsbm5Ra2RKQmJlQzRaYnRJc0p0NVV0dkl4cmVoXzV4aGNfQQ?oc=5",
     "source": "Google News search: Django REST framework YouTube",
     "category": "Tutorials \u0026 Articles",
     "discovered": "2019-10-18T07:00:00Z",
@@ -1833,7 +1929,7 @@
   },
   {
     "title": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOHNqWnpsdU1TcTZaYXZrdFhCMU5oSkRkZzRMdmdXNUlsbm5Ra2RKQmJlQzRaYnRJc0p0NVV0dkl4cmVoXzV4aGNfQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5",
     "source": "Google News search: Django REST framework YouTube",
     "category": "Tutorials \u0026 Articles",
     "discovered": "2019-10-18T07:00:00Z",

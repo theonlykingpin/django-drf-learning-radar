@@ -4,8 +4,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-03 05:00 UTC  
-**Unique resources:** 238
+**Last updated:** 2026-12-04 05:57 UTC  
+**Unique resources:** 250
 
 ## Start here
 
@@ -96,6 +96,12 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Tutorials & Articles
 
+- [How to Iterate Through a Dictionary in Python](https://realpython.com/iterate-through-dictionary-python) — Learn how to iterate through a dictionary in Python with .items(), .keys(), and .values(), plus comprehensions, sorting, and built-in functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [Python sleep(): How to Add Time Delays to Your Code](https://realpython.com/python-sleep) — Learn how to use Python's sleep() function to add time delays and pause your code with time.sleep(), decorators, threads, and asyncio.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [Your Guide to the Python print() Function](https://realpython.com/python-print) — Learn how Python's print() function works, avoid common pitfalls, and explore powerful alternatives and hidden features that can improve your code.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
 - [K-Means Clustering in Python: A Practical Guide](https://realpython.com/k-means-clustering-python) — Learn how to perform k-means clustering in Python with scikit-learn, choose the right number of clusters, and build an end-to-end clustering pipeline.  
   <sub>Source: Real Python · Discovered: 2026-11-24</sub>
 - [LangChain Tutorial: From Prompts to RAG and AI Agents](https://realpython.com/langchain-tutorial) — Learn LangChain in Python step by step. This hands-on LangChain tutorial covers chat models, prompt templates, LCEL chains, RAG, and tool-calling agents.  
@@ -200,9 +206,9 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
 - [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQk1aMjVpdWNBTGVuZlZoZUc3c0hNZkx3bkE3eWYzaWpDMEMxcERUMWt4dDlXTTgxVW5RdUtzdm1KWU9sVTVfNDczbw?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
 - [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOHNqWnpsdU1TcTZaYXZrdFhCMU5oSkRkZzRMdmdXNUlsbm5Ra2RKQmJlQzRaYnRJc0p0NVV0dkl4cmVoXzV4aGNfQQ?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
+  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
+- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
 - [DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kSUM1cDk5QVRTaEVOT2NlS0ZTOFczRnJnZkgtZkJvaEJNWWc4dHBzWTJ1ZzhYZVN6SFJNTXVXODRCOGFQVDloUWlB?oc=5) — DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
@@ -274,6 +280,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Projects & Examples
 
+- [Quiz: Python itertools By Example](https://realpython.com/quizzes/python-itertools) — Test your understanding of Python's itertools module by working with batched(), combinations(), accumulate(), groupby(), and other iterator tools.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [GSoC 2027 with Django: Call for Mentors and Projects](https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects) — Google Summer of Code (GSoC) has benefited Django in many ways over the years. It has brought us new contributors, shipped features, and strengthened the community around the framework and its ecosystem. We're looking for mentors and proje…  
+  <sub>Source: Django Blog · Discovered: 2026-12-03</sub>
 - [Welcome Our Executive Director](https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director) — We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director. Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the D…  
   <sub>Source: Django Blog · Discovered: 2026-12-01</sub>
 - [pandas Project: Make a Gradebook With Python & pandas](https://realpython.com/pandas-project-gradebook) — Build a pandas project that calculates class grades from several data sources. Load, merge, and save data, then plot summary statistics with pandas.  
@@ -333,6 +343,20 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Async Programming in Python: From Generators to asyncio](https://realpython.com/python-async-features) — Learn how Python async programming works. Write async functions with async and await, and run slow I/O operations concurrently with asyncio.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [Introducing RealJS: The Real Python Approach, Now for JavaScript](https://realpython.com/introducing-realjs) — RealJS, the JavaScript sibling of Real Python, is live. Here's why we built it, what it means for Real Python, and where Python developers can start.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [Iterators and Iterables in Python: Run Efficient Iterations](https://realpython.com/python-iterators-iterables) — Learn what Python iterators and iterables are, how they differ, and how to write your own to make your data processing more efficient.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [Natural Language Processing With spaCy in Python](https://realpython.com/natural-language-processing-spacy-python) — Use spaCy for natural language processing in Python. Learn tokenization, lemmatization, part-of-speech tagging, and named-entity recognition.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [Python Constants: Improve Your Code's Maintainability](https://realpython.com/python-constants) — In this tutorial, you'll learn how to properly define constants in Python. By coding a bunch of practical example, you'll also learn how Python constants can improve your code's readability, reusability, and maintainability.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [Python's min() and max(): Find Smallest and Largest Values](https://realpython.com/python-min-and-max) — Use Python's max() and min() to find the largest and smallest values, customize comparisons with a key function, and handle empty iterables.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [What You Need to Know to Manage Users in Django Admin](https://realpython.com/manage-users-in-django-admin) — Learn how to manage users in Django admin safely. Protect your Python web app from permission escalation and keep user permissions tidy with groups.  
+  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
 - [Amazon Ergo Draws a Python Reading a Book](https://realpython.com/ai-benchmark-amazon-ergo) — Explore Amazon Ergo's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
   <sub>Source: Real Python · Discovered: 2026-12-02</sub>
 - [GLM 5.4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-glm-5-4) — Explore GLM 5.4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
