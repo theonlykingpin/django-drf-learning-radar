@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-04 05:57 UTC  
+**Last updated:** 2026-12-05 14:21 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -21,15 +21,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
 - [Django REST Framework documentation](https://www.django-rest-framework.org) — Official API guide and tutorials for serializers, views, authentication, permissions, and more.  
   <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-
-## Videos
-
-- [Learn With Mentor AI: Getting More Out of Video Courses](https://realpython.com/learn-with-mentor-ai-video-courses) — Use Mentor AI while you watch Real Python video courses. Ask what the instructor just said, chase side questions, and quiz yourself before the next lesson.  
-  <sub>Source: Real Python · Discovered: 2026-11-05</sub>
-- [Quiz: Learn With Mentor AI: Getting More Out of Video Courses](https://realpython.com/quizzes/learn-with-mentor-ai-video-courses) — Check how you use Mentor AI with Real Python video courses, from asking what the instructor said to quizzing yourself after a lesson.  
-  <sub>Source: Real Python · Discovered: 2026-11-05</sub>
-- [Community Videos](https://realpython.com/courses/community-videos) — Watch Real Python's YouTube videos right here on the site, with the resources mentioned in each video and a full transcript.  
-  <sub>Source: Real Python · Discovered: 2026-09-30</sub>
 
 ## Courses & Training
 
@@ -96,6 +87,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Tutorials & Articles
 
+- [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python) — Read, write, and style Excel spreadsheets in Python with openpyxl, from extracting data and adding charts to converting workbooks with pandas.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [Get Started With FastAPI](https://realpython.com/get-started-with-fastapi) — FastAPI is the first choice when creating APIs in Python. Explore FastAPI code examples and get the most frequent questions about FastAPI answered.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
 - [How to Iterate Through a Dictionary in Python](https://realpython.com/iterate-through-dictionary-python) — Learn how to iterate through a dictionary in Python with .items(), .keys(), and .values(), plus comprehensions, sorting, and built-in functions.  
   <sub>Source: Real Python · Discovered: 2026-12-03</sub>
 - [Python sleep(): How to Add Time Delays to Your Code](https://realpython.com/python-sleep) — Learn how to use Python's sleep() function to add time delays and pause your code with time.sleep(), decorators, threads, and asyncio.  
@@ -196,30 +191,12 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework course training · Discovered: 2025-03-06</sub>
 - [Django first steps for the total beginners: a quick tutorial - Towards Data Science](https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzQxRXpod0xfakxfdGk3Vjdud3hwdkx2cDIyY2tpc3ZVdmg0Zkxad0pFNXFtbTRVTzRHTmJYcFRrZFRPaGFwNkJUdWN3U3FqQ2xjczhFeUN1N09BeElsM0NTYUZuT0tkUUJxc3NFN1E2WGc5dmxuYzVYQ29FMUZYeXVHd0xPcWw4VEhtMEhkU1M2Nnp5WWlzUm03WWRaTVJNMmY1UTJocw?oc=5) — Django first steps for the total beginners: a quick tutorial Towards Data Science  
   <sub>Source: Google News search: Django tutorial advanced · Discovered: 2025-02-04</sub>
+- [Highlights from the Django Developer Survey 2024 - InfoWorld](https://news.google.com/rss/articles/CBMimwFBVV95cUxOekFETVdJWGlKdHlFbUktaU1pd3FBY2VqLXRtQVFVZ3NMTmRaQUMzYWRBeDlMUnJscW9tRlNfbXYwSGhIellnZ0tWcmRVX2F6cGxaemVSU0RSbHJ4dFlQaFhtaUtqQTBXV1hHdW9UMW10eklNbC11Tm9xV0ZqbmhrMkdLZHk5OGRDX0Y2alJMUUJaUzkzWlF2NE13cw?oc=5) — Highlights from the Django Developer Survey 2024 InfoWorld  
+  <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2024-05-09</sub>
 - [Create a Fullstack and Responsive Todo List Web Application With Django and React - YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRmlQZDkyUmRhQ2xvVmpGc2xkZ3B0dEdoMkhnSHQ0RWdxMk5VeGUza3ZQcWwycmRjTENxVmwzclYtd0E2aVlRQktIcTVyYmFBZkxfN1dGbDdmMmVf?oc=5) — Create a Fullstack and Responsive Todo List Web Application With Django and React YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2024-03-25</sub>
 - [Understanding Signals in Django - SitePoint](https://news.google.com/rss/articles/CBMiakFVX3lxTE12SDRucld3Tm1CZW5HU0I2S2pQV0Fycm5DNWNrN2xjWDNENk1GYTVLV0cxOG1OaW5jS1ZtZHkzcGowNjh4eEdJaFJCR1MyaE9KSWctVjB3ZzFoOVpGdXVxb2FtT0thWjhaSEE?oc=5) — Understanding Signals in Django SitePoint  
   <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2024-01-30</sub>
-- [Django for Data Scientists - An Introduction to Django and Django's ORM - Towards Data Science](https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUxLaVdPZVNSUmFqeXRJb3pOY05tTEx2QncwV0Z4MGg1RUJldkRfbG9XRlFXRC1WWWlkMkI0eWlGMktqNjRQNlI1OXdOQ1h1c2hPdUYyUkpNWUZ1a0ZNa0pDWTcyLWxkNTJIRlVxZ0QzemJqWmcyRGY4eHNkVWFUa0RWR3hVXzkyLS1hWWhoWGZsUDdoaG5IUVJHbjVpSlpjanNrUUVuYThNSDc4S2Q5bG9QQzhpUHc?oc=5) — Django for Data Scientists - An Introduction to Django and Django's ORM Towards Data Science  
-  <sub>Source: Google News search: Django tutorial advanced · Discovered: 2021-02-07</sub>
-- [DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IWS05M2c3cWNBOGtBYW9zNWs5d29CdUJ1VWJqVzU4WUFZMVhYTlhPSm9PV2hyQ2huRnlLYW1DSnFsU1MxMnNhSDFn?oc=5) — DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQk1aMjVpdWNBTGVuZlZoZUc3c0hNZkx3bkE3eWYzaWpDMEMxcERUMWt4dDlXTTgxVW5RdUtzdm1KWU9sVTVfNDczbw?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOHNqWnpsdU1TcTZaYXZrdFhCMU5oSkRkZzRMdmdXNUlsbm5Ra2RKQmJlQzRaYnRJc0p0NVV0dkl4cmVoXzV4aGNfQQ?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5) — DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kSUM1cDk5QVRTaEVOT2NlS0ZTOFczRnJnZkgtZkJvaEJNWWc4dHBzWTJ1ZzhYZVN6SFJNTXVXODRCOGFQVDloUWlB?oc=5) — DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2019-10-18</sub>
-- [How to Define a Custom Django Model (Django Tutorial) | Part 11 - YouTube](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1yeEEzd3ZXNlptSDdmMURuSTI2clYwN2s4RDRBUGpiaHRVLVdwLUsyUlJrRmQwQzNpQVp3aEhTOEFremM?oc=5) — How to Define a Custom Django Model (Django Tutorial) | Part 11 YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2016-11-16</sub>
-- [DjangoCon US 2016 - Building JSON APIS With Django / Pinax by Brian Rosner - YouTube](https://news.google.com/rss/articles/CBMiR0FVX3lxTE8taTVRMzdHVVRXYTZtckdDZGcwMExVODRKb0lPQTRMbG5Rcmx3a0s3c1NQWXBLWElBQ1J3TWl5ZllsRXBsTGY4?oc=5) — DjangoCon US 2016 - Building JSON APIS With Django / Pinax by Brian Rosner YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2016-08-12</sub>
-- [DjangoCon 2014- Digging Into Django's Migrations - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFclpUdXFSSl9FM180TFFQNXhXZE1pa1hhMGFtSWw4dnVhYjdrQ3RTNkN5SzdSMXVRdmRRcHcxWVRaNnlxdHRmZXFR?oc=5) — DjangoCon 2014- Digging Into Django's Migrations YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2014-09-16</sub>
-- [DjangoCon 2014- Digging Into Django's Migrations - YouTube](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XLVFTQWs0Tm5BTkNyQ29tcDRTbXdCM0RsMm5DMjhWdy14UC1SbHplNnpzMlBqTmxoZDhIN0pmLWhhZmdKZGIteTd3Yw?oc=5) — DjangoCon 2014- Digging Into Django's Migrations YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2014-09-16</sub>
 
 ## API Security & Authentication
 
@@ -343,6 +320,26 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [MiniMax M4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-minimax-m4) — Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-05</sub>
+- [Quiz: Emacs: The Best Python Editor?](https://realpython.com/quizzes/emacs-the-best-python-editor) — Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor.  
+  <sub>Source: Real Python · Discovered: 2026-12-05</sub>
+- [Amazon Releases a Giant Coding AI That Anyone Can Download](https://realpython.com/ai-news-weekly-2026-12-04) — Real Python's weekly AI news for November 28–December 4, 2026, explained in plain language: Amazon's Open Coding AI, Qwen4 Goes Open, and Faster Code Checks.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [Implementing Interfaces in Python: ABCs and Protocols](https://realpython.com/python-interface) — Learn how to implement interfaces in Python using abstract base classes, Protocols, and duck typing, and enforce method contracts cleanly.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [Linked Lists in Python: An Introduction](https://realpython.com/linked-lists-python) — Learn what linked lists are in Python, when to use them for queues, stacks, and graphs, and how to implement your own or use collections.deque.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [Modern Web Automation With Python and Selenium](https://realpython.com/modern-web-automation-with-python-and-selenium) — Automate the browser with Python and Selenium: headless browsing, interacting with web elements, and the Page Object Model pattern.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [Python Scope and the LEGB Rule: Resolving Names in Your Code](https://realpython.com/python-scope-legb-rule) — Understanding Python's variable scope and the LEGB rule helps you avoid name collisions and unexpected behavior. Learn to manage scope and write better code.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [Working With JSON Data in Python](https://realpython.com/python-json) — Use the Python json module to convert, read, write, and validate JSON data for APIs, config files, and on-disk storage.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [Quiz: Build a Command-Line To-Do App With Python and Typer](https://realpython.com/quizzes/python-typer-cli) — Test your Typer skills by revisiting how to build and test a command-line to-do app in Python with commands, arguments, and options.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
+- [The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE](https://realpython.com/podcasts/rpp/321) — What tools can help a data scientist explore data, manage plots, and write Python code? This week on the show, Isabel Zimmerman, Senior Software Engineer at Posit, shares how Positron brings those tasks together in a single IDE.  
+  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
 - [Async Programming in Python: From Generators to asyncio](https://realpython.com/python-async-features) — Learn how Python async programming works. Write async functions with async and await, and run slow I/O operations concurrently with asyncio.  
   <sub>Source: Real Python · Discovered: 2026-12-03</sub>
 - [Introducing RealJS: The Real Python Approach, Now for JavaScript](https://realpython.com/introducing-realjs) — RealJS, the JavaScript sibling of Real Python, is live. Here's why we built it, what it means for Real Python, and where Python developers can start.  

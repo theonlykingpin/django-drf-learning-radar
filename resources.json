@@ -432,6 +432,86 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "MiniMax M4 Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-minimax-m4",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-05T14:00:00Z",
+    "description": "Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Quiz: Emacs: The Best Python Editor?",
+    "url": "https://realpython.com/quizzes/emacs-the-best-python-editor",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-05T12:00:00Z",
+    "description": "Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor."
+  },
+  {
+    "title": "Amazon Releases a Giant Coding AI That Anyone Can Download",
+    "url": "https://realpython.com/ai-news-weekly-2026-12-04",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "Real Python's weekly AI news for November 28–December 4, 2026, explained in plain language: Amazon's Open Coding AI, Qwen4 Goes Open, and Faster Code Checks."
+  },
+  {
+    "title": "Implementing Interfaces in Python: ABCs and Protocols",
+    "url": "https://realpython.com/python-interface",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "Learn how to implement interfaces in Python using abstract base classes, Protocols, and duck typing, and enforce method contracts cleanly."
+  },
+  {
+    "title": "Linked Lists in Python: An Introduction",
+    "url": "https://realpython.com/linked-lists-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "Learn what linked lists are in Python, when to use them for queues, stacks, and graphs, and how to implement your own or use collections.deque."
+  },
+  {
+    "title": "Modern Web Automation With Python and Selenium",
+    "url": "https://realpython.com/modern-web-automation-with-python-and-selenium",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "Automate the browser with Python and Selenium: headless browsing, interacting with web elements, and the Page Object Model pattern."
+  },
+  {
+    "title": "Python Scope and the LEGB Rule: Resolving Names in Your Code",
+    "url": "https://realpython.com/python-scope-legb-rule",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "Understanding Python's variable scope and the LEGB rule helps you avoid name collisions and unexpected behavior. Learn to manage scope and write better code."
+  },
+  {
+    "title": "Working With JSON Data in Python",
+    "url": "https://realpython.com/python-json",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "Use the Python json module to convert, read, write, and validate JSON data for APIs, config files, and on-disk storage."
+  },
+  {
+    "title": "Quiz: Build a Command-Line To-Do App With Python and Typer",
+    "url": "https://realpython.com/quizzes/python-typer-cli",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T12:00:00Z",
+    "description": "Test your Typer skills by revisiting how to build and test a command-line to-do app in Python with commands, arguments, and options."
+  },
+  {
+    "title": "The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE",
+    "url": "https://realpython.com/podcasts/rpp/321",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-04T12:00:00Z",
+    "description": "What tools can help a data scientist explore data, manage plots, and write Python code? This week on the show, Isabel Zimmerman, Senior Software Engineer at Posit, shares how Positron brings those tasks together in a single IDE."
+  },
+  {
     "title": "Async Programming in Python: From Generators to asyncio",
     "url": "https://realpython.com/python-async-features",
     "source": "Real Python",
@@ -1480,6 +1560,22 @@
     "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
   },
   {
+    "title": "A Guide to Excel Spreadsheets in Python With openpyxl",
+    "url": "https://realpython.com/openpyxl-excel-spreadsheets-python",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "Read, write, and style Excel spreadsheets in Python with openpyxl, from extracting data and adding charts to converting workbooks with pandas."
+  },
+  {
+    "title": "Get Started With FastAPI",
+    "url": "https://realpython.com/get-started-with-fastapi",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-04T14:00:00Z",
+    "description": "FastAPI is the first choice when creating APIs in Python. Explore FastAPI code examples and get the most frequent questions about FastAPI answered."
+  },
+  {
     "title": "How to Iterate Through a Dictionary in Python",
     "url": "https://realpython.com/iterate-through-dictionary-python",
     "source": "Real Python",
@@ -1880,6 +1976,14 @@
     "description": "Django first steps for the total beginners: a quick tutorial Towards Data Science"
   },
   {
+    "title": "Highlights from the Django Developer Survey 2024 - InfoWorld",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekFETVdJWGlKdHlFbUktaU1pd3FBY2VqLXRtQVFVZ3NMTmRaQUMzYWRBeDlMUnJscW9tRlNfbXYwSGhIellnZ0tWcmRVX2F6cGxaemVSU0RSbHJ4dFlQaFhtaUtqQTBXV1hHdW9UMW10eklNbC11Tm9xV0ZqbmhrMkdLZHk5OGRDX0Y2alJMUUJaUzkzWlF2NE13cw?oc=5",
+    "source": "Google News search: Django REST framework tutorial",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2024-05-09T07:00:00Z",
+    "description": "Highlights from the Django Developer Survey 2024 InfoWorld"
+  },
+  {
     "title": "Create a Fullstack and Responsive Todo List Web Application With Django and React - YouTube",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRmlQZDkyUmRhQ2xvVmpGc2xkZ3B0dEdoMkhnSHQ0RWdxMk5VeGUza3ZQcWwycmRjTENxVmwzclYtd0E2aVlRQktIcTVyYmFBZkxfN1dGbDdmMmVf?oc=5",
     "source": "Google News search: Django REST framework YouTube",
@@ -1894,109 +1998,5 @@
     "category": "Tutorials \u0026 Articles",
     "discovered": "2024-01-30T08:00:00Z",
     "description": "Understanding Signals in Django SitePoint"
-  },
-  {
-    "title": "Django for Data Scientists - An Introduction to Django and Django's ORM - Towards Data Science",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVUxLaVdPZVNSUmFqeXRJb3pOY05tTEx2QncwV0Z4MGg1RUJldkRfbG9XRlFXRC1WWWlkMkI0eWlGMktqNjRQNlI1OXdOQ1h1c2hPdUYyUkpNWUZ1a0ZNa0pDWTcyLWxkNTJIRlVxZ0QzemJqWmcyRGY4eHNkVWFUa0RWR3hVXzkyLS1hWWhoWGZsUDdoaG5IUVJHbjVpSlpjanNrUUVuYThNSDc4S2Q5bG9QQzhpUHc?oc=5",
-    "source": "Google News search: Django tutorial advanced",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2021-02-07T08:00:00Z",
-    "description": "Django for Data Scientists - An Introduction to Django and Django's ORM Towards Data Science"
-  },
-  {
-    "title": "DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1IWS05M2c3cWNBOGtBYW9zNWs5d29CdUJ1VWJqVzU4WUFZMVhYTlhPSm9PV2hyQ2huRnlLYW1DSnFsU1MxMnNhSDFn?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2019-10-18T07:00:00Z",
-    "description": "DjangoCon 2019 - Creating a containerized Django + React + PostgreSQL... by Dan Taylor YouTube"
-  },
-  {
-    "title": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xQk1aMjVpdWNBTGVuZlZoZUc3c0hNZkx3bkE3eWYzaWpDMEMxcERUMWt4dDlXTTgxVW5RdUtzdm1KWU9sVTVfNDczbw?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2019-10-18T07:00:00Z",
-    "description": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube"
-  },
-  {
-    "title": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zOHNqWnpsdU1TcTZaYXZrdFhCMU5oSkRkZzRMdmdXNUlsbm5Ra2RKQmJlQzRaYnRJc0p0NVV0dkl4cmVoXzV4aGNfQQ?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2019-10-18T07:00:00Z",
-    "description": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube"
-  },
-  {
-    "title": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pSERTS0dCdHZ2Q1A4dUxYWk80VkM0ZkNYNkNQOURTM25ReVBzLUFVY09rS3VEVmxTS1luOEJzWlpIckxDdzgtb1hn?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2019-10-18T07:00:00Z",
-    "description": "DjangoCon 2019 - Keynote: The Natural State of Computers by Amber Brown YouTube"
-  },
-  {
-    "title": "DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kSUM1cDk5QVRTaEVOT2NlS0ZTOFczRnJnZkgtZkJvaEJNWWc4dHBzWTJ1ZzhYZVN6SFJNTXVXODRCOGFQVDloUWlB?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2019-10-18T07:00:00Z",
-    "description": "DjangoCon 2019 - Orientation and Welcome by Kojo Idrissa YouTube"
-  },
-  {
-    "title": "How to Define a Custom Django Model (Django Tutorial) | Part 11 - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1yeEEzd3ZXNlptSDdmMURuSTI2clYwN2s4RDRBUGpiaHRVLVdwLUsyUlJrRmQwQzNpQVp3aEhTOEFremM?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2016-11-16T08:00:00Z",
-    "description": "How to Define a Custom Django Model (Django Tutorial) | Part 11 YouTube"
-  },
-  {
-    "title": "DjangoCon US 2016 - Building JSON APIS With Django / Pinax by Brian Rosner - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8taTVRMzdHVVRXYTZtckdDZGcwMExVODRKb0lPQTRMbG5Rcmx3a0s3c1NQWXBLWElBQ1J3TWl5ZllsRXBsTGY4?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2016-08-12T07:00:00Z",
-    "description": "DjangoCon US 2016 - Building JSON APIS With Django / Pinax by Brian Rosner YouTube"
-  },
-  {
-    "title": "DjangoCon 2014- Digging Into Django's Migrations - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBFclpUdXFSSl9FM180TFFQNXhXZE1pa1hhMGFtSWw4dnVhYjdrQ3RTNkN5SzdSMXVRdmRRcHcxWVRaNnlxdHRmZXFR?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2014-09-16T07:00:00Z",
-    "description": "DjangoCon 2014- Digging Into Django's Migrations YouTube"
-  },
-  {
-    "title": "DjangoCon 2014- Digging Into Django's Migrations - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XLVFTQWs0Tm5BTkNyQ29tcDRTbXdCM0RsMm5DMjhWdy14UC1SbHplNnpzMlBqTmxoZDhIN0pmLWhhZmdKZGIteTd3Yw?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2014-09-16T07:00:00Z",
-    "description": "DjangoCon 2014- Digging Into Django's Migrations YouTube"
-  },
-  {
-    "title": "Learn With Mentor AI: Getting More Out of Video Courses",
-    "url": "https://realpython.com/learn-with-mentor-ai-video-courses",
-    "source": "Real Python",
-    "category": "Videos",
-    "discovered": "2026-11-05T14:00:00Z",
-    "description": "Use Mentor AI while you watch Real Python video courses. Ask what the instructor just said, chase side questions, and quiz yourself before the next lesson."
-  },
-  {
-    "title": "Quiz: Learn With Mentor AI: Getting More Out of Video Courses",
-    "url": "https://realpython.com/quizzes/learn-with-mentor-ai-video-courses",
-    "source": "Real Python",
-    "category": "Videos",
-    "discovered": "2026-11-05T12:00:00Z",
-    "description": "Check how you use Mentor AI with Real Python video courses, from asking what the instructor said to quizzing yourself after a lesson."
-  },
-  {
-    "title": "Community Videos",
-    "url": "https://realpython.com/courses/community-videos",
-    "source": "Real Python",
-    "category": "Videos",
-    "discovered": "2026-09-30T14:00:00Z",
-    "description": "Watch Real Python's YouTube videos right here on the site, with the resources mentioned in each video and a full transcript."
   }
 ]
