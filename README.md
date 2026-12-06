@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-05 14:21 UTC  
+**Last updated:** 2026-12-06 14:25 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -87,6 +87,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Tutorials & Articles
 
+- [Common Python Data Structures (Guide)](https://realpython.com/python-data-structures) — Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
 - [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python) — Read, write, and style Excel spreadsheets in Python with openpyxl, from extracting data and adding charts to converting workbooks with pandas.  
   <sub>Source: Real Python · Discovered: 2026-12-04</sub>
 - [Get Started With FastAPI](https://realpython.com/get-started-with-fastapi) — FastAPI is the first choice when creating APIs in Python. Explore FastAPI code examples and get the most frequent questions about FastAPI answered.  
@@ -175,28 +177,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2026-07-26</sub>
 - [How to Build a Django-Unfold Admin Dashboard with Custom Models, Filters, Actions, and KPIs - MarkTechPost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaHFmU3FTUmRxTXVwSFU5TjZ0czdId0oxb3lfdjNGYTIzN1U3Y0ptVExld21VbXRWczhPNkdZS29ZaG12WDhsRE9QZmFrMWxBSFFVbUs4d1NiQTJQUVF1NW5ZNTZpajN1ampMcmxaSmhBMTAwTEJPQUdYWm9KSEdpaFQ0dk5xNXk1clZEZFVibkJ2bkJBTTRXUFItSDZMampoVEtZdUJyVlFYTmcxc1I0QzJscV9VaEJ0T0hVVEIyQVhPcGVQWS1nbdIByAFBVV95cUxQaHFmU3FTUmRxTXVwSFU5TjZ0czdId0oxb3lfdjNGYTIzN1U3Y0ptVExld21VbXRWczhPNkdZS29ZaG12WDhsRE9QZmFrMWxBSFFVbUs4d1NiQTJQUVF1NW5ZNTZpajN1ampMcmxaSmhBMTAwTEJPQUdYWm9KSEdpaFQ0dk5xNXk1clZEZFVibkJ2bkJBTTRXUFItSDZMampoVEtZdUJyVlFYTmcxc1I0QzJscV9VaEJ0T0hVVEIyQVhPcGVQWS1nbQ?oc=5) — How to Build a Django-Unfold Admin Dashboard with Custom Models, Filters, Actions, and KPIs MarkTechPost  
   <sub>Source: Google News search: Django tutorial advanced · Discovered: 2026-05-14</sub>
-- [Build a Django REST API in 30 Minutes \[2026\] - tech-insider.org](https://news.google.com/rss/articles/CBMifEFVX3lxTFB1bmJhcmNPU3JVM1RVUHJQRGtobnR3YTV2b2pzMEQyQ1ZRXzBpTmlGYmJ5RUVBUnA5RlNnNmlXeEpqR1VtNEFNX192SmkzbEp3WVI0MmUzWjJEY1RnZmNiMGN6MWNxTnBFaFM3ei1OYnluMng1cncxYTNYV1o?oc=5) — Build a Django REST API in 30 Minutes \[2026\] tech-insider.org  
-  <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2026-03-30</sub>
-- [Python Django Tutorial: The Best Guide on Django Framework - Simplilearn.com](https://news.google.com/rss/articles/CBMidkFVX3lxTE9rOUxCUURqbWhydHBKNTlLT3dZLUVKSzFQOE5qSkNHWG44YWFZMzQ1MnlyQXl0OUhnc05Md2R0Z2NTS2UtSDdkYjJFZUhtUjl5ZTVLVVVsUFZkc19DVXJQRUo1Z21mQlJ3MUxjYkpnY2JrSHpMWWc?oc=5) — Python Django Tutorial: The Best Guide on Django Framework Simplilearn.com  
-  <sub>Source: Google News search: Django tutorial advanced · Discovered: 2026-03-05</sub>
-- [Critical SQL Injection Vulnerability in Django (CVE-2025-64459) - Endor Labs](https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lERFo3UC1HSnZ0YUV0NW5GdVp1OHgxV2R2WTlvZ0F0ZXVGcUs1VUFqQW9MX2YxdXNNM21sMS1GUVhzUWl4ZERnT25OQk1PUTZBNVY0Zm1MYnB3d25uNzNtUHdOa0d2SFNFYWQ0OG0tOUU5LVBscGpWZk1RYjhZYkpMZ1dHT2NYVzFrM1NtVXZqZkMweUk5bA?oc=5) — Critical SQL Injection Vulnerability in Django (CVE-2025-64459) Endor Labs  
-  <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2025-11-06</sub>
-- [Building Machine Learning Application with Django - KDnuggets](https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkRKOW0xMEVDVFppN0FTWVRyeXJ1Tk9QZ1JLeHlPTi03V2ZHaGNSVmk2Q3MzemtqbFhpUjFFY3kxRVY2VXhiNGdSVmVjVm9Rbmt1WGZWbU9GcW9nMnpxQy01WHNGVVNMMVg5SmtoSEFtRXZXcjQ0X2c0NGs1Q2VQQQ?oc=5) — Building Machine Learning Application with Django KDnuggets  
-  <sub>Source: Google News search: Django REST framework course training · Discovered: 2025-09-26</sub>
-- [API Frameworks: Django REST vs FastAPI for 2025 Development - RESIDENT™ | A Luxury Lifestyle Magazine](https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3lKLWo0d0RIVXZTTlpITVAxRV92MUlyYVZPUWN4Q3RITF9sS0RZY2FmZUtKaVlHUWtGMFF4RFdxNmpYdUs0SXBIMkg0bEY1UndrOU1ySnZtMGk2ZWVna1Z1aU5QdldRM2tWeTZRbzZYQ0xibmg5MmNoa2QtTHVkSHZIajdIUQ?oc=5) — API Frameworks: Django REST vs FastAPI for 2025 Development RESIDENT™ | A Luxury Lifestyle Magazine  
-  <sub>Source: Google News search: Django REST framework testing deployment performance · Discovered: 2025-08-09</sub>
-- [Django vs Flask vs FastAPI: Which Python Web Framework Should You Choose in 2025? - Vocal](https://news.google.com/rss/articles/CBMipgFBVV95cUxNbno4REZWbzlBUE50RmJ0UXFJZmtEemtuSUh3cGs2bFJJNXdkWVJ3d0k2Q3MtZHBZdDh6aFN5WFFnMWd6X21GYnY3N0JrdEFiNDVuVzFPaXRfZWhEem56T25GTm1nTUxtbUU4ZEpMd1d2NnZPS3pQVkp1elk1WDFPbjc5bFh4Q0IzeXZ1Q1JNWTlUbGdscnhoMUk5S1ZFbC1nZ3N6R2hn?oc=5) — Django vs Flask vs FastAPI: Which Python Web Framework Should You Choose in 2025? Vocal  
-  <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2025-05-06</sub>
-- [LearnDjango - Django for APIs (5th Edition) - Buttondown](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUh6YjVPcDBpUDZaTUJvbjkzQ3ZvX3VFbUpTRWNoa2l6TTJqdTNsWTFiVVk0QVN2S2NzUDlYZ2R1dHlaSU94cVF5RVN4cGduOVI0a19rSHkwcEJlX2djNFh0TWFOUG5sRlNzUkFKejBHRWFzMTRFeVVQSUI3Qk9QX3pTVUFSSmlfeDQ4?oc=5) — LearnDjango - Django for APIs (5th Edition) Buttondown  
-  <sub>Source: Google News search: Django REST framework course training · Discovered: 2025-03-06</sub>
-- [Django first steps for the total beginners: a quick tutorial - Towards Data Science](https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzQxRXpod0xfakxfdGk3Vjdud3hwdkx2cDIyY2tpc3ZVdmg0Zkxad0pFNXFtbTRVTzRHTmJYcFRrZFRPaGFwNkJUdWN3U3FqQ2xjczhFeUN1N09BeElsM0NTYUZuT0tkUUJxc3NFN1E2WGc5dmxuYzVYQ29FMUZYeXVHd0xPcWw4VEhtMEhkU1M2Nnp5WWlzUm03WWRaTVJNMmY1UTJocw?oc=5) — Django first steps for the total beginners: a quick tutorial Towards Data Science  
-  <sub>Source: Google News search: Django tutorial advanced · Discovered: 2025-02-04</sub>
-- [Highlights from the Django Developer Survey 2024 - InfoWorld](https://news.google.com/rss/articles/CBMimwFBVV95cUxOekFETVdJWGlKdHlFbUktaU1pd3FBY2VqLXRtQVFVZ3NMTmRaQUMzYWRBeDlMUnJscW9tRlNfbXYwSGhIellnZ0tWcmRVX2F6cGxaemVSU0RSbHJ4dFlQaFhtaUtqQTBXV1hHdW9UMW10eklNbC11Tm9xV0ZqbmhrMkdLZHk5OGRDX0Y2alJMUUJaUzkzWlF2NE13cw?oc=5) — Highlights from the Django Developer Survey 2024 InfoWorld  
-  <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2024-05-09</sub>
-- [Create a Fullstack and Responsive Todo List Web Application With Django and React - YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRmlQZDkyUmRhQ2xvVmpGc2xkZ3B0dEdoMkhnSHQ0RWdxMk5VeGUza3ZQcWwycmRjTENxVmwzclYtd0E2aVlRQktIcTVyYmFBZkxfN1dGbDdmMmVf?oc=5) — Create a Fullstack and Responsive Todo List Web Application With Django and React YouTube  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2024-03-25</sub>
-- [Understanding Signals in Django - SitePoint](https://news.google.com/rss/articles/CBMiakFVX3lxTE12SDRucld3Tm1CZW5HU0I2S2pQV0Fycm5DNWNrN2xjWDNENk1GYTVLV0cxOG1OaW5jS1ZtZHkzcGowNjh4eEdJaFJCR1MyaE9KSWctVjB3ZzFoOVpGdXVxb2FtT0thWjhaSEE?oc=5) — Understanding Signals in Django SitePoint  
-  <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2024-01-30</sub>
 
 ## API Security & Authentication
 
@@ -320,6 +300,26 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Fourier Transforms With scipy.fft: Python Signal Processing](https://realpython.com/python-scipy-fft) — Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [Interacting With Python](https://realpython.com/interacting-with-python) — Explore the ways of interacting with Python: the REPL for quick tests, running scripts from a file, IDEs, and Jupyter Notebooks.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [Python Timer Functions: Three Ways to Monitor Your Code](https://realpython.com/python-timer) — Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [Pythonic Data Cleaning With pandas and NumPy](https://realpython.com/python-data-cleaning-numpy-pandas) — Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [The Factory Method Pattern and Its Implementation in Python](https://realpython.com/factory-method-python) — Use the Python factory pattern to decouple object creation from your code. Learn Factory Method's components, when to use it, and how to refactor.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [The Ultimate List of Python YouTube Channels](https://realpython.com/python-youtube-channels) — Find the best Python YouTube channels for tutorials, talks, and conference recordings, from beginner-friendly walkthroughs to expert talks.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [Thinking Recursively in Python](https://realpython.com/python-thinking-recursively) — Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [Using ggplot in Python: Visualizing Data With plotnine](https://realpython.com/ggplot-python) — Learn how to use ggplot in Python with plotnine. Combine the elements of a grammar of graphics to build concise, consistent data visualizations.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [Variables in Python: Usage and Best Practices](https://realpython.com/python-variables) — Explore Python variables from creation to best practices, covering naming conventions, dynamic typing, scope, and type hints with examples.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
+- [Quiz: Python Histogram Plotting: NumPy, Matplotlib, pandas & Seaborn](https://realpython.com/quizzes/python-histograms) — Check your understanding of Python histograms, from frequency tables and NumPy bins to plots with Matplotlib, pandas, and Seaborn.  
+  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
 - [MiniMax M4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-minimax-m4) — Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
   <sub>Source: Real Python · Discovered: 2026-12-05</sub>
 - [Quiz: Emacs: The Best Python Editor?](https://realpython.com/quizzes/emacs-the-best-python-editor) — Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor.  

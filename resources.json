@@ -432,6 +432,86 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Fourier Transforms With scipy.fft: Python Signal Processing",
+    "url": "https://realpython.com/python-scipy-fft",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise."
+  },
+  {
+    "title": "Interacting With Python",
+    "url": "https://realpython.com/interacting-with-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Explore the ways of interacting with Python: the REPL for quick tests, running scripts from a file, IDEs, and Jupyter Notebooks."
+  },
+  {
+    "title": "Python Timer Functions: Three Ways to Monitor Your Code",
+    "url": "https://realpython.com/python-timer",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators."
+  },
+  {
+    "title": "Pythonic Data Cleaning With pandas and NumPy",
+    "url": "https://realpython.com/python-data-cleaning-numpy-pandas",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy."
+  },
+  {
+    "title": "The Factory Method Pattern and Its Implementation in Python",
+    "url": "https://realpython.com/factory-method-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Use the Python factory pattern to decouple object creation from your code. Learn Factory Method's components, when to use it, and how to refactor."
+  },
+  {
+    "title": "The Ultimate List of Python YouTube Channels",
+    "url": "https://realpython.com/python-youtube-channels",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Find the best Python YouTube channels for tutorials, talks, and conference recordings, from beginner-friendly walkthroughs to expert talks."
+  },
+  {
+    "title": "Thinking Recursively in Python",
+    "url": "https://realpython.com/python-thinking-recursively",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits."
+  },
+  {
+    "title": "Using ggplot in Python: Visualizing Data With plotnine",
+    "url": "https://realpython.com/ggplot-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Learn how to use ggplot in Python with plotnine. Combine the elements of a grammar of graphics to build concise, consistent data visualizations."
+  },
+  {
+    "title": "Variables in Python: Usage and Best Practices",
+    "url": "https://realpython.com/python-variables",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Explore Python variables from creation to best practices, covering naming conventions, dynamic typing, scope, and type hints with examples."
+  },
+  {
+    "title": "Quiz: Python Histogram Plotting: NumPy, Matplotlib, pandas \u0026 Seaborn",
+    "url": "https://realpython.com/quizzes/python-histograms",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-06T12:00:00Z",
+    "description": "Check your understanding of Python histograms, from frequency tables and NumPy bins to plots with Matplotlib, pandas, and Seaborn."
+  },
+  {
     "title": "MiniMax M4 Draws a Python Reading a Book",
     "url": "https://realpython.com/ai-benchmark-minimax-m4",
     "source": "Real Python",
@@ -1560,6 +1640,14 @@
     "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
   },
   {
+    "title": "Common Python Data Structures (Guide)",
+    "url": "https://realpython.com/python-data-structures",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-06T14:00:00Z",
+    "description": "Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case."
+  },
+  {
     "title": "A Guide to Excel Spreadsheets in Python With openpyxl",
     "url": "https://realpython.com/openpyxl-excel-spreadsheets-python",
     "source": "Real Python",
@@ -1910,93 +1998,5 @@
     "category": "Tutorials \u0026 Articles",
     "discovered": "2026-05-14T07:00:00Z",
     "description": "How to Build a Django-Unfold Admin Dashboard with Custom Models, Filters, Actions, and KPIs MarkTechPost"
-  },
-  {
-    "title": "Build a Django REST API in 30 Minutes [2026] - tech-insider.org",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1bmJhcmNPU3JVM1RVUHJQRGtobnR3YTV2b2pzMEQyQ1ZRXzBpTmlGYmJ5RUVBUnA5RlNnNmlXeEpqR1VtNEFNX192SmkzbEp3WVI0MmUzWjJEY1RnZmNiMGN6MWNxTnBFaFM3ei1OYnluMng1cncxYTNYV1o?oc=5",
-    "source": "Google News search: Django REST framework tutorial",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-03-30T07:00:00Z",
-    "description": "Build a Django REST API in 30 Minutes [2026] tech-insider.org"
-  },
-  {
-    "title": "Python Django Tutorial: The Best Guide on Django Framework - Simplilearn.com",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rOUxCUURqbWhydHBKNTlLT3dZLUVKSzFQOE5qSkNHWG44YWFZMzQ1MnlyQXl0OUhnc05Md2R0Z2NTS2UtSDdkYjJFZUhtUjl5ZTVLVVVsUFZkc19DVXJQRUo1Z21mQlJ3MUxjYkpnY2JrSHpMWWc?oc=5",
-    "source": "Google News search: Django tutorial advanced",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-03-05T08:00:00Z",
-    "description": "Python Django Tutorial: The Best Guide on Django Framework Simplilearn.com"
-  },
-  {
-    "title": "Critical SQL Injection Vulnerability in Django (CVE-2025-64459) - Endor Labs",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0lERFo3UC1HSnZ0YUV0NW5GdVp1OHgxV2R2WTlvZ0F0ZXVGcUs1VUFqQW9MX2YxdXNNM21sMS1GUVhzUWl4ZERnT25OQk1PUTZBNVY0Zm1MYnB3d25uNzNtUHdOa0d2SFNFYWQ0OG0tOUU5LVBscGpWZk1RYjhZYkpMZ1dHT2NYVzFrM1NtVXZqZkMweUk5bA?oc=5",
-    "source": "Google News search: Django REST framework tutorial",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2025-11-06T08:00:00Z",
-    "description": "Critical SQL Injection Vulnerability in Django (CVE-2025-64459) Endor Labs"
-  },
-  {
-    "title": "Building Machine Learning Application with Django - KDnuggets",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkRKOW0xMEVDVFppN0FTWVRyeXJ1Tk9QZ1JLeHlPTi03V2ZHaGNSVmk2Q3MzemtqbFhpUjFFY3kxRVY2VXhiNGdSVmVjVm9Rbmt1WGZWbU9GcW9nMnpxQy01WHNGVVNMMVg5SmtoSEFtRXZXcjQ0X2c0NGs1Q2VQQQ?oc=5",
-    "source": "Google News search: Django REST framework course training",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2025-09-26T07:00:00Z",
-    "description": "Building Machine Learning Application with Django KDnuggets"
-  },
-  {
-    "title": "API Frameworks: Django REST vs FastAPI for 2025 Development - RESIDENT™ | A Luxury Lifestyle Magazine",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV3lKLWo0d0RIVXZTTlpITVAxRV92MUlyYVZPUWN4Q3RITF9sS0RZY2FmZUtKaVlHUWtGMFF4RFdxNmpYdUs0SXBIMkg0bEY1UndrOU1ySnZtMGk2ZWVna1Z1aU5QdldRM2tWeTZRbzZYQ0xibmg5MmNoa2QtTHVkSHZIajdIUQ?oc=5",
-    "source": "Google News search: Django REST framework testing deployment performance",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2025-08-09T07:00:00Z",
-    "description": "API Frameworks: Django REST vs FastAPI for 2025 Development RESIDENT™ | A Luxury Lifestyle Magazine"
-  },
-  {
-    "title": "Django vs Flask vs FastAPI: Which Python Web Framework Should You Choose in 2025? - Vocal",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbno4REZWbzlBUE50RmJ0UXFJZmtEemtuSUh3cGs2bFJJNXdkWVJ3d0k2Q3MtZHBZdDh6aFN5WFFnMWd6X21GYnY3N0JrdEFiNDVuVzFPaXRfZWhEem56T25GTm1nTUxtbUU4ZEpMd1d2NnZPS3pQVkp1elk1WDFPbjc5bFh4Q0IzeXZ1Q1JNWTlUbGdscnhoMUk5S1ZFbC1nZ3N6R2hn?oc=5",
-    "source": "Google News search: Django REST framework beginner project",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2025-05-06T06:57:44Z",
-    "description": "Django vs Flask vs FastAPI: Which Python Web Framework Should You Choose in 2025? Vocal"
-  },
-  {
-    "title": "LearnDjango - Django for APIs (5th Edition) - Buttondown",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUh6YjVPcDBpUDZaTUJvbjkzQ3ZvX3VFbUpTRWNoa2l6TTJqdTNsWTFiVVk0QVN2S2NzUDlYZ2R1dHlaSU94cVF5RVN4cGduOVI0a19rSHkwcEJlX2djNFh0TWFOUG5sRlNzUkFKejBHRWFzMTRFeVVQSUI3Qk9QX3pTVUFSSmlfeDQ4?oc=5",
-    "source": "Google News search: Django REST framework course training",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2025-03-06T08:00:00Z",
-    "description": "LearnDjango - Django for APIs (5th Edition) Buttondown"
-  },
-  {
-    "title": "Django first steps for the total beginners: a quick tutorial - Towards Data Science",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQXzQxRXpod0xfakxfdGk3Vjdud3hwdkx2cDIyY2tpc3ZVdmg0Zkxad0pFNXFtbTRVTzRHTmJYcFRrZFRPaGFwNkJUdWN3U3FqQ2xjczhFeUN1N09BeElsM0NTYUZuT0tkUUJxc3NFN1E2WGc5dmxuYzVYQ29FMUZYeXVHd0xPcWw4VEhtMEhkU1M2Nnp5WWlzUm03WWRaTVJNMmY1UTJocw?oc=5",
-    "source": "Google News search: Django tutorial advanced",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2025-02-04T12:51:26Z",
-    "description": "Django first steps for the total beginners: a quick tutorial Towards Data Science"
-  },
-  {
-    "title": "Highlights from the Django Developer Survey 2024 - InfoWorld",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOekFETVdJWGlKdHlFbUktaU1pd3FBY2VqLXRtQVFVZ3NMTmRaQUMzYWRBeDlMUnJscW9tRlNfbXYwSGhIellnZ0tWcmRVX2F6cGxaemVSU0RSbHJ4dFlQaFhtaUtqQTBXV1hHdW9UMW10eklNbC11Tm9xV0ZqbmhrMkdLZHk5OGRDX0Y2alJMUUJaUzkzWlF2NE13cw?oc=5",
-    "source": "Google News search: Django REST framework tutorial",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2024-05-09T07:00:00Z",
-    "description": "Highlights from the Django Developer Survey 2024 InfoWorld"
-  },
-  {
-    "title": "Create a Fullstack and Responsive Todo List Web Application With Django and React - YouTube",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxRmlQZDkyUmRhQ2xvVmpGc2xkZ3B0dEdoMkhnSHQ0RWdxMk5VeGUza3ZQcWwycmRjTENxVmwzclYtd0E2aVlRQktIcTVyYmFBZkxfN1dGbDdmMmVf?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2024-03-25T07:00:00Z",
-    "description": "Create a Fullstack and Responsive Todo List Web Application With Django and React YouTube"
-  },
-  {
-    "title": "Understanding Signals in Django - SitePoint",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12SDRucld3Tm1CZW5HU0I2S2pQV0Fycm5DNWNrN2xjWDNENk1GYTVLV0cxOG1OaW5jS1ZtZHkzcGowNjh4eEdJaFJCR1MyaE9KSWctVjB3ZzFoOVpGdXVxb2FtT0thWjhaSEE?oc=5",
-    "source": "Google News search: Django REST framework tutorial",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2024-01-30T08:00:00Z",
-    "description": "Understanding Signals in Django SitePoint"
   }
 ]
