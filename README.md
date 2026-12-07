@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-06 14:25 UTC  
+**Last updated:** 2026-12-07 16:59 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -169,14 +169,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-10-26</sub>
 - [Quiz: Working With APIs in Python: Reading Public Data](https://realpython.com/quizzes/working-apis-reading-public-data) — Test your understanding of consuming REST APIs with Requests, from status codes and JSON to query parameters, authentication, and rate limits.  
   <sub>Source: Real Python · Discovered: 2026-10-26</sub>
-- [The Real Python Podcast – Episode #315: Python Pitfalls: Common Mistakes and How to Avoid Them](https://realpython.com/podcasts/rpp/315) — What are common mistakes that Python beginners make, and how do you avoid them? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly articles and projects.  
-  <sub>Source: Real Python · Discovered: 2026-10-16</sub>
-- [Django vs Flask vs FastAPI: 106K vs 13K req/s \[2026\] - https://tech-insider.org/](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xU1hOZWc5Z0NjYS1FTTRuX3piaV90YUFjUy02TEhaVkNDWGVjc1lMR1FpYjFIQlFqRlVBS1hKNlFSb1FXYVRLdTNnajF6LThzSkxYa1h2VWp5YzF0cTZTa2pESFZIbG1F?oc=5) — Django vs Flask vs FastAPI: 106K vs 13K req/s \[2026\] https://tech-insider.org/  
-  <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2026-09-12</sub>
-- [Top Django Libraries Every Python Developer Needs in 2026 - Analytics Insight](https://news.google.com/rss/articles/CBMioAFBVV95cUxNTl9YY3pwSVRlZGpvWjB5UkhUX09jZTR0YUdKTjlGYmtEa2JEVGU2OXVKY2xwb1pJa3hVa0VnQ0RKVlZDQjEwaXFwczdsN2FpdFZYNjBqMzVYaWg3U2FRYVM2SE92cWZMRFd3WEg5Z1ZpVGRVbnVEcVhiRkZsbVlvalBiYzNyQUdMS3pYTU04MGd3N05tdXBUZTUzbzFoR3pn0gGuAUFVX3lxTE0tVlkyNGYzdzREbXlHZ1R0Q1FBNXVHVzNQQVJuQWFDRG9IT21TV3BIX3Y5TXYtd3ZCNWptbTdxNzBmcDBqT3U1QzMzLWF5UFA5OElJdjByZHhmSGd3azFidnlmcVMzaFhNSXVONk42NFZNdmw2SlQ3TEdwcFF0cWkxUGVudE1HenU2NXFoQVpuLXc0RG95WmpXVE84NF84QWFaWkZHRmFwc1BhT01uUQ?oc=5) — Top Django Libraries Every Python Developer Needs in 2026 Analytics Insight  
-  <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2026-07-26</sub>
-- [How to Build a Django-Unfold Admin Dashboard with Custom Models, Filters, Actions, and KPIs - MarkTechPost](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaHFmU3FTUmRxTXVwSFU5TjZ0czdId0oxb3lfdjNGYTIzN1U3Y0ptVExld21VbXRWczhPNkdZS29ZaG12WDhsRE9QZmFrMWxBSFFVbUs4d1NiQTJQUVF1NW5ZNTZpajN1ampMcmxaSmhBMTAwTEJPQUdYWm9KSEdpaFQ0dk5xNXk1clZEZFVibkJ2bkJBTTRXUFItSDZMampoVEtZdUJyVlFYTmcxc1I0QzJscV9VaEJ0T0hVVEIyQVhPcGVQWS1nbdIByAFBVV95cUxQaHFmU3FTUmRxTXVwSFU5TjZ0czdId0oxb3lfdjNGYTIzN1U3Y0ptVExld21VbXRWczhPNkdZS29ZaG12WDhsRE9QZmFrMWxBSFFVbUs4d1NiQTJQUVF1NW5ZNTZpajN1ampMcmxaSmhBMTAwTEJPQUdYWm9KSEdpaFQ0dk5xNXk1clZEZFVibkJ2bkJBTTRXUFItSDZMampoVEtZdUJyVlFYTmcxc1I0QzJscV9VaEJ0T0hVVEIyQVhPcGVQWS1nbQ?oc=5) — How to Build a Django-Unfold Admin Dashboard with Custom Models, Filters, Actions, and KPIs MarkTechPost  
-  <sub>Source: Google News search: Django tutorial advanced · Discovered: 2026-05-14</sub>
 
 ## API Security & Authentication
 
@@ -300,6 +292,14 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Python Gets a ?? Operator and Other Python News for December 2026](https://realpython.com/python-news-december-2026) — Python 3.16 gets a ?? operator, CPython's JIT loses its PEP, the community remembers Tim Peters, and a hijacked AI package hits PyPI.  
+  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
+- [Qwen4 35B A3B Draws a Python Reading a Book](https://realpython.com/ai-benchmark-qwen4-35b-a3b) — Explore Qwen4 35B A3B's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
+- [Quiz: Get Started With Meta Muse in Python: Spark and Glimmer](https://realpython.com/quizzes/meta-muse-python) — Check your grasp of calling Muse Spark from Python, from reasoning tokens and images to tool calls, typed output, and the open Muse Glimmer.  
+  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
+- [Quiz: Python Type Checking](https://realpython.com/quizzes/python-type-checking) — In this quiz, you'll test your understanding of Python type checking. You'll revisit concepts such as type annotations, type hints, adding static types to code, running a static type checker, and enforcing types at runtime. This knowledge …  
+  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
 - [Fourier Transforms With scipy.fft: Python Signal Processing](https://realpython.com/python-scipy-fft) — Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise.  
   <sub>Source: Real Python · Discovered: 2026-12-06</sub>
 - [Interacting With Python](https://realpython.com/interacting-with-python) — Explore the ways of interacting with Python: the REPL for quick tests, running scripts from a file, IDEs, and Jupyter Notebooks.  
