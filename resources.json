@@ -1,5 +1,13 @@
 [
   {
+    "title": "Get Started With Django Part 3: Django View Authorization",
+    "url": "https://realpython.com/django-view-authorization",
+    "source": "Real Python",
+    "category": "API Security \u0026 Authentication",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Use Django view authorization to restrict pages by user role with decorators, and notify your users with the Django messages framework."
+  },
+  {
     "title": "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20",
     "url": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases",
     "source": "Django Blog",
@@ -102,6 +110,14 @@
     "category": "API Security \u0026 Authentication",
     "discovered": "2024-02-10T08:00:00Z",
     "description": "DRF JWT AUTHENTICATION MANAGEMENT SYSTEM YouTube"
+  },
+  {
+    "title": "Using Python for Data Analysis",
+    "url": "https://realpython.com/courses/using-python-for-data-analysis",
+    "source": "Real Python",
+    "category": "Courses \u0026 Training",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Learn data analysis with Python by following a structured workflow to acquire, cleanse, analyze, and visualize data with pandas and Matplotlib."
   },
   {
     "title": "Plotting Declarative Charts With Altair",
@@ -430,6 +446,70 @@
     "category": "Official Documentation",
     "discovered": "2026-10-30T05:42:46.45323262Z",
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
+  },
+  {
+    "title": "Interactive Data Visualization in Python With Bokeh",
+    "url": "https://realpython.com/python-data-visualization-bokeh",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Get up and running with Python's Bokeh library. Visualize real-world data, then customize, organize, and add interactivity to your plots."
+  },
+  {
+    "title": "Python import: Advanced Techniques and Tips",
+    "url": "https://realpython.com/python-import",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers."
+  },
+  {
+    "title": "SettingWithCopyWarning in pandas: Views vs Copies",
+    "url": "https://realpython.com/pandas-settingwithcopywarning",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning."
+  },
+  {
+    "title": "Split Your Dataset With scikit-learn's train_test_split()",
+    "url": "https://realpython.com/train-test-split-python-data",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Learn why splitting your dataset matters in supervised machine learning and how to do it with train_test_split() from scikit-learn."
+  },
+  {
+    "title": "Top 10 Must-Watch PyCon Talks",
+    "url": "https://realpython.com/must-watch-pycon-talks",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Discover ten must-watch PyCon talks, from classics like Beyond PEP 8 to recent picks on Python performance, strings, and code design."
+  },
+  {
+    "title": "What Does isinstance() Do in Python?",
+    "url": "https://realpython.com/what-does-isinstance-do-in-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Learn what isinstance() does in Python and how to use it to check an object's type. Discover its practical uses along with its key limitations."
+  },
+  {
+    "title": "Quiz: Build an AI Agent From Scratch in Python",
+    "url": "https://realpython.com/quizzes/build-ai-agent-scratch-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T12:00:00Z",
+    "description": "Check your understanding of building an AI agent in Python, from the harness and conversation context to tool calls and the agentic loop."
+  },
+  {
+    "title": "Quiz: Split Your Dataset With scikit-learn's train_test_split()",
+    "url": "https://realpython.com/quizzes/train-test-split-python-data",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-08T12:00:00Z",
+    "description": "In this quiz, you'll test your understanding of how to use the train_test_split() function from the scikit-learn library to split your dataset into subsets for unbiased evaluation in machine learning."
   },
   {
     "title": "Python Gets a ?? Operator and Other Python News for December 2026",
@@ -1656,6 +1736,14 @@
     "description": "Top 10 Django Apps Examples Netguru"
   },
   {
+    "title": "Getting Started With Testing in Python",
+    "url": "https://realpython.com/python-testing",
+    "source": "Real Python",
+    "category": "Testing \u0026 Quality",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Learn Python testing by writing unit and integration tests, measuring performance, and uncovering security issues. Find bugs before your users do!"
+  },
+  {
     "title": "DRF testing documentation",
     "url": "https://www.django-rest-framework.org/api-guide/testing",
     "source": "Curated starter list",
@@ -1670,6 +1758,22 @@
     "category": "Testing \u0026 Quality",
     "discovered": "2026-09-16T07:00:00Z",
     "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
+  },
+  {
+    "title": "Make a Location-Based Web App With Django and GeoDjango",
+    "url": "https://realpython.com/location-based-app-with-geodjango-tutorial",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker."
+  },
+  {
+    "title": "Reading and Writing Files in Python (Guide)",
+    "url": "https://realpython.com/read-write-files-python",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-08T14:00:00Z",
+    "description": "Learn about reading and writing files in Python, from file paths, line endings, and encodings to the with statement and context managers."
   },
   {
     "title": "Common Python Data Structures (Guide)",
@@ -1894,109 +1998,5 @@
     "category": "Tutorials \u0026 Articles",
     "discovered": "2026-10-30T05:42:46.45323262Z",
     "description": "Build a simple API using serializers, viewsets, and routers."
-  },
-  {
-    "title": "DRF Tutorial: Serialization",
-    "url": "https://www.django-rest-framework.org/tutorial/1-serialization",
-    "source": "Curated starter list",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T05:42:46.45323262Z",
-    "description": "Start the official multi-part API tutorial."
-  },
-  {
-    "title": "Real Python: Django REST Framework",
-    "url": "https://realpython.com/tutorials/django",
-    "source": "Curated starter list",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T05:42:46.45323262Z",
-    "description": "Django tutorials and practical articles."
-  },
-  {
-    "title": "Learn With Mentor AI: A Guided Journey Through Async Python",
-    "url": "https://realpython.com/learn-with-mentor-ai-async-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-29T14:00:00Z",
-    "description": "Experience a new way of learning on Real Python by working through async Python in conversation with Mentor AI, one well-placed question at a time."
-  },
-  {
-    "title": "Quiz: Learn With Mentor AI: A Guided Journey Through Async Python",
-    "url": "https://realpython.com/quizzes/learn-with-mentor-ai-async-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-29T12:00:00Z",
-    "description": "Practice learning async Python with Mentor AI. Check how coroutines, await, and the event loop work, and how to steer your mentor."
-  },
-  {
-    "title": "How to Get Out of Tutorial Hell",
-    "url": "https://realpython.com/how-to-get-out-of-tutorial-hell",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-27T14:00:00Z",
-    "description": "Stuck in tutorial hell? Learn how to get out by turning Python tutorials into practical projects that build real skills and lasting confidence."
-  },
-  {
-    "title": "MCP vs API Calls: Which Should You Use for Python LLM Apps?",
-    "url": "https://realpython.com/mcp-vs-api",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-27T14:00:00Z",
-    "description": "MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself."
-  },
-  {
-    "title": "Python Circular Imports: Why They Happen and How to Fix Them",
-    "url": "https://realpython.com/python-circular-imports",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-27T14:00:00Z",
-    "description": "Confused by Python circular imports? Learn why they happen, how Python's import system works, and how to fix import errors using practical examples."
-  },
-  {
-    "title": "Quiz: How to Get Out of Tutorial Hell",
-    "url": "https://realpython.com/quizzes/how-to-get-out-of-tutorial-hell",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-27T12:00:00Z",
-    "description": "Test how well you can turn Python tutorials into practical projects by specifying problems, weighing tradeoffs, and knowing when you're done."
-  },
-  {
-    "title": "Quiz: MCP vs API Calls: Which Should You Use for Python LLM Apps?",
-    "url": "https://realpython.com/quizzes/mcp-vs-api",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-27T12:00:00Z",
-    "description": "Test your understanding of MCP vs API calls in Python LLM apps, from tool schemas and MCP servers to when each approach pays off."
-  },
-  {
-    "title": "Quiz: Python Circular Imports: Why They Happen and How to Fix Them",
-    "url": "https://realpython.com/quizzes/python-circular-imports",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-27T12:00:00Z",
-    "description": "Test your understanding of Python circular imports, from how the import system loads modules to the fixes and workarounds that break a cycle."
-  },
-  {
-    "title": "A Practical Introduction to Web Scraping in Python",
-    "url": "https://realpython.com/python-web-scraping-practical-introduction",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-26T14:00:00Z",
-    "description": "Get started with Python web scraping: parse data from websites and interact with HTML forms using Beautiful Soup and MechanicalSoup."
-  },
-  {
-    "title": "Quiz: A Practical Introduction to Web Scraping in Python",
-    "url": "https://realpython.com/quizzes/python-web-scraping-practical-introduction",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-26T12:00:00Z",
-    "description": "In this quiz, you'll test your understanding of web scraping in Python. Web scraping is a powerful tool for data collection and analysis. By working through this quiz, you'll revisit how to parse website data using string methods, regular …"
-  },
-  {
-    "title": "Quiz: Working With APIs in Python: Reading Public Data",
-    "url": "https://realpython.com/quizzes/working-apis-reading-public-data",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-26T12:00:00Z",
-    "description": "Test your understanding of consuming REST APIs with Requests, from status codes and JSON to query parameters, authentication, and rate limits."
   }
 ]

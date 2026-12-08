@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-07 16:59 UTC  
+**Last updated:** 2026-12-08 16:42 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Using Python for Data Analysis](https://realpython.com/courses/using-python-for-data-analysis) — Learn data analysis with Python by following a structured workflow to acquire, cleanse, analyze, and visualize data with pandas and Matplotlib.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Plotting Declarative Charts With Altair](https://realpython.com/courses/plotting-declarative-charts-with-altair) — Learn to build interactive Python charts with Altair by mapping data to visual channels, faceting, linking selections, and exporting to HTML.  
   <sub>Source: Real Python · Discovered: 2026-12-01</sub>
 - [Build an AI Agent From Scratch in Python](https://realpython.com/courses/build-ai-agent-scratch-python) — Learn how the agentic loop works by building an AI agent from scratch in Python, with conversation context and tool calling in about 90 lines of code.  
@@ -87,6 +89,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Tutorials & Articles
 
+- [Make a Location-Based Web App With Django and GeoDjango](https://realpython.com/location-based-app-with-geodjango-tutorial) — Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [Reading and Writing Files in Python (Guide)](https://realpython.com/read-write-files-python) — Learn about reading and writing files in Python, from file paths, line endings, and encodings to the with statement and context managers.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Common Python Data Structures (Guide)](https://realpython.com/python-data-structures) — Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.  
   <sub>Source: Real Python · Discovered: 2026-12-06</sub>
 - [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python) — Read, write, and style Excel spreadsheets in Python with openpyxl, from extracting data and adding charts to converting workbooks with pandas.  
@@ -143,35 +149,11 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
 - [DRF Tutorial: Quickstart](https://www.django-rest-framework.org/tutorial/quickstart) — Build a simple API using serializers, viewsets, and routers.  
   <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-- [DRF Tutorial: Serialization](https://www.django-rest-framework.org/tutorial/1-serialization) — Start the official multi-part API tutorial.  
-  <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-- [Real Python: Django REST Framework](https://realpython.com/tutorials/django) — Django tutorials and practical articles.  
-  <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-- [Learn With Mentor AI: A Guided Journey Through Async Python](https://realpython.com/learn-with-mentor-ai-async-python) — Experience a new way of learning on Real Python by working through async Python in conversation with Mentor AI, one well-placed question at a time.  
-  <sub>Source: Real Python · Discovered: 2026-10-29</sub>
-- [Quiz: Learn With Mentor AI: A Guided Journey Through Async Python](https://realpython.com/quizzes/learn-with-mentor-ai-async-python) — Practice learning async Python with Mentor AI. Check how coroutines, await, and the event loop work, and how to steer your mentor.  
-  <sub>Source: Real Python · Discovered: 2026-10-29</sub>
-- [How to Get Out of Tutorial Hell](https://realpython.com/how-to-get-out-of-tutorial-hell) — Stuck in tutorial hell? Learn how to get out by turning Python tutorials into practical projects that build real skills and lasting confidence.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [MCP vs API Calls: Which Should You Use for Python LLM Apps?](https://realpython.com/mcp-vs-api) — MCP vs API calls: build one Python tool, integrate it both ways, and compare. Learn what each approach costs and when an MCP server pays for itself.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [Python Circular Imports: Why They Happen and How to Fix Them](https://realpython.com/python-circular-imports) — Confused by Python circular imports? Learn why they happen, how Python's import system works, and how to fix import errors using practical examples.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [Quiz: How to Get Out of Tutorial Hell](https://realpython.com/quizzes/how-to-get-out-of-tutorial-hell) — Test how well you can turn Python tutorials into practical projects by specifying problems, weighing tradeoffs, and knowing when you're done.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [Quiz: MCP vs API Calls: Which Should You Use for Python LLM Apps?](https://realpython.com/quizzes/mcp-vs-api) — Test your understanding of MCP vs API calls in Python LLM apps, from tool schemas and MCP servers to when each approach pays off.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [Quiz: Python Circular Imports: Why They Happen and How to Fix Them](https://realpython.com/quizzes/python-circular-imports) — Test your understanding of Python circular imports, from how the import system loads modules to the fixes and workarounds that break a cycle.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [A Practical Introduction to Web Scraping in Python](https://realpython.com/python-web-scraping-practical-introduction) — Get started with Python web scraping: parse data from websites and interact with HTML forms using Beautiful Soup and MechanicalSoup.  
-  <sub>Source: Real Python · Discovered: 2026-10-26</sub>
-- [Quiz: A Practical Introduction to Web Scraping in Python](https://realpython.com/quizzes/python-web-scraping-practical-introduction) — In this quiz, you'll test your understanding of web scraping in Python. Web scraping is a powerful tool for data collection and analysis. By working through this quiz, you'll revisit how to parse website data using string methods, regular …  
-  <sub>Source: Real Python · Discovered: 2026-10-26</sub>
-- [Quiz: Working With APIs in Python: Reading Public Data](https://realpython.com/quizzes/working-apis-reading-public-data) — Test your understanding of consuming REST APIs with Requests, from status codes and JSON to query parameters, authentication, and rate limits.  
-  <sub>Source: Real Python · Discovered: 2026-10-26</sub>
 
 ## API Security & Authentication
 
+- [Get Started With Django Part 3: Django View Authorization](https://realpython.com/django-view-authorization) — Use Django view authorization to restrict pages by user role with decorators, and notify your users with the Django messages framework.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Django security releases issued: 6.1.4, 6.0.11, and 5.2.20](https://www.djangoproject.com/weblog/2026/dec/02/security-releases) — In accordance with our security release policy , the Django team is issuing releases for Django 6.1.4 , Django 6.0.11 , and Django 5.2.20 . These releases address the security issues detailed below. We encourage all users of Django to upgr…  
   <sub>Source: Django Blog · Discovered: 2026-12-02</sub>
 - [Django security releases issued: 6.1.3, 6.0.10, and 5.2.19](https://www.djangoproject.com/weblog/2026/nov/03/security-releases) — In accordance with our security release policy , the Django team is issuing releases for Django 6.1.3 , Django 6.0.10 , and Django 5.2.19 . These releases address the security issues detailed below. We encourage all users of Django to upgr…  
@@ -201,6 +183,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Testing & Quality
 
+- [Getting Started With Testing in Python](https://realpython.com/python-testing) — Learn Python testing by writing unit and integration tests, measuring performance, and uncovering security issues. Find bugs before your users do!  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [DRF testing documentation](https://www.django-rest-framework.org/api-guide/testing) — APIRequestFactory, APIClient, and API test patterns.  
   <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
 - [Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks - DevOps.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVhpTG1xLS00Ti1GSFBLbWNtd0dhakVrbjhJRWxnQ05pTVI0WjZVQ3NLWERYekEtT0FlOGJidXo3Z1V6SkpER2NiRTJiTWZtRGRub0dlWk1xZ2QyWlVFU1FRdG5zTml1bDE3N25RNUJJWmdhSXhIUUQ4aU5SSTZTZklkODFxV184blJNNUtPSzhVUUFWY09SU08yNFZXdUtRdjMwNF8xc1VhMFdPVmZuTg?oc=5) — Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com  
@@ -292,6 +276,22 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Interactive Data Visualization in Python With Bokeh](https://realpython.com/python-data-visualization-bokeh) — Get up and running with Python's Bokeh library. Visualize real-world data, then customize, organize, and add interactivity to your plots.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [Python import: Advanced Techniques and Tips](https://realpython.com/python-import) — Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [SettingWithCopyWarning in pandas: Views vs Copies](https://realpython.com/pandas-settingwithcopywarning) — Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [Split Your Dataset With scikit-learn's train_test_split()](https://realpython.com/train-test-split-python-data) — Learn why splitting your dataset matters in supervised machine learning and how to do it with train_test_split() from scikit-learn.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [Top 10 Must-Watch PyCon Talks](https://realpython.com/must-watch-pycon-talks) — Discover ten must-watch PyCon talks, from classics like Beyond PEP 8 to recent picks on Python performance, strings, and code design.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [What Does isinstance() Do in Python?](https://realpython.com/what-does-isinstance-do-in-python) — Learn what isinstance() does in Python and how to use it to check an object's type. Discover its practical uses along with its key limitations.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [Quiz: Build an AI Agent From Scratch in Python](https://realpython.com/quizzes/build-ai-agent-scratch-python) — Check your understanding of building an AI agent in Python, from the harness and conversation context to tool calls and the agentic loop.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
+- [Quiz: Split Your Dataset With scikit-learn's train_test_split()](https://realpython.com/quizzes/train-test-split-python-data) — In this quiz, you'll test your understanding of how to use the train_test_split() function from the scikit-learn library to split your dataset into subsets for unbiased evaluation in machine learning.  
+  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Python Gets a ?? Operator and Other Python News for December 2026](https://realpython.com/python-news-december-2026) — Python 3.16 gets a ?? operator, CPython's JIT loses its PEP, the community remembers Tim Peters, and a hijacked AI package hits PyPI.  
   <sub>Source: Real Python · Discovered: 2026-12-07</sub>
 - [Qwen4 35B A3B Draws a Python Reading a Book](https://realpython.com/ai-benchmark-qwen4-35b-a3b) — Explore Qwen4 35B A3B's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
