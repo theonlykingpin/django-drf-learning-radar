@@ -448,6 +448,30 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Nano Banana 3 Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-nano-banana-3",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Explore Nano Banana 3's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Quiz: Jupyter Notebook: An Introduction",
+    "url": "https://realpython.com/quizzes/jupyter-notebook-introduction",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T12:00:00Z",
+    "description": "Test your understanding of Jupyter Notebook, from starting the server and running cells to exporting your work and adding extensions."
+  },
+  {
+    "title": "Quiz: Thonny: The Beginner-Friendly Python Editor",
+    "url": "https://realpython.com/quizzes/python-thonny",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T12:00:00Z",
+    "description": "Check your Thonny skills, from stepping through code in the debugger to spotting syntax errors and installing packages in this beginner IDE."
+  },
+  {
     "title": "Interactive Data Visualization in Python With Bokeh",
     "url": "https://realpython.com/python-data-visualization-bokeh",
     "source": "Real Python",
@@ -1760,6 +1784,38 @@
     "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
   },
   {
+    "title": "DRF Tutorial: Serialization",
+    "url": "https://www.django-rest-framework.org/tutorial/1-serialization",
+    "source": "Curated starter list",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-09T18:57:54.092787653Z",
+    "description": "Start the official multi-part API tutorial."
+  },
+  {
+    "title": "Real Python: Django REST Framework",
+    "url": "https://realpython.com/tutorials/django",
+    "source": "Curated starter list",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-09T18:57:54.092787653Z",
+    "description": "Django tutorials and practical articles."
+  },
+  {
+    "title": "Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
+    "url": "https://realpython.com/sdd-openspec",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Learn spec-driven development with OpenSpec. Your AI coding agent proposes a spec, you review it before any code changes, and you see when SDD pays off."
+  },
+  {
+    "title": "Quiz: Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
+    "url": "https://realpython.com/quizzes/sdd-openspec",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-09T12:00:00Z",
+    "description": "Test your grasp of spec-driven development with OpenSpec, from proposing and reviewing specs to archiving changes and knowing when SDD pays off."
+  },
+  {
     "title": "Make a Location-Based Web App With Django and GeoDjango",
     "url": "https://realpython.com/location-based-app-with-geodjango-tutorial",
     "source": "Real Python",
@@ -1942,61 +1998,5 @@
     "category": "Tutorials \u0026 Articles",
     "discovered": "2026-10-31T14:00:00Z",
     "description": "Build a Python socket server and client from scratch, then extend it to handle multiple connections at once without blocking."
-  },
-  {
-    "title": "How to Write Beautiful Python Code With PEP 8",
-    "url": "https://realpython.com/python-pep8",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T14:00:00Z",
-    "description": "Learn how to write readable, high-quality Python code by following the PEP 8 style guide and using linters and autoformatters to enforce it."
-  },
-  {
-    "title": "Inheritance and Composition: A Python OOP Guide",
-    "url": "https://realpython.com/inheritance-composition-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T14:00:00Z",
-    "description": "Learn how inheritance and composition in Python model is-a and has-a relationships, and when to use each to design flexible object-oriented code."
-  },
-  {
-    "title": "Python's Requests Library (Guide)",
-    "url": "https://realpython.com/python-requests",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T14:00:00Z",
-    "description": "The Requests library is the go-to tool for making HTTP requests in Python. Learn how to use its intuitive API to send requests and interact with the web."
-  },
-  {
-    "title": "Quiz: Inheritance and Composition: A Python OOP Guide",
-    "url": "https://realpython.com/quizzes/inheritance-composition-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T12:00:00Z",
-    "description": "In this quiz, you'll test your understanding of inheritance and composition in Python. These are two major concepts in object-oriented programming that help model the relationship between two classes. By working through this quiz, you'll r…"
-  },
-  {
-    "title": "DRF filtering documentation",
-    "url": "https://www.django-rest-framework.org/api-guide/filtering",
-    "source": "Curated starter list",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T05:42:46.45323262Z",
-    "description": "Filtering API querysets."
-  },
-  {
-    "title": "DRF pagination documentation",
-    "url": "https://www.django-rest-framework.org/api-guide/pagination",
-    "source": "Curated starter list",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T05:42:46.45323262Z",
-    "description": "Pagination styles for API responses."
-  },
-  {
-    "title": "DRF Tutorial: Quickstart",
-    "url": "https://www.django-rest-framework.org/tutorial/quickstart",
-    "source": "Curated starter list",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-30T05:42:46.45323262Z",
-    "description": "Build a simple API using serializers, viewsets, and routers."
   }
 ]

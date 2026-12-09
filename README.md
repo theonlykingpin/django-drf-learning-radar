@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-08 16:42 UTC  
+**Last updated:** 2026-12-09 18:57 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -89,6 +89,14 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Tutorials & Articles
 
+- [DRF Tutorial: Serialization](https://www.django-rest-framework.org/tutorial/1-serialization) — Start the official multi-part API tutorial.  
+  <sub>Source: Curated starter list · Discovered: 2026-12-09</sub>
+- [Real Python: Django REST Framework](https://realpython.com/tutorials/django) — Django tutorials and practical articles.  
+  <sub>Source: Curated starter list · Discovered: 2026-12-09</sub>
+- [Spec-Driven Development With AI: A Hands-on OpenSpec Guide](https://realpython.com/sdd-openspec) — Learn spec-driven development with OpenSpec. Your AI coding agent proposes a spec, you review it before any code changes, and you see when SDD pays off.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Quiz: Spec-Driven Development With AI: A Hands-on OpenSpec Guide](https://realpython.com/quizzes/sdd-openspec) — Test your grasp of spec-driven development with OpenSpec, from proposing and reviewing specs to archiving changes and knowing when SDD pays off.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
 - [Make a Location-Based Web App With Django and GeoDjango](https://realpython.com/location-based-app-with-geodjango-tutorial) — Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.  
   <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Reading and Writing Files in Python (Guide)](https://realpython.com/read-write-files-python) — Learn about reading and writing files in Python, from file paths, line endings, and encodings to the with statement and context managers.  
@@ -135,20 +143,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-10-31</sub>
 - [Socket Programming in Python (Guide)](https://realpython.com/python-sockets) — Build a Python socket server and client from scratch, then extend it to handle multiple connections at once without blocking.  
   <sub>Source: Real Python · Discovered: 2026-10-31</sub>
-- [How to Write Beautiful Python Code With PEP 8](https://realpython.com/python-pep8) — Learn how to write readable, high-quality Python code by following the PEP 8 style guide and using linters and autoformatters to enforce it.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [Inheritance and Composition: A Python OOP Guide](https://realpython.com/inheritance-composition-python) — Learn how inheritance and composition in Python model is-a and has-a relationships, and when to use each to design flexible object-oriented code.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [Python's Requests Library (Guide)](https://realpython.com/python-requests) — The Requests library is the go-to tool for making HTTP requests in Python. Learn how to use its intuitive API to send requests and interact with the web.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [Quiz: Inheritance and Composition: A Python OOP Guide](https://realpython.com/quizzes/inheritance-composition-python) — In this quiz, you'll test your understanding of inheritance and composition in Python. These are two major concepts in object-oriented programming that help model the relationship between two classes. By working through this quiz, you'll r…  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [DRF filtering documentation](https://www.django-rest-framework.org/api-guide/filtering) — Filtering API querysets.  
-  <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-- [DRF pagination documentation](https://www.django-rest-framework.org/api-guide/pagination) — Pagination styles for API responses.  
-  <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-- [DRF Tutorial: Quickstart](https://www.django-rest-framework.org/tutorial/quickstart) — Build a simple API using serializers, viewsets, and routers.  
-  <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
 
 ## API Security & Authentication
 
@@ -276,6 +270,12 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Nano Banana 3 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-nano-banana-3) — Explore Nano Banana 3's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Quiz: Jupyter Notebook: An Introduction](https://realpython.com/quizzes/jupyter-notebook-introduction) — Test your understanding of Jupyter Notebook, from starting the server and running cells to exporting your work and adding extensions.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Quiz: Thonny: The Beginner-Friendly Python Editor](https://realpython.com/quizzes/python-thonny) — Check your Thonny skills, from stepping through code in the debugger to spotting syntax errors and installing packages in this beginner IDE.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
 - [Interactive Data Visualization in Python With Bokeh](https://realpython.com/python-data-visualization-bokeh) — Get up and running with Python's Bokeh library. Visualize real-world data, then customize, organize, and add interactivity to your plots.  
   <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Python import: Advanced Techniques and Tips](https://realpython.com/python-import) — Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.  
