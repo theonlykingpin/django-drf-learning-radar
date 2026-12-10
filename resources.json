@@ -112,6 +112,14 @@
     "description": "DRF JWT AUTHENTICATION MANAGEMENT SYSTEM YouTube"
   },
   {
+    "title": "Supercharge Your Classes With Python super()",
+    "url": "https://realpython.com/python-super",
+    "source": "Real Python",
+    "category": "Courses \u0026 Training",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Learn how to use Python super() to extend classes in single and multiple inheritance, and see how the method resolution order shapes each call."
+  },
+  {
     "title": "Using Python for Data Analysis",
     "url": "https://realpython.com/courses/using-python-for-data-analysis",
     "source": "Real Python",
@@ -448,12 +456,92 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "NiceGUI: A Browser Frontend for Your Python Code",
+    "url": "https://realpython.com/nicegui",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts."
+  },
+  {
+    "title": "Quiz: NiceGUI: A Browser Frontend for Your Python Code",
+    "url": "https://realpython.com/quizzes/nicegui",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-10T12:00:00Z",
+    "description": "Test your NiceGUI knowledge by running apps in a browser or window, wiring buttons to Python functions, and building layouts and charts."
+  },
+  {
+    "title": "Quiz: Python's enumerate()",
+    "url": "https://realpython.com/quizzes/python-enumerate",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-10T12:00:00Z",
+    "description": "Once you learn about for loops in Python, you know that using an index to access items in a sequence isn't very Pythonic. So what do you do when you need that index value? In this tutorial, you'll learn all about Python's built-in enumerat…"
+  },
+  {
+    "title": "Find \u0026 Fix Code Bugs in Python: Debug With IDLE",
+    "url": "https://realpython.com/python-debug-idle",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Learn how to find and fix logic errors in your Python code by using IDLE's built-in debugger to step through a buggy function."
+  },
+  {
+    "title": "Jupyter Notebook: An Introduction",
+    "url": "https://realpython.com/jupyter-notebook-introduction",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Get started with Jupyter Notebook, an open source web app for creating and sharing documents with live code, equations, visualizations, and text."
+  },
+  {
     "title": "Nano Banana 3 Draws a Python Reading a Book",
     "url": "https://realpython.com/ai-benchmark-nano-banana-3",
     "source": "Real Python",
     "category": "Other",
     "discovered": "2026-12-09T14:00:00Z",
     "description": "Explore Nano Banana 3's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Numbers in Python",
+    "url": "https://realpython.com/python-numbers",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Explore Python numbers, from integers and floats to complex numbers, and do math with arithmetic operators, math functions, and number methods."
+  },
+  {
+    "title": "Refactoring Python Applications for Simplicity",
+    "url": "https://realpython.com/python-refactoring",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Learn how Python refactoring makes your code simpler and easier to maintain, with code metrics, refactoring tools, and common anti-patterns."
+  },
+  {
+    "title": "The pandas DataFrame: Make Working With Data Delightful",
+    "url": "https://realpython.com/pandas-dataframe",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Get started with the pandas DataFrame: create and explore tabular data, handle missing values, work with time series, and plot your results."
+  },
+  {
+    "title": "Use PyQt's QThread to Prevent Freezing GUIs",
+    "url": "https://realpython.com/python-pyqt-qthread",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "In this step-by-step tutorial, you'll learn how to prevent freezing GUIs by offloading long-running tasks to worker QThreads in PyQt."
+  },
+  {
+    "title": "Working With Files in Python",
+    "url": "https://realpython.com/working-with-files-in-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-09T14:00:00Z",
+    "description": "Learn how to work with files in Python using built-in modules to list, rename, move, delete, and archive files and read their metadata."
   },
   {
     "title": "Quiz: Jupyter Notebook: An Introduction",
@@ -1520,6 +1608,22 @@
     "description": "Why do AI systems silently fail? How can you set up a system that produces results while also reviewing and validating the work? This week on the show, Calvin Hendryx-Parker returns to discuss his recent talk \"Orchestrate Agentic AI: Conte…"
   },
   {
+    "title": "2027 DSF Board Candidates",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates",
+    "source": "Django Blog",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-10T20:06:00Z",
+    "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the…"
+  },
+  {
+    "title": "Voting in the 2027 DSF Board Election",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election",
+    "source": "Django Blog",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-10T20:05:00Z",
+    "description": "Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduce…"
+  },
+  {
     "title": "Quiz: Python itertools By Example",
     "url": "https://realpython.com/quizzes/python-itertools",
     "source": "Real Python",
@@ -1784,6 +1888,38 @@
     "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
   },
   {
+    "title": "DRF filtering documentation",
+    "url": "https://www.django-rest-framework.org/api-guide/filtering",
+    "source": "Curated starter list",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-10T20:53:09.209529099Z",
+    "description": "Filtering API querysets."
+  },
+  {
+    "title": "DRF pagination documentation",
+    "url": "https://www.django-rest-framework.org/api-guide/pagination",
+    "source": "Curated starter list",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-10T20:53:09.209529099Z",
+    "description": "Pagination styles for API responses."
+  },
+  {
+    "title": "DRF Tutorial: Quickstart",
+    "url": "https://www.django-rest-framework.org/tutorial/quickstart",
+    "source": "Curated starter list",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-10T20:53:09.209529099Z",
+    "description": "Build a simple API using serializers, viewsets, and routers."
+  },
+  {
+    "title": "Quiz: Unicode \u0026 Character Encodings in Python: A Painless Guide",
+    "url": "https://realpython.com/quizzes/python-encodings-guide",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-10T12:00:00Z",
+    "description": "Test your understanding of Unicode, UTF-8, and character encodings in Python, from code points and bytes to decoding errors."
+  },
+  {
     "title": "DRF Tutorial: Serialization",
     "url": "https://www.django-rest-framework.org/tutorial/1-serialization",
     "source": "Curated starter list",
@@ -1862,141 +1998,5 @@
     "category": "Tutorials \u0026 Articles",
     "discovered": "2026-12-03T14:00:00Z",
     "description": "Learn how to iterate through a dictionary in Python with .items(), .keys(), and .values(), plus comprehensions, sorting, and built-in functions."
-  },
-  {
-    "title": "Python sleep(): How to Add Time Delays to Your Code",
-    "url": "https://realpython.com/python-sleep",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-03T14:00:00Z",
-    "description": "Learn how to use Python's sleep() function to add time delays and pause your code with time.sleep(), decorators, threads, and asyncio."
-  },
-  {
-    "title": "Your Guide to the Python print() Function",
-    "url": "https://realpython.com/python-print",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-03T14:00:00Z",
-    "description": "Learn how Python's print() function works, avoid common pitfalls, and explore powerful alternatives and hidden features that can improve your code."
-  },
-  {
-    "title": "K-Means Clustering in Python: A Practical Guide",
-    "url": "https://realpython.com/k-means-clustering-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-24T14:00:00Z",
-    "description": "Learn how to perform k-means clustering in Python with scikit-learn, choose the right number of clusters, and build an end-to-end clustering pipeline."
-  },
-  {
-    "title": "LangChain Tutorial: From Prompts to RAG and AI Agents",
-    "url": "https://realpython.com/langchain-tutorial",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-23T14:00:00Z",
-    "description": "Learn LangChain in Python step by step. This hands-on LangChain tutorial covers chat models, prompt templates, LCEL chains, RAG, and tool-calling agents."
-  },
-  {
-    "title": "Quiz: LangChain Tutorial: From Prompts to RAG and AI Agents",
-    "url": "https://realpython.com/quizzes/langchain-tutorial",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-23T12:00:00Z",
-    "description": "Check your grasp of LangChain in Python, from chat messages and prompt templates to LCEL chains, RAG retrieval, and tool-calling agents."
-  },
-  {
-    "title": "How to Refactor Python Code With an AI Agent",
-    "url": "https://realpython.com/ai-refactor-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-20T14:00:00Z",
-    "description": "Learn how to refactor Python code with AI safely: find code smells, check that tests pin the behavior, and let an agent apply one refactoring at a time."
-  },
-  {
-    "title": "How to Use any() in Python",
-    "url": "https://realpython.com/any-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-20T14:00:00Z",
-    "description": "Use any() in Python to check whether at least one condition is true, simplify complex conditionals, and see how it compares to the or operator."
-  },
-  {
-    "title": "How to Do a Binary Search in Python",
-    "url": "https://realpython.com/binary-search-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-14T14:00:00Z",
-    "description": "Use the bisect module to do a binary search in Python, then implement this classic algorithm yourself, both iteratively and recursively."
-  },
-  {
-    "title": "Quiz: Python Plotting With Matplotlib (Guide)",
-    "url": "https://realpython.com/quizzes/python-matplotlib-guide",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-05T12:00:00Z",
-    "description": "Test your understanding of Python plotting with matplotlib, from Figure and Axes objects to subplots, pandas plotting, and styling."
-  },
-  {
-    "title": "Positron IDE: A Hands-on Python Tutorial",
-    "url": "https://realpython.com/positron-ide",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-04T14:00:00Z",
-    "description": "Learn how to use Positron IDE for Python data analysis: clean, visualize, and explore data manually or with the help of AI."
-  },
-  {
-    "title": "Quiz: Positron IDE: A Hands-on Python Tutorial",
-    "url": "https://realpython.com/quizzes/positron-ide",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-04T12:00:00Z",
-    "description": "Check your understanding of Positron IDE for Python data analysis, from exploring raw data to cleaning it in scripts and notebooks."
-  },
-  {
-    "title": "Quiz: How to Use Claude Code Skills for Better Python Docstrings",
-    "url": "https://realpython.com/quizzes/claude-code-skills",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-03T12:00:00Z",
-    "description": "Check your understanding of Claude Code skills, from SKILL.md frontmatter and reference files to bundled scripts and personal skills."
-  },
-  {
-    "title": "Documenting Python Code: A Complete Guide",
-    "url": "https://realpython.com/documenting-python-code",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-01T14:00:00Z",
-    "description": "A complete guide to documenting Python code. Whether you're documenting a small script or a large project, this guide covers what you need to know."
-  },
-  {
-    "title": "Quiz: Documenting Python Code: A Complete Guide",
-    "url": "https://realpython.com/quizzes/documenting-python-code",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-11-01T12:00:00Z",
-    "description": "In this quiz, you'll test your understanding of documenting Python code. With this knowledge, you'll be able to effectively document your Python scripts and projects, making them more understandable and maintainable."
-  },
-  {
-    "title": "Generating Random Data in Python (Guide)",
-    "url": "https://realpython.com/python-random",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-31T14:00:00Z",
-    "description": "Compare the Python random module with its alternatives for generating random data, on security, versatility, purpose, and speed."
-  },
-  {
-    "title": "How to Build a Python GUI Application With wxPython",
-    "url": "https://realpython.com/python-gui-with-wxpython",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-31T14:00:00Z",
-    "description": "Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application."
-  },
-  {
-    "title": "Socket Programming in Python (Guide)",
-    "url": "https://realpython.com/python-sockets",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-10-31T14:00:00Z",
-    "description": "Build a Python socket server and client from scratch, then extend it to handle multiple connections at once without blocking."
   }
 ]

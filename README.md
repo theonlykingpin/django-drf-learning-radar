@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-09 18:57 UTC  
+**Last updated:** 2026-12-10 20:53 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Supercharge Your Classes With Python super()](https://realpython.com/python-super) — Learn how to use Python super() to extend classes in single and multiple inheritance, and see how the method resolution order shapes each call.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
 - [Using Python for Data Analysis](https://realpython.com/courses/using-python-for-data-analysis) — Learn data analysis with Python by following a structured workflow to acquire, cleanse, analyze, and visualize data with pandas and Matplotlib.  
   <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Plotting Declarative Charts With Altair](https://realpython.com/courses/plotting-declarative-charts-with-altair) — Learn to build interactive Python charts with Altair by mapping data to visual channels, faceting, linking selections, and exporting to HTML.  
@@ -89,6 +91,14 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Tutorials & Articles
 
+- [DRF filtering documentation](https://www.django-rest-framework.org/api-guide/filtering) — Filtering API querysets.  
+  <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
+- [DRF pagination documentation](https://www.django-rest-framework.org/api-guide/pagination) — Pagination styles for API responses.  
+  <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
+- [DRF Tutorial: Quickstart](https://www.django-rest-framework.org/tutorial/quickstart) — Build a simple API using serializers, viewsets, and routers.  
+  <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
+- [Quiz: Unicode & Character Encodings in Python: A Painless Guide](https://realpython.com/quizzes/python-encodings-guide) — Test your understanding of Unicode, UTF-8, and character encodings in Python, from code points and bytes to decoding errors.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
 - [DRF Tutorial: Serialization](https://www.django-rest-framework.org/tutorial/1-serialization) — Start the official multi-part API tutorial.  
   <sub>Source: Curated starter list · Discovered: 2026-12-09</sub>
 - [Real Python: Django REST Framework](https://realpython.com/tutorials/django) — Django tutorials and practical articles.  
@@ -109,40 +119,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-12-04</sub>
 - [How to Iterate Through a Dictionary in Python](https://realpython.com/iterate-through-dictionary-python) — Learn how to iterate through a dictionary in Python with .items(), .keys(), and .values(), plus comprehensions, sorting, and built-in functions.  
   <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Python sleep(): How to Add Time Delays to Your Code](https://realpython.com/python-sleep) — Learn how to use Python's sleep() function to add time delays and pause your code with time.sleep(), decorators, threads, and asyncio.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Your Guide to the Python print() Function](https://realpython.com/python-print) — Learn how Python's print() function works, avoid common pitfalls, and explore powerful alternatives and hidden features that can improve your code.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [K-Means Clustering in Python: A Practical Guide](https://realpython.com/k-means-clustering-python) — Learn how to perform k-means clustering in Python with scikit-learn, choose the right number of clusters, and build an end-to-end clustering pipeline.  
-  <sub>Source: Real Python · Discovered: 2026-11-24</sub>
-- [LangChain Tutorial: From Prompts to RAG and AI Agents](https://realpython.com/langchain-tutorial) — Learn LangChain in Python step by step. This hands-on LangChain tutorial covers chat models, prompt templates, LCEL chains, RAG, and tool-calling agents.  
-  <sub>Source: Real Python · Discovered: 2026-11-23</sub>
-- [Quiz: LangChain Tutorial: From Prompts to RAG and AI Agents](https://realpython.com/quizzes/langchain-tutorial) — Check your grasp of LangChain in Python, from chat messages and prompt templates to LCEL chains, RAG retrieval, and tool-calling agents.  
-  <sub>Source: Real Python · Discovered: 2026-11-23</sub>
-- [How to Refactor Python Code With an AI Agent](https://realpython.com/ai-refactor-python) — Learn how to refactor Python code with AI safely: find code smells, check that tests pin the behavior, and let an agent apply one refactoring at a time.  
-  <sub>Source: Real Python · Discovered: 2026-11-20</sub>
-- [How to Use any() in Python](https://realpython.com/any-python) — Use any() in Python to check whether at least one condition is true, simplify complex conditionals, and see how it compares to the or operator.  
-  <sub>Source: Real Python · Discovered: 2026-11-20</sub>
-- [How to Do a Binary Search in Python](https://realpython.com/binary-search-python) — Use the bisect module to do a binary search in Python, then implement this classic algorithm yourself, both iteratively and recursively.  
-  <sub>Source: Real Python · Discovered: 2026-11-14</sub>
-- [Quiz: Python Plotting With Matplotlib (Guide)](https://realpython.com/quizzes/python-matplotlib-guide) — Test your understanding of Python plotting with matplotlib, from Figure and Axes objects to subplots, pandas plotting, and styling.  
-  <sub>Source: Real Python · Discovered: 2026-11-05</sub>
-- [Positron IDE: A Hands-on Python Tutorial](https://realpython.com/positron-ide) — Learn how to use Positron IDE for Python data analysis: clean, visualize, and explore data manually or with the help of AI.  
-  <sub>Source: Real Python · Discovered: 2026-11-04</sub>
-- [Quiz: Positron IDE: A Hands-on Python Tutorial](https://realpython.com/quizzes/positron-ide) — Check your understanding of Positron IDE for Python data analysis, from exploring raw data to cleaning it in scripts and notebooks.  
-  <sub>Source: Real Python · Discovered: 2026-11-04</sub>
-- [Quiz: How to Use Claude Code Skills for Better Python Docstrings](https://realpython.com/quizzes/claude-code-skills) — Check your understanding of Claude Code skills, from SKILL.md frontmatter and reference files to bundled scripts and personal skills.  
-  <sub>Source: Real Python · Discovered: 2026-11-03</sub>
-- [Documenting Python Code: A Complete Guide](https://realpython.com/documenting-python-code) — A complete guide to documenting Python code. Whether you're documenting a small script or a large project, this guide covers what you need to know.  
-  <sub>Source: Real Python · Discovered: 2026-11-01</sub>
-- [Quiz: Documenting Python Code: A Complete Guide](https://realpython.com/quizzes/documenting-python-code) — In this quiz, you'll test your understanding of documenting Python code. With this knowledge, you'll be able to effectively document your Python scripts and projects, making them more understandable and maintainable.  
-  <sub>Source: Real Python · Discovered: 2026-11-01</sub>
-- [Generating Random Data in Python (Guide)](https://realpython.com/python-random) — Compare the Python random module with its alternatives for generating random data, on security, versatility, purpose, and speed.  
-  <sub>Source: Real Python · Discovered: 2026-10-31</sub>
-- [How to Build a Python GUI Application With wxPython](https://realpython.com/python-gui-with-wxpython) — Build a cross-platform Python GUI with wxPython in this tutorial, from buttons and sizers to a working MP3 tag editor application.  
-  <sub>Source: Real Python · Discovered: 2026-10-31</sub>
-- [Socket Programming in Python (Guide)](https://realpython.com/python-sockets) — Build a Python socket server and client from scratch, then extend it to handle multiple connections at once without blocking.  
-  <sub>Source: Real Python · Discovered: 2026-10-31</sub>
 
 ## API Security & Authentication
 
@@ -207,6 +183,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Projects & Examples
 
+- [2027 DSF Board Candidates](https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates) — The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the…  
+  <sub>Source: Django Blog · Discovered: 2026-12-10</sub>
+- [Voting in the 2027 DSF Board Election](https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election) — Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduce…  
+  <sub>Source: Django Blog · Discovered: 2026-12-10</sub>
 - [Quiz: Python itertools By Example](https://realpython.com/quizzes/python-itertools) — Test your understanding of Python's itertools module by working with batched(), combinations(), accumulate(), groupby(), and other iterator tools.  
   <sub>Source: Real Python · Discovered: 2026-12-03</sub>
 - [GSoC 2027 with Django: Call for Mentors and Projects](https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects) — Google Summer of Code (GSoC) has benefited Django in many ways over the years. It has brought us new contributors, shipped features, and strengthened the community around the framework and its ecosystem. We're looking for mentors and proje…  
@@ -270,7 +250,27 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [NiceGUI: A Browser Frontend for Your Python Code](https://realpython.com/nicegui) — Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
+- [Quiz: NiceGUI: A Browser Frontend for Your Python Code](https://realpython.com/quizzes/nicegui) — Test your NiceGUI knowledge by running apps in a browser or window, wiring buttons to Python functions, and building layouts and charts.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
+- [Quiz: Python's enumerate()](https://realpython.com/quizzes/python-enumerate) — Once you learn about for loops in Python, you know that using an index to access items in a sequence isn't very Pythonic. So what do you do when you need that index value? In this tutorial, you'll learn all about Python's built-in enumerat…  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
+- [Find & Fix Code Bugs in Python: Debug With IDLE](https://realpython.com/python-debug-idle) — Learn how to find and fix logic errors in your Python code by using IDLE's built-in debugger to step through a buggy function.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Jupyter Notebook: An Introduction](https://realpython.com/jupyter-notebook-introduction) — Get started with Jupyter Notebook, an open source web app for creating and sharing documents with live code, equations, visualizations, and text.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
 - [Nano Banana 3 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-nano-banana-3) — Explore Nano Banana 3's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Numbers in Python](https://realpython.com/python-numbers) — Explore Python numbers, from integers and floats to complex numbers, and do math with arithmetic operators, math functions, and number methods.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Refactoring Python Applications for Simplicity](https://realpython.com/python-refactoring) — Learn how Python refactoring makes your code simpler and easier to maintain, with code metrics, refactoring tools, and common anti-patterns.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [The pandas DataFrame: Make Working With Data Delightful](https://realpython.com/pandas-dataframe) — Get started with the pandas DataFrame: create and explore tabular data, handle missing values, work with time series, and plot your results.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Use PyQt's QThread to Prevent Freezing GUIs](https://realpython.com/python-pyqt-qthread) — In this step-by-step tutorial, you'll learn how to prevent freezing GUIs by offloading long-running tasks to worker QThreads in PyQt.  
+  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
+- [Working With Files in Python](https://realpython.com/working-with-files-in-python) — Learn how to work with files in Python using built-in modules to list, rename, move, delete, and archive files and read their metadata.  
   <sub>Source: Real Python · Discovered: 2026-12-09</sub>
 - [Quiz: Jupyter Notebook: An Introduction](https://realpython.com/quizzes/jupyter-notebook-introduction) — Test your understanding of Jupyter Notebook, from starting the server and running cells to exporting your work and adding extensions.  
   <sub>Source: Real Python · Discovered: 2026-12-09</sub>
