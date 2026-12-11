@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-10 20:53 UTC  
+**Last updated:** 2026-12-11 21:57 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -91,34 +91,20 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Tutorials & Articles
 
+- [Quiz: PyCharm for Productive Python Development (Guide)](https://realpython.com/quizzes/pycharm-guide) — Test your PyCharm skills, from setting up projects and debugging to running tests, resolving merge conflicts, and spotting paid-only features.  
+  <sub>Source: Real Python · Discovered: 2026-12-11</sub>
 - [DRF filtering documentation](https://www.django-rest-framework.org/api-guide/filtering) — Filtering API querysets.  
   <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
 - [DRF pagination documentation](https://www.django-rest-framework.org/api-guide/pagination) — Pagination styles for API responses.  
   <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
 - [DRF Tutorial: Quickstart](https://www.django-rest-framework.org/tutorial/quickstart) — Build a simple API using serializers, viewsets, and routers.  
   <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
-- [Quiz: Unicode & Character Encodings in Python: A Painless Guide](https://realpython.com/quizzes/python-encodings-guide) — Test your understanding of Unicode, UTF-8, and character encodings in Python, from code points and bytes to decoding errors.  
+- [How to Make a Discord Bot in Python](https://realpython.com/how-to-make-a-discord-bot-python) — Learn how to make a Discord bot in Python with discord.py. Handle events, accept commands, validate input, and build useful automations.  
   <sub>Source: Real Python · Discovered: 2026-12-10</sub>
-- [DRF Tutorial: Serialization](https://www.django-rest-framework.org/tutorial/1-serialization) — Start the official multi-part API tutorial.  
-  <sub>Source: Curated starter list · Discovered: 2026-12-09</sub>
-- [Real Python: Django REST Framework](https://realpython.com/tutorials/django) — Django tutorials and practical articles.  
-  <sub>Source: Curated starter list · Discovered: 2026-12-09</sub>
-- [Spec-Driven Development With AI: A Hands-on OpenSpec Guide](https://realpython.com/sdd-openspec) — Learn spec-driven development with OpenSpec. Your AI coding agent proposes a spec, you review it before any code changes, and you see when SDD pays off.  
-  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
-- [Quiz: Spec-Driven Development With AI: A Hands-on OpenSpec Guide](https://realpython.com/quizzes/sdd-openspec) — Test your grasp of spec-driven development with OpenSpec, from proposing and reviewing specs to archiving changes and knowing when SDD pays off.  
-  <sub>Source: Real Python · Discovered: 2026-12-09</sub>
-- [Make a Location-Based Web App With Django and GeoDjango](https://realpython.com/location-based-app-with-geodjango-tutorial) — Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [Reading and Writing Files in Python (Guide)](https://realpython.com/read-write-files-python) — Learn about reading and writing files in Python, from file paths, line endings, and encodings to the with statement and context managers.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [Common Python Data Structures (Guide)](https://realpython.com/python-data-structures) — Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [A Guide to Excel Spreadsheets in Python With openpyxl](https://realpython.com/openpyxl-excel-spreadsheets-python) — Read, write, and style Excel spreadsheets in Python with openpyxl, from extracting data and adding charts to converting workbooks with pandas.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Get Started With FastAPI](https://realpython.com/get-started-with-fastapi) — FastAPI is the first choice when creating APIs in Python. Explore FastAPI code examples and get the most frequent questions about FastAPI answered.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [How to Iterate Through a Dictionary in Python](https://realpython.com/iterate-through-dictionary-python) — Learn how to iterate through a dictionary in Python with .items(), .keys(), and .values(), plus comprehensions, sorting, and built-in functions.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
+- [How to Stand Out in a Python Coding Interview](https://realpython.com/python-coding-interview-tips) — Stand out in your next Python coding interview by using built-in functions, data structures, and the standard library to solve problems faster.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
+- [Level Up Your Skills With the Real Python Slack Community](https://realpython.com/community-slack-guide) — Get the most out of the Real Python Slack community. You'll learn lesser-known Slack features and how to ask technical questions effectively.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
 
 ## API Security & Authentication
 
@@ -183,10 +169,14 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Projects & Examples
 
+- [The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring](https://realpython.com/podcasts/rpp/322) — How do you set up a Python project for agentic coding? Can you use similar tools and project architecture when refactoring your code with an AI agent? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly…  
+  <sub>Source: Real Python · Discovered: 2026-12-11</sub>
 - [2027 DSF Board Candidates](https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates) — The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the…  
   <sub>Source: Django Blog · Discovered: 2026-12-10</sub>
 - [Voting in the 2027 DSF Board Election](https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election) — Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduce…  
   <sub>Source: Django Blog · Discovered: 2026-12-10</sub>
+- [Hosting a Django Project on Heroku](https://realpython.com/django-hosting-on-heroku) — Learn Django hosting on Heroku by deploying your project with Git, configuring it for the cloud, and connecting a PostgreSQL database.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
 - [Quiz: Python itertools By Example](https://realpython.com/quizzes/python-itertools) — Test your understanding of Python's itertools module by working with batched(), combinations(), accumulate(), groupby(), and other iterator tools.  
   <sub>Source: Real Python · Discovered: 2026-12-03</sub>
 - [GSoC 2027 with Django: Call for Mentors and Projects](https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects) — Google Summer of Code (GSoC) has benefited Django in many ways over the years. It has brought us new contributors, shipped features, and strengthened the community around the framework and its ecosystem. We're looking for mentors and proje…  
@@ -250,7 +240,17 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Google's New AI Image Tool Can Edit One Object at a Time](https://realpython.com/ai-news-weekly-2026-12-11) — Real Python's weekly AI news for December 5–11, 2026, explained in plain language: Precise Image Edits, a Booby-Trapped Add-On, and Crypto Cracks.  
+  <sub>Source: Real Python · Discovered: 2026-12-11</sub>
+- [Quiz: Linear Regression in Python](https://realpython.com/quizzes/linear-regression-in-python) — In this quiz, you'll test your knowledge of linear regression in Python. Linear regression is one of the fundamental statistical and machine learning techniques, and Python is a popular choice for machine learning.  
+  <sub>Source: Real Python · Discovered: 2026-12-11</sub>
+- [MicroPython: An Intro to Programming Hardware in Python](https://realpython.com/micropython) — Learn how to program hardware with MicroPython. Set up your board, write your code, and deploy a project to your own connected device.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
 - [NiceGUI: A Browser Frontend for Your Python Code](https://realpython.com/nicegui) — Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
+- [PyPy: Faster Python With Minimal Effort](https://realpython.com/pypy-faster-python) — Learn how PyPy can speed up your Python code without changing it, how it compares with CPython, and which limitations to keep in mind.  
+  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
+- [Python enumerate(): Simplify Loops That Need Counters](https://realpython.com/python-enumerate) — Use Python's enumerate() to simplify loops that need counters. Pair each item with its index cleanly, and see real-world examples and alternatives.  
   <sub>Source: Real Python · Discovered: 2026-12-10</sub>
 - [Quiz: NiceGUI: A Browser Frontend for Your Python Code](https://realpython.com/quizzes/nicegui) — Test your NiceGUI knowledge by running apps in a browser or window, wiring buttons to Python functions, and building layouts and charts.  
   <sub>Source: Real Python · Discovered: 2026-12-10</sub>

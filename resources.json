@@ -456,12 +456,52 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Google's New AI Image Tool Can Edit One Object at a Time",
+    "url": "https://realpython.com/ai-news-weekly-2026-12-11",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-11T14:00:00Z",
+    "description": "Real Python's weekly AI news for December 5–11, 2026, explained in plain language: Precise Image Edits, a Booby-Trapped Add-On, and Crypto Cracks."
+  },
+  {
+    "title": "Quiz: Linear Regression in Python",
+    "url": "https://realpython.com/quizzes/linear-regression-in-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-11T12:00:00Z",
+    "description": "In this quiz, you'll test your knowledge of linear regression in Python. Linear regression is one of the fundamental statistical and machine learning techniques, and Python is a popular choice for machine learning."
+  },
+  {
+    "title": "MicroPython: An Intro to Programming Hardware in Python",
+    "url": "https://realpython.com/micropython",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Learn how to program hardware with MicroPython. Set up your board, write your code, and deploy a project to your own connected device."
+  },
+  {
     "title": "NiceGUI: A Browser Frontend for Your Python Code",
     "url": "https://realpython.com/nicegui",
     "source": "Real Python",
     "category": "Other",
     "discovered": "2026-12-10T14:00:00Z",
     "description": "Learn NiceGUI, a Python GUI framework for browser and desktop apps. Wrap your scripts in forms, style the layout, and add tables and charts."
+  },
+  {
+    "title": "PyPy: Faster Python With Minimal Effort",
+    "url": "https://realpython.com/pypy-faster-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Learn how PyPy can speed up your Python code without changing it, how it compares with CPython, and which limitations to keep in mind."
+  },
+  {
+    "title": "Python enumerate(): Simplify Loops That Need Counters",
+    "url": "https://realpython.com/python-enumerate",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Use Python's enumerate() to simplify loops that need counters. Pair each item with its index cleanly, and see real-world examples and alternatives."
   },
   {
     "title": "Quiz: NiceGUI: A Browser Frontend for Your Python Code",
@@ -1608,6 +1648,14 @@
     "description": "Why do AI systems silently fail? How can you set up a system that produces results while also reviewing and validating the work? This week on the show, Calvin Hendryx-Parker returns to discuss his recent talk \"Orchestrate Agentic AI: Conte…"
   },
   {
+    "title": "The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring",
+    "url": "https://realpython.com/podcasts/rpp/322",
+    "source": "Real Python",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-11T12:00:00Z",
+    "description": "How do you set up a Python project for agentic coding? Can you use similar tools and project architecture when refactoring your code with an AI agent? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly…"
+  },
+  {
     "title": "2027 DSF Board Candidates",
     "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates",
     "source": "Django Blog",
@@ -1622,6 +1670,14 @@
     "category": "Projects \u0026 Examples",
     "discovered": "2026-12-10T20:05:00Z",
     "description": "Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduce…"
+  },
+  {
+    "title": "Hosting a Django Project on Heroku",
+    "url": "https://realpython.com/django-hosting-on-heroku",
+    "source": "Real Python",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Learn Django hosting on Heroku by deploying your project with Git, configuring it for the cloud, and connecting a PostgreSQL database."
   },
   {
     "title": "Quiz: Python itertools By Example",
@@ -1888,6 +1944,14 @@
     "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
   },
   {
+    "title": "Quiz: PyCharm for Productive Python Development (Guide)",
+    "url": "https://realpython.com/quizzes/pycharm-guide",
+    "source": "Real Python",
+    "category": "Tutorials \u0026 Articles",
+    "discovered": "2026-12-11T12:00:00Z",
+    "description": "Test your PyCharm skills, from setting up projects and debugging to running tests, resolving merge conflicts, and spotting paid-only features."
+  },
+  {
     "title": "DRF filtering documentation",
     "url": "https://www.django-rest-framework.org/api-guide/filtering",
     "source": "Curated starter list",
@@ -1912,91 +1976,27 @@
     "description": "Build a simple API using serializers, viewsets, and routers."
   },
   {
-    "title": "Quiz: Unicode \u0026 Character Encodings in Python: A Painless Guide",
-    "url": "https://realpython.com/quizzes/python-encodings-guide",
+    "title": "How to Make a Discord Bot in Python",
+    "url": "https://realpython.com/how-to-make-a-discord-bot-python",
     "source": "Real Python",
     "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-10T12:00:00Z",
-    "description": "Test your understanding of Unicode, UTF-8, and character encodings in Python, from code points and bytes to decoding errors."
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Learn how to make a Discord bot in Python with discord.py. Handle events, accept commands, validate input, and build useful automations."
   },
   {
-    "title": "DRF Tutorial: Serialization",
-    "url": "https://www.django-rest-framework.org/tutorial/1-serialization",
-    "source": "Curated starter list",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-09T18:57:54.092787653Z",
-    "description": "Start the official multi-part API tutorial."
-  },
-  {
-    "title": "Real Python: Django REST Framework",
-    "url": "https://realpython.com/tutorials/django",
-    "source": "Curated starter list",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-09T18:57:54.092787653Z",
-    "description": "Django tutorials and practical articles."
-  },
-  {
-    "title": "Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
-    "url": "https://realpython.com/sdd-openspec",
+    "title": "How to Stand Out in a Python Coding Interview",
+    "url": "https://realpython.com/python-coding-interview-tips",
     "source": "Real Python",
     "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-09T14:00:00Z",
-    "description": "Learn spec-driven development with OpenSpec. Your AI coding agent proposes a spec, you review it before any code changes, and you see when SDD pays off."
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Stand out in your next Python coding interview by using built-in functions, data structures, and the standard library to solve problems faster."
   },
   {
-    "title": "Quiz: Spec-Driven Development With AI: A Hands-on OpenSpec Guide",
-    "url": "https://realpython.com/quizzes/sdd-openspec",
+    "title": "Level Up Your Skills With the Real Python Slack Community",
+    "url": "https://realpython.com/community-slack-guide",
     "source": "Real Python",
     "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-09T12:00:00Z",
-    "description": "Test your grasp of spec-driven development with OpenSpec, from proposing and reviewing specs to archiving changes and knowing when SDD pays off."
-  },
-  {
-    "title": "Make a Location-Based Web App With Django and GeoDjango",
-    "url": "https://realpython.com/location-based-app-with-geodjango-tutorial",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-08T14:00:00Z",
-    "description": "Build a location-based web app with Django and GeoDjango that lists the shops nearest to a user, backed by a PostGIS database running in Docker."
-  },
-  {
-    "title": "Reading and Writing Files in Python (Guide)",
-    "url": "https://realpython.com/read-write-files-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-08T14:00:00Z",
-    "description": "Learn about reading and writing files in Python, from file paths, line endings, and encodings to the with statement and context managers."
-  },
-  {
-    "title": "Common Python Data Structures (Guide)",
-    "url": "https://realpython.com/python-data-structures",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Explore Python data structures in the standard library, from dicts and arrays to sets, stacks, and queues, and learn which one fits your use case."
-  },
-  {
-    "title": "A Guide to Excel Spreadsheets in Python With openpyxl",
-    "url": "https://realpython.com/openpyxl-excel-spreadsheets-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-04T14:00:00Z",
-    "description": "Read, write, and style Excel spreadsheets in Python with openpyxl, from extracting data and adding charts to converting workbooks with pandas."
-  },
-  {
-    "title": "Get Started With FastAPI",
-    "url": "https://realpython.com/get-started-with-fastapi",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-04T14:00:00Z",
-    "description": "FastAPI is the first choice when creating APIs in Python. Explore FastAPI code examples and get the most frequent questions about FastAPI answered."
-  },
-  {
-    "title": "How to Iterate Through a Dictionary in Python",
-    "url": "https://realpython.com/iterate-through-dictionary-python",
-    "source": "Real Python",
-    "category": "Tutorials \u0026 Articles",
-    "discovered": "2026-12-03T14:00:00Z",
-    "description": "Learn how to iterate through a dictionary in Python with .items(), .keys(), and .values(), plus comprehensions, sorting, and built-in functions."
+    "discovered": "2026-12-10T14:00:00Z",
+    "description": "Get the most out of the Real Python Slack community. You'll learn lesser-known Slack features and how to ask technical questions effectively."
   }
 ]
