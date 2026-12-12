@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-11 21:57 UTC  
+**Last updated:** 2026-12-12 20:44 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -88,23 +88,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2024-11-14</sub>
 - [Learning Path: Testing and Continuous Integration](https://realpython.com/learning-paths/test-your-python-apps) — Learn how to test Python code with unittest, doctest, pytest, and mock objects. Set up continuous integration with GitHub Actions and Docker.  
   <sub>Source: Real Python · Discovered: 2024-11-14</sub>
-
-## Tutorials & Articles
-
-- [Quiz: PyCharm for Productive Python Development (Guide)](https://realpython.com/quizzes/pycharm-guide) — Test your PyCharm skills, from setting up projects and debugging to running tests, resolving merge conflicts, and spotting paid-only features.  
-  <sub>Source: Real Python · Discovered: 2026-12-11</sub>
-- [DRF filtering documentation](https://www.django-rest-framework.org/api-guide/filtering) — Filtering API querysets.  
-  <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
-- [DRF pagination documentation](https://www.django-rest-framework.org/api-guide/pagination) — Pagination styles for API responses.  
-  <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
-- [DRF Tutorial: Quickstart](https://www.django-rest-framework.org/tutorial/quickstart) — Build a simple API using serializers, viewsets, and routers.  
-  <sub>Source: Curated starter list · Discovered: 2026-12-10</sub>
-- [How to Make a Discord Bot in Python](https://realpython.com/how-to-make-a-discord-bot-python) — Learn how to make a Discord bot in Python with discord.py. Handle events, accept commands, validate input, and build useful automations.  
-  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
-- [How to Stand Out in a Python Coding Interview](https://realpython.com/python-coding-interview-tips) — Stand out in your next Python coding interview by using built-in functions, data structures, and the standard library to solve problems faster.  
-  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
-- [Level Up Your Skills With the Real Python Slack Community](https://realpython.com/community-slack-guide) — Get the most out of the Real Python Slack community. You'll learn lesser-known Slack features and how to ask technical questions effectively.  
-  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
 
 ## API Security & Authentication
 
@@ -240,6 +223,20 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Build a Recommendation Engine With Collaborative Filtering](https://realpython.com/build-recommendation-engine-collaborative-filtering) — Build a recommendation engine with collaborative filtering in Python. You'll explore the main types of algorithms and implement them with Surprise.  
+  <sub>Source: Real Python · Discovered: 2026-12-12</sub>
+- [np.linspace(): Create Evenly or Non-Evenly Spaced Arrays](https://realpython.com/np-linspace-numpy) — Learn how to use np.linspace() in Python to create evenly or non-evenly spaced NumPy arrays, with practical examples of its many uses.  
+  <sub>Source: Real Python · Discovered: 2026-12-12</sub>
+- [Playing and Recording Sound in Python](https://realpython.com/playing-and-recording-sound-python) — Learn how to play and record sound in Python with libraries like PyAudio and python-sounddevice, and how to convert between audio file formats.  
+  <sub>Source: Real Python · Discovered: 2026-12-12</sub>
+- [Pointers in Python: What's the Point?](https://realpython.com/pointers-in-python) — Learn why pointers in Python don't really exist, how Python's object model works, and how to simulate pointers without memory-management nightmares.  
+  <sub>Source: Real Python · Discovered: 2026-12-12</sub>
+- [Python and MySQL Database: A Practical Introduction](https://realpython.com/python-mysql) — Learn how to connect Python to a MySQL database. You'll design a movie rating system, run common queries, and protect it from SQL injection attacks.  
+  <sub>Source: Real Python · Discovered: 2026-12-12</sub>
+- [Python and PyQt: Creating Menus, Toolbars, and Status Bars](https://realpython.com/python-menus-toolbars) — Learn how to create, customize, and use Python menus, toolbars, and status bars when building GUI applications with PyQt.  
+  <sub>Source: Real Python · Discovered: 2026-12-12</sub>
+- [Quiz: Building Serverless Python Apps Using AWS Chalice](https://realpython.com/quizzes/aws-chalice-serverless-python) — Test your knowledge of AWS Chalice, from creating and running a project locally to deploying a serverless Python app on AWS Lambda.  
+  <sub>Source: Real Python · Discovered: 2026-12-12</sub>
 - [Google's New AI Image Tool Can Edit One Object at a Time](https://realpython.com/ai-news-weekly-2026-12-11) — Real Python's weekly AI news for December 5–11, 2026, explained in plain language: Precise Image Edits, a Booby-Trapped Add-On, and Crypto Cracks.  
   <sub>Source: Real Python · Discovered: 2026-12-11</sub>
 - [Quiz: Linear Regression in Python](https://realpython.com/quizzes/linear-regression-in-python) — In this quiz, you'll test your knowledge of linear regression in Python. Linear regression is one of the fundamental statistical and machine learning techniques, and Python is a popular choice for machine learning.  
