@@ -456,6 +456,38 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Introduction to Python 3",
+    "url": "https://realpython.com/python-introduction",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-13T14:00:00Z",
+    "description": "An introduction to Python: what the language is, a brief history of how it developed, and the reasons you might choose it for your next project."
+  },
+  {
+    "title": "Python pandas: Tricks \u0026 Features You May Not Know",
+    "url": "https://realpython.com/python-pandas-tricks",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-13T14:00:00Z",
+    "description": "Explore lesser-known Python pandas tricks and idiomatic features that give your data code better readability, versatility, and speed."
+  },
+  {
+    "title": "Using the \"or\" Boolean Operator in Python",
+    "url": "https://realpython.com/python-or-operator",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-13T14:00:00Z",
+    "description": "Learn how the Python \"or\" operator works and how you can use its short-circuit evaluation to solve common programming problems in your code."
+  },
+  {
+    "title": "Working With Linear Systems in Python With scipy.linalg",
+    "url": "https://realpython.com/python-scipy-linalg",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-13T14:00:00Z",
+    "description": "Learn to solve linear systems in Python with scipy.linalg, using NumPy vectors and matrices to model practical problems."
+  },
+  {
     "title": "Build a Recommendation Engine With Collaborative Filtering",
     "url": "https://realpython.com/build-recommendation-engine-collaborative-filtering",
     "source": "Real Python",
@@ -1704,6 +1736,14 @@
     "description": "Why do AI systems silently fail? How can you set up a system that produces results while also reviewing and validating the work? This week on the show, Calvin Hendryx-Parker returns to discuss his recent talk \"Orchestrate Agentic AI: Conte…"
   },
   {
+    "title": "Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects",
+    "url": "https://realpython.com/fast-flexible-pandas",
+    "source": "Real Python",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-13T14:00:00Z",
+    "description": "Speed up your pandas projects by replacing row-by-row loops with vectorized operations, parsing dates explicitly, and caching results in HDF5."
+  },
+  {
     "title": "The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring",
     "url": "https://realpython.com/podcasts/rpp/322",
     "source": "Real Python",
@@ -1958,45 +1998,5 @@
     "category": "Projects \u0026 Examples",
     "discovered": "2025-09-05T07:00:00Z",
     "description": "What Is Flask? (Definition, vs. Django, Examples, History) Built In"
-  },
-  {
-    "title": "Why you should choose Django over Flask for your next API project - Towards Data Science",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlBRSXRxNmRIY2d1VHpMM0RsUW5Qei1wUzN4VkZscnBPSzl1cTRvdGVQelpGaUxzd204Z1JMb3dfM2tDUXdVNnJtR2pVcHF3UDBDdVNqUFQtYjdyNm5zVjdidTV6dVk3MlN2NXQ4dzdEYlI5cmhZR2EwZi1Rc1FlaVhIeEx2cUhPTzJIckRIeTRFbDVYbkJvTGJPeElkYzYwQ3YxXy1MRHJ1a0Y3QUNR?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2025-02-04T13:07:21Z",
-    "description": "Why you should choose Django over Flask for your next API project Towards Data Science"
-  },
-  {
-    "title": "Top 10 Django Apps Examples - Netguru",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nSE8yOHFPd1RjR29IbzFMUXNxclFtQmNmWjgwTHkwT0xXTGR3YkxhX1dmRmxvSmFaeHFad2NhTDhqMm1JblBTQVlhLVhjQVE5Z25NUUozY0JPclZ2OXc?oc=5",
-    "source": "Google News search: Django REST framework YouTube",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2022-09-19T13:11:06Z",
-    "description": "Top 10 Django Apps Examples Netguru"
-  },
-  {
-    "title": "Getting Started With Testing in Python",
-    "url": "https://realpython.com/python-testing",
-    "source": "Real Python",
-    "category": "Testing \u0026 Quality",
-    "discovered": "2026-12-08T14:00:00Z",
-    "description": "Learn Python testing by writing unit and integration tests, measuring performance, and uncovering security issues. Find bugs before your users do!"
-  },
-  {
-    "title": "DRF testing documentation",
-    "url": "https://www.django-rest-framework.org/api-guide/testing",
-    "source": "Curated starter list",
-    "category": "Testing \u0026 Quality",
-    "discovered": "2026-10-30T05:42:46.45323262Z",
-    "description": "APIRequestFactory, APIClient, and API test patterns."
-  },
-  {
-    "title": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks - DevOps.com",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVhpTG1xLS00Ti1GSFBLbWNtd0dhakVrbjhJRWxnQ05pTVI0WjZVQ3NLWERYekEtT0FlOGJidXo3Z1V6SkpER2NiRTJiTWZtRGRub0dlWk1xZ2QyWlVFU1FRdG5zTml1bDE3N25RNUJJWmdhSXhIUUQ4aU5SSTZTZklkODFxV184blJNNUtPSzhVUUFWY09SU08yNFZXdUtRdjMwNF8xc1VhMFdPVmZuTg?oc=5",
-    "source": "Google News search: Django REST framework testing deployment performance",
-    "category": "Testing \u0026 Quality",
-    "discovered": "2026-09-16T07:00:00Z",
-    "description": "Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com"
   }
 ]

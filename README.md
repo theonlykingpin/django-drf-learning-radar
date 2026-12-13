@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-12 20:44 UTC  
+**Last updated:** 2026-12-13 19:56 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -120,15 +120,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 - [DRF JWT AUTHENTICATION MANAGEMENT SYSTEM - YouTube](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BMks1TGpQWHV3REFSYWFWWnZaYWpKWG9VYURhelVHWGxaLXpDQ2dDa0VyUkhiMl9RbFg1MnNQc1J5aDZEeUZ6VXM0UTU1d0RIRGlVZHFVQk13d2Y2?oc=5) — DRF JWT AUTHENTICATION MANAGEMENT SYSTEM YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2024-02-10</sub>
 
-## Testing & Quality
-
-- [Getting Started With Testing in Python](https://realpython.com/python-testing) — Learn Python testing by writing unit and integration tests, measuring performance, and uncovering security issues. Find bugs before your users do!  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [DRF testing documentation](https://www.django-rest-framework.org/api-guide/testing) — APIRequestFactory, APIClient, and API test patterns.  
-  <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-- [Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks - DevOps.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNLVhpTG1xLS00Ti1GSFBLbWNtd0dhakVrbjhJRWxnQ05pTVI0WjZVQ3NLWERYekEtT0FlOGJidXo3Z1V6SkpER2NiRTJiTWZtRGRub0dlWk1xZ2QyWlVFU1FRdG5zTml1bDE3N25RNUJJWmdhSXhIUUQ4aU5SSTZTZklkODFxV184blJNNUtPSzhVUUFWY09SU08yNFZXdUtRdjMwNF8xc1VhMFdPVmZuTg?oc=5) — Can Rust Improve Real Django API Performance? Testing Django-Bolt Beyond Synthetic Benchmarks DevOps.com  
-  <sub>Source: Google News search: Django REST framework testing deployment performance · Discovered: 2026-09-16</sub>
-
 ## Deployment & Performance
 
 - [The Real Python Podcast – Episode #320: Optimizing Python Performance & Building a Django Static Site](https://realpython.com/podcasts/rpp/320) — What goes into moving from profiling the performance of a Python program to optimizing it? What are common techniques you should consider for speeding up your code, and which ones should you avoid? Christopher Trudeau is back on the show t…  
@@ -152,6 +143,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Projects & Examples
 
+- [Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects](https://realpython.com/fast-flexible-pandas) — Speed up your pandas projects by replacing row-by-row loops with vectorized operations, parsing dates explicitly, and caching results in HDF5.  
+  <sub>Source: Real Python · Discovered: 2026-12-13</sub>
 - [The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring](https://realpython.com/podcasts/rpp/322) — How do you set up a Python project for agentic coding? Can you use similar tools and project architecture when refactoring your code with an AI agent? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly…  
   <sub>Source: Real Python · Discovered: 2026-12-11</sub>
 - [2027 DSF Board Candidates](https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates) — The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the…  
@@ -216,13 +209,17 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2026-04-03</sub>
 - [What Is Flask? (Definition, vs. Django, Examples, History) - Built In](https://news.google.com/rss/articles/CBMia0FVX3lxTFByOTF5YTY3bzhfVWRXZmdaM0dJMFpQdW9yMW5MdEhyZ1ZUTnJGWEo1cVliMjFBbXd6dllWeHQxS0dGM0U3RXVnT0FaUFpoS0JXX3lTeTFsQS1yZmpadXhJa24yQVM5WEduN3dN?oc=5) — What Is Flask? (Definition, vs. Django, Examples, History) Built In  
   <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2025-09-05</sub>
-- [Why you should choose Django over Flask for your next API project - Towards Data Science](https://news.google.com/rss/articles/CBMirwFBVV95cUxORlBRSXRxNmRIY2d1VHpMM0RsUW5Qei1wUzN4VkZscnBPSzl1cTRvdGVQelpGaUxzd204Z1JMb3dfM2tDUXdVNnJtR2pVcHF3UDBDdVNqUFQtYjdyNm5zVjdidTV6dVk3MlN2NXQ4dzdEYlI5cmhZR2EwZi1Rc1FlaVhIeEx2cUhPTzJIckRIeTRFbDVYbkJvTGJPeElkYzYwQ3YxXy1MRHJ1a0Y3QUNR?oc=5) — Why you should choose Django over Flask for your next API project Towards Data Science  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2025-02-04</sub>
-- [Top 10 Django Apps Examples - Netguru](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nSE8yOHFPd1RjR29IbzFMUXNxclFtQmNmWjgwTHkwT0xXTGR3YkxhX1dmRmxvSmFaeHFad2NhTDhqMm1JblBTQVlhLVhjQVE5Z25NUUozY0JPclZ2OXc?oc=5) — Top 10 Django Apps Examples Netguru  
-  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2022-09-19</sub>
 
 ## Other
 
+- [Introduction to Python 3](https://realpython.com/python-introduction) — An introduction to Python: what the language is, a brief history of how it developed, and the reasons you might choose it for your next project.  
+  <sub>Source: Real Python · Discovered: 2026-12-13</sub>
+- [Python pandas: Tricks & Features You May Not Know](https://realpython.com/python-pandas-tricks) — Explore lesser-known Python pandas tricks and idiomatic features that give your data code better readability, versatility, and speed.  
+  <sub>Source: Real Python · Discovered: 2026-12-13</sub>
+- [Using the "or" Boolean Operator in Python](https://realpython.com/python-or-operator) — Learn how the Python "or" operator works and how you can use its short-circuit evaluation to solve common programming problems in your code.  
+  <sub>Source: Real Python · Discovered: 2026-12-13</sub>
+- [Working With Linear Systems in Python With scipy.linalg](https://realpython.com/python-scipy-linalg) — Learn to solve linear systems in Python with scipy.linalg, using NumPy vectors and matrices to model practical problems.  
+  <sub>Source: Real Python · Discovered: 2026-12-13</sub>
 - [Build a Recommendation Engine With Collaborative Filtering](https://realpython.com/build-recommendation-engine-collaborative-filtering) — Build a recommendation engine with collaborative filtering in Python. You'll explore the main types of algorithms and implement them with Surprise.  
   <sub>Source: Real Python · Discovered: 2026-12-12</sub>
 - [np.linspace(): Create Evenly or Non-Evenly Spaced Arrays](https://realpython.com/np-linspace-numpy) — Learn how to use np.linspace() in Python to create evenly or non-evenly spaced NumPy arrays, with practical examples of its many uses.  
