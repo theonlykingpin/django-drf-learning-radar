@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-13 19:56 UTC  
+**Last updated:** 2026-12-14 22:39 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -191,27 +191,27 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-10-26</sub>
 - [Quarterly contributor outreach](https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach) — Hi Django community, thank you all for continuing to contribute to Django. The Steering Council is reaching out to bring people's attention to a few areas. We have major features we'd like to test and review for 6.2 , smaller changes that …  
   <sub>Source: Django Blog · Discovered: 2026-10-19</sub>
-- [Nominate Someone for the 2026 Malcolm Tredinnick Memorial Prize](https://www.djangoproject.com/weblog/2026/oct/01/nominate-someone-for-the-2026-malcolm-prize) — Hello Everyone 👋 It is that time of year again when we recognize someone from our community in memory of our friend Malcolm. Malcolm was an early core contributor to Django and had a huge influence on the Django we know today. Besides bein…  
-  <sub>Source: Django Blog · Discovered: 2026-10-01</sub>
-- [DSF member of the month - Ken Whitesell](https://www.djangoproject.com/weblog/2026/sep/24/dsf-member-of-the-month-ken-whitesell) — For September 2026, we welcome Ken Whitesell as our DSF member of the month! ⭐ Ken has long been part of the Django community, serving for many years as an helper in the Django forum and recipient of the Malcolm Tredinnick Memorial award. …  
-  <sub>Source: Django Blog · Discovered: 2026-09-24</sub>
-- [Flask vs Django: which Python framework fits your project - Netguru](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1WF9MSmI5ek9FQVU3OVdIY1NWS19xdUFPZ2JINXA2SWVQMjJseVpNZ1BvZmZ5c05XbGRCODdxWGdVSFlobUlGOGFjeEcybEk2RXZTejRRZw?oc=5) — Flask vs Django: which Python framework fits your project Netguru  
-  <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2026-09-23</sub>
-- [New Technical Governance Approved](https://www.djangoproject.com/weblog/2026/sep/22/new-technical-governance-approved) — Both the Steering Council and DSF Board have approved DEP 19, which implements our new technical governance. Thank you to everyone who read the document and participated in the process! This was the effort of two different DSF boards and d…  
-  <sub>Source: Django Blog · Discovered: 2026-09-22</sub>
-- [Proposed change to DSF voting membership](https://www.djangoproject.com/weblog/2026/sep/18/proposed-change-to-dsf-voting-membership) — We're proposing a new voting membership status to help us track active members. If you've voted in a Board election in the last two years, you're active, and you count toward quorum. If you haven't, you're still a member, but you won't cou…  
-  <sub>Source: Django Blog · Discovered: 2026-09-18</sub>
-- [Executive Director Search Extended to September 22](https://www.djangoproject.com/weblog/2026/sep/16/executive-director-search-extended) — We are extending the search for the Django Software Foundation's first Executive Director . Applications now close at the end of Tuesday, September 22, 2026, anywhere on Earth (AoE). As long as it is still September 22 somewhere, your appl…  
-  <sub>Source: Django Blog · Discovered: 2026-09-16</sub>
-- [DjangoCon Europe 2027 is heading to Innsbruck, Austria! 🏔️⛷️🚠🇦🇹](https://www.djangoproject.com/weblog/2026/sep/15/djangocon-europe-2027-is-heading-to-innsbruck) — We’re delighted to announce that DjangoCon Europe 2027 will take place in Innsbruck, Austria, from February 17–21, 2027! Photo by Nicole Baster on Unsplash Each year, DjangoCon Europe brings together people from across the Django community…  
-  <sub>Source: Django Blog · Discovered: 2026-09-15</sub>
-- [Django vs Flask: 1 Clear Winner for 87% of Projects \[2026\] - https://tech-insider.org/](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DYmtlbUtDb09qX2JuVE4tWnQtZ0xWY2xBZkh0RXNsZmZYUDU3N1Q2QUQwQTI4c1VoenhWWV90V2ZDT01fRjZqbmF5ZUdYNHlyYkxLLWRUaHlsdw?oc=5) — Django vs Flask: 1 Clear Winner for 87% of Projects \[2026\] https://tech-insider.org/  
-  <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2026-04-03</sub>
-- [What Is Flask? (Definition, vs. Django, Examples, History) - Built In](https://news.google.com/rss/articles/CBMia0FVX3lxTFByOTF5YTY3bzhfVWRXZmdaM0dJMFpQdW9yMW5MdEhyZ1ZUTnJGWEo1cVliMjFBbXd6dllWeHQxS0dGM0U3RXVnT0FaUFpoS0JXX3lTeTFsQS1yZmpadXhJa24yQVM5WEduN3dN?oc=5) — What Is Flask? (Definition, vs. Django, Examples, History) Built In  
-  <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2025-09-05</sub>
 
 ## Other
 
+- [Build an Asteroids Game With Python and Pygame](https://realpython.com/asteroids-game-python) — Build a clone of the Asteroids game in Python with Pygame. Step by step, you'll add images, input handling, game logic, sounds, and text.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [Build an LLM RAG Chatbot With LangChain](https://realpython.com/build-llm-rag-chatbot-with-langchain) — Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [First Steps With PySpark and Big Data Processing](https://realpython.com/pyspark-intro) — Take your first steps with Spark, PySpark, and Big Data processing. You'll learn the functional Python ideas behind PySpark and run programs locally.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [Handling SQL Databases With PyQt: The Basics](https://realpython.com/python-pyqt-database) — In this step-by-step tutorial, you'll learn how to use PyQt's built-in SQL support to create GUI applications that effectively manage SQL databases.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [Natural Language Processing With Python's NLTK Package](https://realpython.com/nltk-nlp-python) — Take your first steps with natural language processing in Python using NLTK, and learn how to turn unstructured text into data you can analyze.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [PyQt Layouts: Create Professional-Looking GUI Applications](https://realpython.com/python-pyqt-layout) — Learn how to use PyQt layouts to arrange and manage the graphical components of your GUI applications and build polished, professional GUIs.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [Python args and kwargs: Demystified](https://realpython.com/python-kwargs-and-args) — Use Python args and kwargs to write more flexible functions, and learn how the single and double asterisk operators unpack iterables and dictionaries.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [Understanding the Python Traceback](https://realpython.com/python-traceback) — Learn how to read a Python traceback, what each part of it tells you, and how to recognize the most common tracebacks you'll run into.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
+- [Quiz: Build an LLM RAG Chatbot With LangChain](https://realpython.com/quizzes/build-llm-rag-chatbot-with-langchain) — Test your understanding of building a LangChain RAG chatbot that answers questions with Neo4j graph data, patient reviews, and Python tools.  
+  <sub>Source: Real Python · Discovered: 2026-12-14</sub>
 - [Introduction to Python 3](https://realpython.com/python-introduction) — An introduction to Python: what the language is, a brief history of how it developed, and the reasons you might choose it for your next project.  
   <sub>Source: Real Python · Discovered: 2026-12-13</sub>
 - [Python pandas: Tricks & Features You May Not Know](https://realpython.com/python-pandas-tricks) — Explore lesser-known Python pandas tricks and idiomatic features that give your data code better readability, versatility, and speed.  
