@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-16 01:11 UTC  
+**Last updated:** 2026-12-16 15:58 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -145,6 +145,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Projects & Examples
 
+- [Django REST Framework source code](https://github.com/encode/django-rest-framework) — Explore the DRF implementation and issue history.  
+  <sub>Source: Curated starter list · Discovered: 2026-12-16</sub>
+- [Hitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!](https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising) — As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our sponsors and donors, we just crossed $400,000 in donations, about 80%…  
+  <sub>Source: Django Blog · Discovered: 2026-12-16</sub>
 - [Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects](https://realpython.com/fast-flexible-pandas) — Speed up your pandas projects by replacing row-by-row loops with vectorized operations, parsing dates explicitly, and caching results in HDF5.  
   <sub>Source: Real Python · Discovered: 2026-12-13</sub>
 - [The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring](https://realpython.com/podcasts/rpp/322) — How do you set up a Python project for agentic coding? Can you use similar tools and project architecture when refactoring your code with an AI agent? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly…  
@@ -163,17 +167,13 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Django Blog · Discovered: 2026-12-01</sub>
 - [Flask vs Django: which Python framework fits your project - Netguru](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1WF9MSmI5ek9FQVU3OVdIY1NWS19xdUFPZ2JINXA2SWVQMjJseVpNZ1BvZmZ5c05XbGRCODdxWGdVSFlobUlGOGFjeEcybEk2RXZTejRRZw?oc=5) — Flask vs Django: which Python framework fits your project Netguru  
   <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2026-11-26</sub>
-- [pandas Project: Make a Gradebook With Python & pandas](https://realpython.com/pandas-project-gradebook) — Build a pandas project that calculates class grades from several data sources. Load, merge, and save data, then plot summary statistics with pandas.  
-  <sub>Source: Real Python · Discovered: 2026-11-25</sub>
-- [DSF member of the month - Johannes Maron](https://www.djangoproject.com/weblog/2026/nov/20/dsf-member-of-the-month-johannes-maron) — For November 2026, we welcome Johannes Maron as our DSF member of the month! ⭐ Johannes has long been part of the Django community. He is a frequent contributor including project such as django-hijack which has more than 1.7K stars! He is …  
-  <sub>Source: Django Blog · Discovered: 2026-11-20</sub>
-- [2026 Malcolm Tredinnick Memorial Prize awarded to Raffaella Suardini](https://www.djangoproject.com/weblog/2026/nov/19/malcolm-prize-awarded-to-raffaella-suardini) — We are pleased to announce that the 2026 Malcolm Tredinnick Memorial Prize has been awarded to Raffaella Suardini ! Raffaella embodies the values that define the Django community: generosity, respect, thoughtfulness, and a deep commitment …  
-  <sub>Source: Django Blog · Discovered: 2026-11-19</sub>
-- [How to Set Up a Python Project for Agentic Coding](https://realpython.com/python-project-for-agentic-coding) — Learn how to set up a Python project for agentic coding, with the tests, types, and hooks that give AI coding agents fast feedback.  
-  <sub>Source: Real Python · Discovered: 2026-11-16</sub>
 
 ## Other
 
+- [Quiz: Grow Your Python Developer Career With JavaScript](https://realpython.com/quizzes/python-developer-career-javascript) — Test your JavaScript basics as a Python developer, from where JavaScript runs to why a JavaScript Set vanishes in JSON. Check what you know.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
+- [Quiz: Python Coding Interviews: Tips & Best Practices](https://realpython.com/quizzes/python-coding-interviews-tips-best-practices) — Check your Python coding interview skills, from enumerate() and f-strings to sets, deques, Counter, and handy standard library modules.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
 - [Build a Content Aggregator in Python](https://realpython.com/build-a-content-aggregator-python) — Build a content aggregator in Python and Django that parses podcast RSS feeds and refreshes them on a schedule with django-apscheduler.  
   <sub>Source: Real Python · Discovered: 2026-12-15</sub>
 - [C for Python Programmers](https://realpython.com/c-for-python-programmers) — Learn C for Python programmers, from preprocessor directives to pointers, strings, and structs, so you can read and understand CPython's source code.  

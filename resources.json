@@ -464,6 +464,22 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Quiz: Grow Your Python Developer Career With JavaScript",
+    "url": "https://realpython.com/quizzes/python-developer-career-javascript",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-16T12:00:00Z",
+    "description": "Test your JavaScript basics as a Python developer, from where JavaScript runs to why a JavaScript Set vanishes in JSON. Check what you know."
+  },
+  {
+    "title": "Quiz: Python Coding Interviews: Tips \u0026 Best Practices",
+    "url": "https://realpython.com/quizzes/python-coding-interviews-tips-best-practices",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-16T12:00:00Z",
+    "description": "Check your Python coding interview skills, from enumerate() and f-strings to sets, deques, Counter, and handy standard library modules."
+  },
+  {
     "title": "Build a Content Aggregator in Python",
     "url": "https://realpython.com/build-a-content-aggregator-python",
     "source": "Real Python",
@@ -1896,6 +1912,22 @@
     "description": "Why do AI systems silently fail? How can you set up a system that produces results while also reviewing and validating the work? This week on the show, Calvin Hendryx-Parker returns to discuss his recent talk \"Orchestrate Agentic AI: Conte…"
   },
   {
+    "title": "Django REST Framework source code",
+    "url": "https://github.com/encode/django-rest-framework",
+    "source": "Curated starter list",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-16T15:58:23.323591507Z",
+    "description": "Explore the DRF implementation and issue history."
+  },
+  {
+    "title": "Hitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!",
+    "url": "https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising",
+    "source": "Django Blog",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-12-16T14:00:00Z",
+    "description": "As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our sponsors and donors, we just crossed $400,000 in donations, about 80%…"
+  },
+  {
     "title": "Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects",
     "url": "https://realpython.com/fast-flexible-pandas",
     "source": "Real Python",
@@ -1966,37 +1998,5 @@
     "category": "Projects \u0026 Examples",
     "discovered": "2026-11-26T08:00:00Z",
     "description": "Flask vs Django: which Python framework fits your project Netguru"
-  },
-  {
-    "title": "pandas Project: Make a Gradebook With Python \u0026 pandas",
-    "url": "https://realpython.com/pandas-project-gradebook",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-25T14:00:00Z",
-    "description": "Build a pandas project that calculates class grades from several data sources. Load, merge, and save data, then plot summary statistics with pandas."
-  },
-  {
-    "title": "DSF member of the month - Johannes Maron",
-    "url": "https://www.djangoproject.com/weblog/2026/nov/20/dsf-member-of-the-month-johannes-maron",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-20T13:00:00Z",
-    "description": "For November 2026, we welcome Johannes Maron as our DSF member of the month! ⭐ Johannes has long been part of the Django community. He is a frequent contributor including project such as django-hijack which has more than 1.7K stars! He is …"
-  },
-  {
-    "title": "2026 Malcolm Tredinnick Memorial Prize awarded to Raffaella Suardini",
-    "url": "https://www.djangoproject.com/weblog/2026/nov/19/malcolm-prize-awarded-to-raffaella-suardini",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-19T17:22:21Z",
-    "description": "We are pleased to announce that the 2026 Malcolm Tredinnick Memorial Prize has been awarded to Raffaella Suardini ! Raffaella embodies the values that define the Django community: generosity, respect, thoughtfulness, and a deep commitment …"
-  },
-  {
-    "title": "How to Set Up a Python Project for Agentic Coding",
-    "url": "https://realpython.com/python-project-for-agentic-coding",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-16T14:00:00Z",
-    "description": "Learn how to set up a Python project for agentic coding, with the tests, types, and hooks that give AI coding agents fast feedback."
   }
 ]
