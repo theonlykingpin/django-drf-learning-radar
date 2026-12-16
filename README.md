@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-14 22:39 UTC  
+**Last updated:** 2026-12-16 01:11 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Understanding Python Namespace Packages](https://realpython.com/courses/understanding-python-namespace-packages) — Learn what Python namespace packages are, how they differ from regular packages, and how to build, publish, and install them with uv.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
 - [Supercharge Your Classes With Python super()](https://realpython.com/python-super) — Learn how to use Python super() to extend classes in single and multiple inheritance, and see how the method resolution order shapes each call.  
   <sub>Source: Real Python · Discovered: 2026-12-09</sub>
 - [Using Python for Data Analysis](https://realpython.com/courses/using-python-for-data-analysis) — Learn data analysis with Python by following a structured workflow to acquire, cleanse, analyze, and visualize data with pandas and Matplotlib.  
@@ -159,6 +161,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Django Blog · Discovered: 2026-12-03</sub>
 - [Welcome Our Executive Director](https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director) — We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director. Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the D…  
   <sub>Source: Django Blog · Discovered: 2026-12-01</sub>
+- [Flask vs Django: which Python framework fits your project - Netguru](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1WF9MSmI5ek9FQVU3OVdIY1NWS19xdUFPZ2JINXA2SWVQMjJseVpNZ1BvZmZ5c05XbGRCODdxWGdVSFlobUlGOGFjeEcybEk2RXZTejRRZw?oc=5) — Flask vs Django: which Python framework fits your project Netguru  
+  <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2026-11-26</sub>
 - [pandas Project: Make a Gradebook With Python & pandas](https://realpython.com/pandas-project-gradebook) — Build a pandas project that calculates class grades from several data sources. Load, merge, and save data, then plot summary statistics with pandas.  
   <sub>Source: Real Python · Discovered: 2026-11-25</sub>
 - [DSF member of the month - Johannes Maron](https://www.djangoproject.com/weblog/2026/nov/20/dsf-member-of-the-month-johannes-maron) — For November 2026, we welcome Johannes Maron as our DSF member of the month! ⭐ Johannes has long been part of the Django community. He is a frequent contributor including project such as django-hijack which has more than 1.7K stars! He is …  
@@ -167,33 +171,29 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Django Blog · Discovered: 2026-11-19</sub>
 - [How to Set Up a Python Project for Agentic Coding](https://realpython.com/python-project-for-agentic-coding) — Learn how to set up a Python project for agentic coding, with the tests, types, and hooks that give AI coding agents fast feedback.  
   <sub>Source: Real Python · Discovered: 2026-11-16</sub>
-- [Quiz: How to Set Up a Python Project for Agentic Coding](https://realpython.com/quizzes/python-project-for-agentic-coding) — Check how well you can set up a Python project for agentic coding, with the tests, type checks, linting, and hooks that give AI agents fast feedback.  
-  <sub>Source: Real Python · Discovered: 2026-11-16</sub>
-- [2027 DSF Board Nominations](https://www.djangoproject.com/weblog/2026/nov/15/2027-dsf-board-nominations) — The Django Software Foundation is inviting nominations for its 2027 Board of Directors. Five of the seven Board positions are open for election this year. The Board of Directors play a central role in the Foundation's work, overseeing its …  
-  <sub>Source: Django Blog · Discovered: 2026-11-16</sub>
-- [Using Python's pip to Manage Your Projects' Dependencies](https://realpython.com/what-is-pip) — What is pip? Learn how to use pip, Python's standard package manager, to install and manage packages that aren't part of the standard library.  
-  <sub>Source: Real Python · Discovered: 2026-11-08</sub>
-- [Python Project Structure: How to Choose the Right Layout](https://realpython.com/python-application-layouts) — Learn how to structure Python projects: pick between flat and src/ layouts, organize your code, and apply the patterns to CLI, web, and GUI apps.  
-  <sub>Source: Real Python · Discovered: 2026-11-07</sub>
-- [The Real Python Podcast – Episode #317: Demystifying Python Memory Management & Choosing a Project Layout](https://realpython.com/podcasts/rpp/317) — How does Python manage memory behind the scenes? What are the common ways to lay out a Python project? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly articles and projects.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [Django REST Framework source code](https://github.com/encode/django-rest-framework) — Explore the DRF implementation and issue history.  
-  <sub>Source: Curated starter list · Discovered: 2026-10-30</sub>
-- [Pyrefly: A Fast Static Type Checker for Python Projects](https://realpython.com/pyrefly-python) — Learn how to use Pyrefly, a fast static type checker for Python, to catch type errors, generate type annotations, and measure type coverage.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [Quiz: Pyrefly: A Fast Static Type Checker for Python Projects](https://realpython.com/quizzes/pyrefly-python) — Test your understanding of Pyrefly, a fast Python type checker, from catching type errors to generating type hints and measuring type coverage.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [Natalia Bidart - Planned short-term leave](https://www.djangoproject.com/weblog/2026/oct/26/natalia-bidart-planned-short-term-leave) — After more than three years as a Django Fellow, I will be taking a three-month break from Fellow duties during November, December, and January. This time will allow me to properly rest, reset, and recover from some accumulated fatigue so I…  
-  <sub>Source: Django Blog · Discovered: 2026-10-26</sub>
-- [13 Project Ideas for Intermediate Python Developers](https://realpython.com/intermediate-python-project-ideas) — Try 13 Python project ideas for intermediate developers. Build web, GUI, and command-line apps that challenge you and make you a better Pythonista.  
-  <sub>Source: Real Python · Discovered: 2026-10-26</sub>
-- [Managing Python Projects With uv: An All-in-One Solution](https://realpython.com/python-uv) — Learn how to create and manage your Python projects using uv, an extremely fast Python package and project manager written in Rust.  
-  <sub>Source: Real Python · Discovered: 2026-10-26</sub>
-- [Quarterly contributor outreach](https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach) — Hi Django community, thank you all for continuing to contribute to Django. The Steering Council is reaching out to bring people's attention to a few areas. We have major features we'd like to test and review for 6.2 , smaller changes that …  
-  <sub>Source: Django Blog · Discovered: 2026-10-19</sub>
 
 ## Other
 
+- [Build a Content Aggregator in Python](https://realpython.com/build-a-content-aggregator-python) — Build a content aggregator in Python and Django that parses podcast RSS feeds and refreshes them on a schedule with django-apscheduler.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [C for Python Programmers](https://realpython.com/c-for-python-programmers) — Learn C for Python programmers, from preprocessor directives to pointers, strings, and structs, so you can read and understand CPython's source code.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [DeepSeek V4.1 Flash 1214 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214) — Explore DeepSeek V4.1 Flash 1214's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [Grow Your Python Developer Career With JavaScript](https://realpython.com/python-developer-career-javascript) — Grow your Python developer career with JavaScript: see what happens to a Python set in JSON, and pick the RealJS career track that fits your work.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [Logistic Regression in Python](https://realpython.com/logistic-regression-python) — Get started with logistic regression in Python. You'll create, evaluate, and apply a classification model with scikit-learn and statsmodels.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [OrderedDict vs dict in Python: The Right Tool for the Job](https://realpython.com/python-ordereddict) — Learn what Python's OrderedDict is, how it differs from a regular dict, and when its order-aware features still make it the right tool.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [Python Command-Line Arguments](https://realpython.com/python-command-line-arguments) — Learn how to handle Python command-line arguments with sys.argv, argparse, and Click to turn your programs into useful terminal tools.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [Qt Designer and Python: Build Your GUI Applications Faster](https://realpython.com/qt-designer-python) — Learn how to use Qt Designer to build Python GUIs with PyQt6. Create your main windows and dialogs visually, then load them in your app.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [Sentiment Analysis: First Steps With Python's NLTK Library](https://realpython.com/python-nltk-sentiment-analysis) — Learn how to use Python's NLTK for sentiment analysis. You'll process and analyze text, then classify it with built-in and custom classifiers.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
+- [The k-Nearest Neighbors (kNN) Algorithm in Python](https://realpython.com/knn-python) — Learn the k-Nearest Neighbors (kNN) algorithm in Python: implement kNN from scratch, tune its hyperparameters, and improve performance with bagging.  
+  <sub>Source: Real Python · Discovered: 2026-12-15</sub>
 - [Build an Asteroids Game With Python and Pygame](https://realpython.com/asteroids-game-python) — Build a clone of the Asteroids game in Python with Pygame. Step by step, you'll add images, input handling, game logic, sounds, and text.  
   <sub>Source: Real Python · Discovered: 2026-12-14</sub>
 - [Build an LLM RAG Chatbot With LangChain](https://realpython.com/build-llm-rag-chatbot-with-langchain) — Build an LLM RAG chatbot in Python with LangChain and Neo4j. Retrieve structured and unstructured data and serve it through a FastAPI app.  

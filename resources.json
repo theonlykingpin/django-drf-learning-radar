@@ -112,6 +112,14 @@
     "description": "DRF JWT AUTHENTICATION MANAGEMENT SYSTEM YouTube"
   },
   {
+    "title": "Understanding Python Namespace Packages",
+    "url": "https://realpython.com/courses/understanding-python-namespace-packages",
+    "source": "Real Python",
+    "category": "Courses \u0026 Training",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Learn what Python namespace packages are, how they differ from regular packages, and how to build, publish, and install them with uv."
+  },
+  {
     "title": "Supercharge Your Classes With Python super()",
     "url": "https://realpython.com/python-super",
     "source": "Real Python",
@@ -454,6 +462,86 @@
     "category": "Official Documentation",
     "discovered": "2026-10-30T05:42:46.45323262Z",
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
+  },
+  {
+    "title": "Build a Content Aggregator in Python",
+    "url": "https://realpython.com/build-a-content-aggregator-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Build a content aggregator in Python and Django that parses podcast RSS feeds and refreshes them on a schedule with django-apscheduler."
+  },
+  {
+    "title": "C for Python Programmers",
+    "url": "https://realpython.com/c-for-python-programmers",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Learn C for Python programmers, from preprocessor directives to pointers, strings, and structs, so you can read and understand CPython's source code."
+  },
+  {
+    "title": "DeepSeek V4.1 Flash 1214 Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-deepseek-v4-1-flash-1214",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Explore DeepSeek V4.1 Flash 1214's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Grow Your Python Developer Career With JavaScript",
+    "url": "https://realpython.com/python-developer-career-javascript",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Grow your Python developer career with JavaScript: see what happens to a Python set in JSON, and pick the RealJS career track that fits your work."
+  },
+  {
+    "title": "Logistic Regression in Python",
+    "url": "https://realpython.com/logistic-regression-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Get started with logistic regression in Python. You'll create, evaluate, and apply a classification model with scikit-learn and statsmodels."
+  },
+  {
+    "title": "OrderedDict vs dict in Python: The Right Tool for the Job",
+    "url": "https://realpython.com/python-ordereddict",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Learn what Python's OrderedDict is, how it differs from a regular dict, and when its order-aware features still make it the right tool."
+  },
+  {
+    "title": "Python Command-Line Arguments",
+    "url": "https://realpython.com/python-command-line-arguments",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Learn how to handle Python command-line arguments with sys.argv, argparse, and Click to turn your programs into useful terminal tools."
+  },
+  {
+    "title": "Qt Designer and Python: Build Your GUI Applications Faster",
+    "url": "https://realpython.com/qt-designer-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Learn how to use Qt Designer to build Python GUIs with PyQt6. Create your main windows and dialogs visually, then load them in your app."
+  },
+  {
+    "title": "Sentiment Analysis: First Steps With Python's NLTK Library",
+    "url": "https://realpython.com/python-nltk-sentiment-analysis",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Learn how to use Python's NLTK for sentiment analysis. You'll process and analyze text, then classify it with built-in and custom classifiers."
+  },
+  {
+    "title": "The k-Nearest Neighbors (kNN) Algorithm in Python",
+    "url": "https://realpython.com/knn-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-15T14:00:00Z",
+    "description": "Learn the k-Nearest Neighbors (kNN) algorithm in Python: implement kNN from scratch, tune its hyperparameters, and improve performance with bagging."
   },
   {
     "title": "Build an Asteroids Game With Python and Pygame",
@@ -1872,6 +1960,14 @@
     "description": "We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director. Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the D…"
   },
   {
+    "title": "Flask vs Django: which Python framework fits your project - Netguru",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1WF9MSmI5ek9FQVU3OVdIY1NWS19xdUFPZ2JINXA2SWVQMjJseVpNZ1BvZmZ5c05XbGRCODdxWGdVSFlobUlGOGFjeEcybEk2RXZTejRRZw?oc=5",
+    "source": "Google News search: Django REST framework beginner project",
+    "category": "Projects \u0026 Examples",
+    "discovered": "2026-11-26T08:00:00Z",
+    "description": "Flask vs Django: which Python framework fits your project Netguru"
+  },
+  {
     "title": "pandas Project: Make a Gradebook With Python \u0026 pandas",
     "url": "https://realpython.com/pandas-project-gradebook",
     "source": "Real Python",
@@ -1902,101 +1998,5 @@
     "category": "Projects \u0026 Examples",
     "discovered": "2026-11-16T14:00:00Z",
     "description": "Learn how to set up a Python project for agentic coding, with the tests, types, and hooks that give AI coding agents fast feedback."
-  },
-  {
-    "title": "Quiz: How to Set Up a Python Project for Agentic Coding",
-    "url": "https://realpython.com/quizzes/python-project-for-agentic-coding",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-16T12:00:00Z",
-    "description": "Check how well you can set up a Python project for agentic coding, with the tests, type checks, linting, and hooks that give AI agents fast feedback."
-  },
-  {
-    "title": "2027 DSF Board Nominations",
-    "url": "https://www.djangoproject.com/weblog/2026/nov/15/2027-dsf-board-nominations",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-16T05:33:04Z",
-    "description": "The Django Software Foundation is inviting nominations for its 2027 Board of Directors. Five of the seven Board positions are open for election this year. The Board of Directors play a central role in the Foundation's work, overseeing its …"
-  },
-  {
-    "title": "Using Python's pip to Manage Your Projects' Dependencies",
-    "url": "https://realpython.com/what-is-pip",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-08T14:00:00Z",
-    "description": "What is pip? Learn how to use pip, Python's standard package manager, to install and manage packages that aren't part of the standard library."
-  },
-  {
-    "title": "Python Project Structure: How to Choose the Right Layout",
-    "url": "https://realpython.com/python-application-layouts",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-07T14:00:00Z",
-    "description": "Learn how to structure Python projects: pick between flat and src/ layouts, organize your code, and apply the patterns to CLI, web, and GUI apps."
-  },
-  {
-    "title": "The Real Python Podcast – Episode #317: Demystifying Python Memory Management \u0026 Choosing a Project Layout",
-    "url": "https://realpython.com/podcasts/rpp/317",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-30T12:00:00Z",
-    "description": "How does Python manage memory behind the scenes? What are the common ways to lay out a Python project? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly articles and projects."
-  },
-  {
-    "title": "Django REST Framework source code",
-    "url": "https://github.com/encode/django-rest-framework",
-    "source": "Curated starter list",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-30T05:42:46.45323262Z",
-    "description": "Explore the DRF implementation and issue history."
-  },
-  {
-    "title": "Pyrefly: A Fast Static Type Checker for Python Projects",
-    "url": "https://realpython.com/pyrefly-python",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-27T14:00:00Z",
-    "description": "Learn how to use Pyrefly, a fast static type checker for Python, to catch type errors, generate type annotations, and measure type coverage."
-  },
-  {
-    "title": "Quiz: Pyrefly: A Fast Static Type Checker for Python Projects",
-    "url": "https://realpython.com/quizzes/pyrefly-python",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-27T12:00:00Z",
-    "description": "Test your understanding of Pyrefly, a fast Python type checker, from catching type errors to generating type hints and measuring type coverage."
-  },
-  {
-    "title": "Natalia Bidart - Planned short-term leave",
-    "url": "https://www.djangoproject.com/weblog/2026/oct/26/natalia-bidart-planned-short-term-leave",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-26T17:00:00Z",
-    "description": "After more than three years as a Django Fellow, I will be taking a three-month break from Fellow duties during November, December, and January. This time will allow me to properly rest, reset, and recover from some accumulated fatigue so I…"
-  },
-  {
-    "title": "13 Project Ideas for Intermediate Python Developers",
-    "url": "https://realpython.com/intermediate-python-project-ideas",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-26T14:00:00Z",
-    "description": "Try 13 Python project ideas for intermediate developers. Build web, GUI, and command-line apps that challenge you and make you a better Pythonista."
-  },
-  {
-    "title": "Managing Python Projects With uv: An All-in-One Solution",
-    "url": "https://realpython.com/python-uv",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-26T14:00:00Z",
-    "description": "Learn how to create and manage your Python projects using uv, an extremely fast Python package and project manager written in Rust."
-  },
-  {
-    "title": "Quarterly contributor outreach",
-    "url": "https://www.djangoproject.com/weblog/2026/oct/19/quarterly-contributor-outreach",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-10-19T17:28:23Z",
-    "description": "Hi Django community, thank you all for continuing to contribute to Django. The Steering Council is reaching out to bring people's attention to a few areas. We have major features we'd like to test and review for 6.2 , smaller changes that …"
   }
 ]
