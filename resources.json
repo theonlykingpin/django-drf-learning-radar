@@ -112,6 +112,22 @@
     "description": "DRF JWT AUTHENTICATION MANAGEMENT SYSTEM YouTube"
   },
   {
+    "title": "Python Class Constructors: Control Your Object Instantiation",
+    "url": "https://realpython.com/python-class-constructor",
+    "source": "Real Python",
+    "category": "Courses \u0026 Training",
+    "discovered": "2026-12-16T14:00:00Z",
+    "description": "Learn how a Python class constructor works, from creating an instance with .__new__() to initializing it with .__init__(), and when to override each."
+  },
+  {
+    "title": "Python Metaclasses",
+    "url": "https://realpython.com/python-metaclasses",
+    "source": "Real Python",
+    "category": "Courses \u0026 Training",
+    "discovered": "2026-12-16T14:00:00Z",
+    "description": "How Python's metaclasses work as an OOP concept, what they are good for—and why you might want to avoid them in your own programs."
+  },
+  {
     "title": "Understanding Python Namespace Packages",
     "url": "https://realpython.com/courses/understanding-python-namespace-packages",
     "source": "Real Python",
@@ -462,6 +478,38 @@
     "category": "Official Documentation",
     "discovered": "2026-10-30T05:42:46.45323262Z",
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
+  },
+  {
+    "title": "Build a Bulk File Rename Tool With Python and PyQt",
+    "url": "https://realpython.com/bulk-file-rename-tool-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-16T14:00:00Z",
+    "description": "Build a bulk file rename tool with Python, pathlib, and PyQt. You'll rename files in a worker thread so the GUI stays responsive."
+  },
+  {
+    "title": "Build a Contact Book With Python, PyQt, and SQLite",
+    "url": "https://realpython.com/python-contact-book",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-16T14:00:00Z",
+    "description": "Build a Python contact book app with a PyQt GUI and an SQLite database, and manage contact data using PyQt's Model-View architecture."
+  },
+  {
+    "title": "Build a Python Directory Tree Generator for the Command Line",
+    "url": "https://realpython.com/directory-tree-generator-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-16T14:00:00Z",
+    "description": "Build a directory tree generator in Python for your command line. You'll code the CLI with argparse and traverse the file system with pathlib."
+  },
+  {
+    "title": "Python's Counter: The Pythonic Way to Count Objects",
+    "url": "https://realpython.com/python-counter",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-16T14:00:00Z",
+    "description": "In this step-by-step tutorial, you'll learn how to use Python's Counter to count several repeated objects at once."
   },
   {
     "title": "Quiz: Grow Your Python Developer Career With JavaScript",
@@ -1950,53 +1998,5 @@
     "category": "Projects \u0026 Examples",
     "discovered": "2026-12-10T20:06:00Z",
     "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the…"
-  },
-  {
-    "title": "Voting in the 2027 DSF Board Election",
-    "url": "https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-10T20:05:00Z",
-    "description": "Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduce…"
-  },
-  {
-    "title": "Hosting a Django Project on Heroku",
-    "url": "https://realpython.com/django-hosting-on-heroku",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-10T14:00:00Z",
-    "description": "Learn Django hosting on Heroku by deploying your project with Git, configuring it for the cloud, and connecting a PostgreSQL database."
-  },
-  {
-    "title": "Quiz: Python itertools By Example",
-    "url": "https://realpython.com/quizzes/python-itertools",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-03T12:00:00Z",
-    "description": "Test your understanding of Python's itertools module by working with batched(), combinations(), accumulate(), groupby(), and other iterator tools."
-  },
-  {
-    "title": "GSoC 2027 with Django: Call for Mentors and Projects",
-    "url": "https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-03T06:00:00Z",
-    "description": "Google Summer of Code (GSoC) has benefited Django in many ways over the years. It has brought us new contributors, shipped features, and strengthened the community around the framework and its ecosystem. We're looking for mentors and proje…"
-  },
-  {
-    "title": "Welcome Our Executive Director",
-    "url": "https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-01T14:00:00Z",
-    "description": "We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director. Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the D…"
-  },
-  {
-    "title": "Flask vs Django: which Python framework fits your project - Netguru",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1WF9MSmI5ek9FQVU3OVdIY1NWS19xdUFPZ2JINXA2SWVQMjJseVpNZ1BvZmZ5c05XbGRCODdxWGdVSFlobUlGOGFjeEcybEk2RXZTejRRZw?oc=5",
-    "source": "Google News search: Django REST framework beginner project",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-11-26T08:00:00Z",
-    "description": "Flask vs Django: which Python framework fits your project Netguru"
   }
 ]

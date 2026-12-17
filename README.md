@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-16 15:58 UTC  
+**Last updated:** 2026-12-17 11:40 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Python Class Constructors: Control Your Object Instantiation](https://realpython.com/python-class-constructor) — Learn how a Python class constructor works, from creating an instance with .__new__() to initializing it with .__init__(), and when to override each.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
+- [Python Metaclasses](https://realpython.com/python-metaclasses) — How Python's metaclasses work as an OOP concept, what they are good for—and why you might want to avoid them in your own programs.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
 - [Understanding Python Namespace Packages](https://realpython.com/courses/understanding-python-namespace-packages) — Learn what Python namespace packages are, how they differ from regular packages, and how to build, publish, and install them with uv.  
   <sub>Source: Real Python · Discovered: 2026-12-15</sub>
 - [Supercharge Your Classes With Python super()](https://realpython.com/python-super) — Learn how to use Python super() to extend classes in single and multiple inheritance, and see how the method resolution order shapes each call.  
@@ -155,21 +159,17 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-12-11</sub>
 - [2027 DSF Board Candidates](https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates) — The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the…  
   <sub>Source: Django Blog · Discovered: 2026-12-10</sub>
-- [Voting in the 2027 DSF Board Election](https://www.djangoproject.com/weblog/2026/dec/10/voting-in-the-2027-dsf-board-election) — Your voice helps shape the Django Software Foundation, and now is the time to use it. Five seats on the DSF Board are open this year, and as a member, you have a say in who fills them. This post explains how to cast your vote and introduce…  
-  <sub>Source: Django Blog · Discovered: 2026-12-10</sub>
-- [Hosting a Django Project on Heroku](https://realpython.com/django-hosting-on-heroku) — Learn Django hosting on Heroku by deploying your project with Git, configuring it for the cloud, and connecting a PostgreSQL database.  
-  <sub>Source: Real Python · Discovered: 2026-12-10</sub>
-- [Quiz: Python itertools By Example](https://realpython.com/quizzes/python-itertools) — Test your understanding of Python's itertools module by working with batched(), combinations(), accumulate(), groupby(), and other iterator tools.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [GSoC 2027 with Django: Call for Mentors and Projects](https://www.djangoproject.com/weblog/2026/dec/03/gsoc-2027-call-for-mentors-and-projects) — Google Summer of Code (GSoC) has benefited Django in many ways over the years. It has brought us new contributors, shipped features, and strengthened the community around the framework and its ecosystem. We're looking for mentors and proje…  
-  <sub>Source: Django Blog · Discovered: 2026-12-03</sub>
-- [Welcome Our Executive Director](https://www.djangoproject.com/weblog/2026/dec/01/welcome-our-executive-director) — We are honored to introduce Paola Ferrario as the Django Software Foundation's first Executive Director. Paola brings more than 19 years of experience in nonprofit fundraising, international economic development, and partnerships. At the D…  
-  <sub>Source: Django Blog · Discovered: 2026-12-01</sub>
-- [Flask vs Django: which Python framework fits your project - Netguru](https://news.google.com/rss/articles/CBMiV0FVX3lxTFA1WF9MSmI5ek9FQVU3OVdIY1NWS19xdUFPZ2JINXA2SWVQMjJseVpNZ1BvZmZ5c05XbGRCODdxWGdVSFlobUlGOGFjeEcybEk2RXZTejRRZw?oc=5) — Flask vs Django: which Python framework fits your project Netguru  
-  <sub>Source: Google News search: Django REST framework beginner project · Discovered: 2026-11-26</sub>
 
 ## Other
 
+- [Build a Bulk File Rename Tool With Python and PyQt](https://realpython.com/bulk-file-rename-tool-python) — Build a bulk file rename tool with Python, pathlib, and PyQt. You'll rename files in a worker thread so the GUI stays responsive.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
+- [Build a Contact Book With Python, PyQt, and SQLite](https://realpython.com/python-contact-book) — Build a Python contact book app with a PyQt GUI and an SQLite database, and manage contact data using PyQt's Model-View architecture.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
+- [Build a Python Directory Tree Generator for the Command Line](https://realpython.com/directory-tree-generator-python) — Build a directory tree generator in Python for your command line. You'll code the CLI with argparse and traverse the file system with pathlib.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
+- [Python's Counter: The Pythonic Way to Count Objects](https://realpython.com/python-counter) — In this step-by-step tutorial, you'll learn how to use Python's Counter to count several repeated objects at once.  
+  <sub>Source: Real Python · Discovered: 2026-12-16</sub>
 - [Quiz: Grow Your Python Developer Career With JavaScript](https://realpython.com/quizzes/python-developer-career-javascript) — Test your JavaScript basics as a Python developer, from where JavaScript runs to why a JavaScript Set vanishes in JSON. Check what you know.  
   <sub>Source: Real Python · Discovered: 2026-12-16</sub>
 - [Quiz: Python Coding Interviews: Tips & Best Practices](https://realpython.com/quizzes/python-coding-interviews-tips-best-practices) — Check your Python coding interview skills, from enumerate() and f-strings to sets, deques, Counter, and handy standard library modules.  
