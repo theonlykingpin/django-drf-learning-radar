@@ -480,6 +480,62 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Build a Tic-Tac-Toe Game With Python and Tkinter",
+    "url": "https://realpython.com/tic-tac-toe-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-17T14:00:00Z",
+    "description": "Build a tic-tac-toe game in Python with Tkinter, and organize the board and game logic into classes using the model-view-controller pattern."
+  },
+  {
+    "title": "Embedded Python: Build a Game on the BBC micro:bit",
+    "url": "https://realpython.com/embedded-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-17T14:00:00Z",
+    "description": "Learn how embedded Python brings your code into the physical world, compare your hardware options, and build a game on the BBC micro:bit."
+  },
+  {
+    "title": "Preventing SQL Injection Attacks With Python",
+    "url": "https://realpython.com/prevent-python-sql-injection",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-17T14:00:00Z",
+    "description": "Learn how to prevent Python SQL injection attacks by composing queries with parameters and executing them safely in your database."
+  },
+  {
+    "title": "Simplify Complex Numbers With Python",
+    "url": "https://realpython.com/python-complex-numbers",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-17T14:00:00Z",
+    "description": "Learn to use Python complex numbers in arithmetic, polar coordinates, and the cmath module to solve science and engineering problems."
+  },
+  {
+    "title": "Use a Flask Blueprint to Architect Your Applications",
+    "url": "https://realpython.com/flask-blueprint",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-17T14:00:00Z",
+    "description": "Learn how to use a Flask Blueprint to structure your application by grouping its functionality into reusable components that organize your code."
+  },
+  {
+    "title": "Using pandas and Python to Explore Your Dataset",
+    "url": "https://realpython.com/pandas-python-explore-dataset",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-17T14:00:00Z",
+    "description": "Explore a dataset with pandas and Python. You'll access rows and columns, answer questions about your data, handle missing values, and plot results."
+  },
+  {
+    "title": "Quiz: Structuring a Python Application",
+    "url": "https://realpython.com/quizzes/structuring-python-application",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-17T12:00:00Z",
+    "description": "Check your understanding of Python project layouts, from single-file scripts and installable packages to Django and Flask web apps."
+  },
+  {
     "title": "Build a Bulk File Rename Tool With Python and PyQt",
     "url": "https://realpython.com/bulk-file-rename-tool-python",
     "source": "Real Python",
@@ -1942,61 +1998,5 @@
     "category": "Other",
     "discovered": "2026-09-11T12:00:00Z",
     "description": "What are the latest trends uncovered in the 2026 Django Developers Survey? How are Django users employing LLMs in their development process? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly articles …"
-  },
-  {
-    "title": "The Real Python Podcast – Episode #309: Exploring Complex Systems \u0026 Maintainable Data Science Pipelines",
-    "url": "https://realpython.com/podcasts/rpp/309",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-08-28T12:00:00Z",
-    "description": "What are the key characteristics of complex systems, and what are practical patterns for tackling complex coding problems? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly articles and projects."
-  },
-  {
-    "title": "The Real Python Podcast – Episode #308: Navigating Silent Failures in AI: Strategies for Effective Oversight",
-    "url": "https://realpython.com/podcasts/rpp/308",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-08-21T12:00:00Z",
-    "description": "Why do AI systems silently fail? How can you set up a system that produces results while also reviewing and validating the work? This week on the show, Calvin Hendryx-Parker returns to discuss his recent talk \"Orchestrate Agentic AI: Conte…"
-  },
-  {
-    "title": "Django REST Framework source code",
-    "url": "https://github.com/encode/django-rest-framework",
-    "source": "Curated starter list",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-16T15:58:23.323591507Z",
-    "description": "Explore the DRF implementation and issue history."
-  },
-  {
-    "title": "Hitting the Home Stretch: Help Us Reach the Django Software Foundation's 2026 Goal!",
-    "url": "https://www.djangoproject.com/weblog/2026/dec/16/the-home-stretch-django-fundraising",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-16T14:00:00Z",
-    "description": "As 2026 comes to a close, we want to share an update and say thank you. At the start of the year, we raised our fundraising goal from $300,000 to $500,000. Thanks to our sponsors and donors, we just crossed $400,000 in donations, about 80%…"
-  },
-  {
-    "title": "Fast, Flexible, Easy and Intuitive: How to Speed Up Your pandas Projects",
-    "url": "https://realpython.com/fast-flexible-pandas",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-13T14:00:00Z",
-    "description": "Speed up your pandas projects by replacing row-by-row loops with vectorized operations, parsing dates explicitly, and caching results in HDF5."
-  },
-  {
-    "title": "The Real Python Podcast – Episode #322: Setting Up Python Projects for Agentic Coding and Refactoring",
-    "url": "https://realpython.com/podcasts/rpp/322",
-    "source": "Real Python",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-11T12:00:00Z",
-    "description": "How do you set up a Python project for agentic coding? Can you use similar tools and project architecture when refactoring your code with an AI agent? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly…"
-  },
-  {
-    "title": "2027 DSF Board Candidates",
-    "url": "https://www.djangoproject.com/weblog/2026/dec/10/2027-dsf-board-candidates",
-    "source": "Django Blog",
-    "category": "Projects \u0026 Examples",
-    "discovered": "2026-12-10T20:06:00Z",
-    "description": "The 2027 DSF Board election has 18 candidates standing for five open seats. Their statements, submitted as part of the 2027 DSF Board Nominations , are published on this page. We thank everyone who put their name forward. We also thank the…"
   }
 ]
