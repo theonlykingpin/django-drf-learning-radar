@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-18 11:18 UTC  
+**Last updated:** 2026-12-19 10:46 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -149,6 +149,14 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Mistral 5 Flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-mistral-5-flash) — Explore Mistral 5 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-18</sub>
+- [Mistral 5 Nano Draws a Python Reading a Book](https://realpython.com/ai-benchmark-mistral-5-nano) — Explore Mistral 5 Nano's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-18</sub>
+- [Quiz: Preventing SQL Injection Attacks With Python](https://realpython.com/quizzes/prevent-python-sql-injection) — Test your knowledge of preventing SQL injection in Python with query parameters, safe query composition, and Psycopg's sql module.  
+  <sub>Source: Real Python · Discovered: 2026-12-18</sub>
+- [The Real Python Podcast – Episode #323: Simon Willison: Evolving Skills for AI-Assisted Python Development](https://realpython.com/podcasts/rpp/323) — How are AI coding agents changing the way we build software, and what skills still matter when models write most of the code? This week on the show, Simon Willison returns to share his thoughts on the evolving landscape of AI-assisted deve…  
+  <sub>Source: Real Python · Discovered: 2026-12-18</sub>
 - [Build a Tic-Tac-Toe Game With Python and Tkinter](https://realpython.com/tic-tac-toe-python) — Build a tic-tac-toe game in Python with Tkinter, and organize the board and game logic into classes using the model-view-controller pattern.  
   <sub>Source: Real Python · Discovered: 2026-12-17</sub>
 - [Embedded Python: Build a Game on the BBC micro:bit](https://realpython.com/embedded-python) — Learn how embedded Python brings your code into the physical world, compare your hardware options, and build a game on the BBC micro:bit.  
@@ -521,14 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-10-27</sub>
 - [ChromaDB: Embeddings and Vector Databases in Python](https://realpython.com/chromadb-vector-database) — Learn what embeddings and vector databases are, then store, query, and filter text with ChromaDB in Python and use it to give an LLM context.  
   <sub>Source: Real Python · Discovered: 2026-10-26</sub>
-- [The Real Python Podcast – Episode #314: Codemoo: Demonstrating How Coding Agents Work](https://realpython.com/podcasts/rpp/314) — How do you assemble the core pieces of a coding agent? How are developers defining projects through conversation and introspection? This week on the show, Geir Arne Hjelle returns to talk about his recent project to demonstrate how coding …  
-  <sub>Source: Real Python · Discovered: 2026-10-09</sub>
-- [The Real Python Podcast – Episode #313: Python 3.15: Exploring the New Features](https://realpython.com/podcasts/rpp/313) — Python 3.15 is (almost*) here! Christopher Trudeau and Bartosz Zaczyński return to discuss the new version. Bartosz coordinated the series of preview articles with members of the Real Python team and wrote the showcase tutorial, "Python 3.…  
-  <sub>Source: Real Python · Discovered: 2026-10-02</sub>
-- [The Real Python Podcast – Episode #312: Navigating AI in Open Source: Insights From Wagtail](https://realpython.com/podcasts/rpp/312) — How should you manage AI contributions to an open-source project? How do you measure the impact of using AI tools for development, and what generative features do end users want from a content management system? This week on the show, we s…  
-  <sub>Source: Real Python · Discovered: 2026-09-25</sub>
-- [The Real Python Podcast – Episode #311: Django Developers Survey Results & Reproducible Python Builds](https://realpython.com/podcasts/rpp/311) — What are the latest trends uncovered in the 2026 Django Developers Survey? How are Django users employing LLMs in their development process? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly articles …  
-  <sub>Source: Real Python · Discovered: 2026-09-11</sub>
 
 ## How updates work
 

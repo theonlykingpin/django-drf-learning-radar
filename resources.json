@@ -480,6 +480,38 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Mistral 5 Flash Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-mistral-5-flash",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-18T14:00:00Z",
+    "description": "Explore Mistral 5 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Mistral 5 Nano Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-mistral-5-nano",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-18T14:00:00Z",
+    "description": "Explore Mistral 5 Nano's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Quiz: Preventing SQL Injection Attacks With Python",
+    "url": "https://realpython.com/quizzes/prevent-python-sql-injection",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-18T12:00:00Z",
+    "description": "Test your knowledge of preventing SQL injection in Python with query parameters, safe query composition, and Psycopg's sql module."
+  },
+  {
+    "title": "The Real Python Podcast – Episode #323: Simon Willison: Evolving Skills for AI-Assisted Python Development",
+    "url": "https://realpython.com/podcasts/rpp/323",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-18T12:00:00Z",
+    "description": "How are AI coding agents changing the way we build software, and what skills still matter when models write most of the code? This week on the show, Simon Willison returns to share his thoughts on the evolving landscape of AI-assisted deve…"
+  },
+  {
     "title": "Build a Tic-Tac-Toe Game With Python and Tkinter",
     "url": "https://realpython.com/tic-tac-toe-python",
     "source": "Real Python",
@@ -1966,37 +1998,5 @@
     "category": "Other",
     "discovered": "2026-10-26T14:00:00Z",
     "description": "Learn what embeddings and vector databases are, then store, query, and filter text with ChromaDB in Python and use it to give an LLM context."
-  },
-  {
-    "title": "The Real Python Podcast – Episode #314: Codemoo: Demonstrating How Coding Agents Work",
-    "url": "https://realpython.com/podcasts/rpp/314",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-09T12:00:00Z",
-    "description": "How do you assemble the core pieces of a coding agent? How are developers defining projects through conversation and introspection? This week on the show, Geir Arne Hjelle returns to talk about his recent project to demonstrate how coding …"
-  },
-  {
-    "title": "The Real Python Podcast – Episode #313: Python 3.15: Exploring the New Features",
-    "url": "https://realpython.com/podcasts/rpp/313",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-02T12:00:00Z",
-    "description": "Python 3.15 is (almost*) here! Christopher Trudeau and Bartosz Zaczyński return to discuss the new version. Bartosz coordinated the series of preview articles with members of the Real Python team and wrote the showcase tutorial, \"Python 3.…"
-  },
-  {
-    "title": "The Real Python Podcast – Episode #312: Navigating AI in Open Source: Insights From Wagtail",
-    "url": "https://realpython.com/podcasts/rpp/312",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-09-25T12:00:00Z",
-    "description": "How should you manage AI contributions to an open-source project? How do you measure the impact of using AI tools for development, and what generative features do end users want from a content management system? This week on the show, we s…"
-  },
-  {
-    "title": "The Real Python Podcast – Episode #311: Django Developers Survey Results \u0026 Reproducible Python Builds",
-    "url": "https://realpython.com/podcasts/rpp/311",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-09-11T12:00:00Z",
-    "description": "What are the latest trends uncovered in the 2026 Django Developers Survey? How are Django users employing LLMs in their development process? Christopher Trudeau is back on the show this week with another batch of PyCoder's Weekly articles …"
   }
 ]
