@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-19 10:46 UTC  
+**Last updated:** 2026-12-20 10:50 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -149,9 +149,23 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Continuous Integration With Python: An Introduction](https://realpython.com/python-continuous-integration) — Learn the core concepts of continuous integration and set up Python CI that automatically creates environments, installs dependencies, and runs tests.  
+  <sub>Source: Real Python · Discovered: 2026-12-19</sub>
+- [Gemini Helium Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gemini-helium) — Explore Gemini Helium's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-19</sub>
+- [INTELLECT-4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-intellect-4) — Explore INTELLECT-4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-19</sub>
+- [Quiz: Continuous Integration With Python: An Introduction](https://realpython.com/quizzes/python-continuous-integration) — Test your understanding of continuous integration in Python, from automated builds and unit tests to staging environments and deployable artifacts.  
+  <sub>Source: Real Python · Discovered: 2026-12-19</sub>
+- [Quiz: Django Migrations: A Primer](https://realpython.com/quizzes/django-migrations-a-primer) — Test your understanding of Django migrations. Practice creating, applying, listing, naming, and unapplying migrations to keep your database in sync.  
+  <sub>Source: Real Python · Discovered: 2026-12-19</sub>
 - [Mistral 5 Flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-mistral-5-flash) — Explore Mistral 5 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
   <sub>Source: Real Python · Discovered: 2026-12-18</sub>
 - [Mistral 5 Nano Draws a Python Reading a Book](https://realpython.com/ai-benchmark-mistral-5-nano) — Explore Mistral 5 Nano's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-18</sub>
+- [NumPy, SciPy, and pandas: Correlation With Python](https://realpython.com/numpy-scipy-pandas-correlation-python) — Learn what correlation is and how to calculate it with SciPy, NumPy, and pandas correlation methods, then visualize the results with Matplotlib.  
+  <sub>Source: Real Python · Discovered: 2026-12-18</sub>
+- [Python's filter(): Extract Values From Iterables](https://realpython.com/python-filter-function) — Learn how Python's filter() works and how to use it effectively, then replace it with list comprehensions and generator expressions for Pythonic code.  
   <sub>Source: Real Python · Discovered: 2026-12-18</sub>
 - [Quiz: Preventing SQL Injection Attacks With Python](https://realpython.com/quizzes/prevent-python-sql-injection) — Test your knowledge of preventing SQL injection in Python with query parameters, safe query composition, and Psycopg's sql module.  
   <sub>Source: Real Python · Discovered: 2026-12-18</sub>
@@ -515,20 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-10-30</sub>
 - [GPT-6.1 Terra Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gpt-6-1-terra) — Explore GPT-6.1 Terra's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
   <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [Python range(): Represent Numerical Ranges](https://realpython.com/python-range) — Master the Python range() function, see how it works under the hood, and learn when enumerate() or zip() beat ranges in your loops.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [Quiz: Python's Mutable vs Immutable Types: What's the Difference?](https://realpython.com/quizzes/python-mutable-vs-immutable-types) — Find out how Python's mutable and immutable types behave, and see how mutability shapes lists, tuples, dictionaries, and your own classes.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [Quiz: Dictionaries and Arrays: Selecting the Ideal Data Structure](https://realpython.com/quizzes/dicts-arrays-ideal-data-structure) — Test your understanding of Python dictionaries and arrays, from dict, defaultdict, and ChainMap to lists, typed arrays, and bytearray.  
-  <sub>Source: Real Python · Discovered: 2026-10-29</sub>
-- [Build a Python MCP Client to Test Servers From Your Terminal](https://realpython.com/python-mcp-client) — Follow this Python project to build an MCP client that discovers MCP server capabilities and feeds an AI-powered chat with tool calls.  
-  <sub>Source: Real Python · Discovered: 2026-10-28</sub>
-- [Quiz: Creating a Scalable Flask Web Application From Scratch](https://realpython.com/quizzes/create-scalable-flask-web-app) — Test your understanding of Flask project structure, from the application factory and blueprints to Jinja templates and static files.  
-  <sub>Source: Real Python · Discovered: 2026-10-28</sub>
-- [Quiz: Exploring AI Coding Agent Workflows](https://realpython.com/quizzes/exploring-ai-coding-agent-workflows) — Test your understanding of IDE, terminal, PR, and cloud AI coding agents, and learn which workflow fits each development task.  
-  <sub>Source: Real Python · Discovered: 2026-10-27</sub>
-- [ChromaDB: Embeddings and Vector Databases in Python](https://realpython.com/chromadb-vector-database) — Learn what embeddings and vector databases are, then store, query, and filter text with ChromaDB in Python and use it to give an LLM context.  
-  <sub>Source: Real Python · Discovered: 2026-10-26</sub>
 
 ## How updates work
 

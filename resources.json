@@ -480,6 +480,46 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Continuous Integration With Python: An Introduction",
+    "url": "https://realpython.com/python-continuous-integration",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-19T14:00:00Z",
+    "description": "Learn the core concepts of continuous integration and set up Python CI that automatically creates environments, installs dependencies, and runs tests."
+  },
+  {
+    "title": "Gemini Helium Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-gemini-helium",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-19T14:00:00Z",
+    "description": "Explore Gemini Helium's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "INTELLECT-4 Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-intellect-4",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-19T14:00:00Z",
+    "description": "Explore INTELLECT-4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Quiz: Continuous Integration With Python: An Introduction",
+    "url": "https://realpython.com/quizzes/python-continuous-integration",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-19T12:00:00Z",
+    "description": "Test your understanding of continuous integration in Python, from automated builds and unit tests to staging environments and deployable artifacts."
+  },
+  {
+    "title": "Quiz: Django Migrations: A Primer",
+    "url": "https://realpython.com/quizzes/django-migrations-a-primer",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-19T12:00:00Z",
+    "description": "Test your understanding of Django migrations. Practice creating, applying, listing, naming, and unapplying migrations to keep your database in sync."
+  },
+  {
     "title": "Mistral 5 Flash Draws a Python Reading a Book",
     "url": "https://realpython.com/ai-benchmark-mistral-5-flash",
     "source": "Real Python",
@@ -494,6 +534,22 @@
     "category": "Other",
     "discovered": "2026-12-18T14:00:00Z",
     "description": "Explore Mistral 5 Nano's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "NumPy, SciPy, and pandas: Correlation With Python",
+    "url": "https://realpython.com/numpy-scipy-pandas-correlation-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-18T14:00:00Z",
+    "description": "Learn what correlation is and how to calculate it with SciPy, NumPy, and pandas correlation methods, then visualize the results with Matplotlib."
+  },
+  {
+    "title": "Python's filter(): Extract Values From Iterables",
+    "url": "https://realpython.com/python-filter-function",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-18T14:00:00Z",
+    "description": "Learn how Python's filter() works and how to use it effectively, then replace it with list comprehensions and generator expressions for Pythonic code."
   },
   {
     "title": "Quiz: Preventing SQL Injection Attacks With Python",
@@ -1942,61 +1998,5 @@
     "category": "Other",
     "discovered": "2026-10-30T14:00:00Z",
     "description": "Explore GPT-6.1 Terra's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-    "title": "Python range(): Represent Numerical Ranges",
-    "url": "https://realpython.com/python-range",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-30T14:00:00Z",
-    "description": "Master the Python range() function, see how it works under the hood, and learn when enumerate() or zip() beat ranges in your loops."
-  },
-  {
-    "title": "Quiz: Python's Mutable vs Immutable Types: What's the Difference?",
-    "url": "https://realpython.com/quizzes/python-mutable-vs-immutable-types",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-30T12:00:00Z",
-    "description": "Find out how Python's mutable and immutable types behave, and see how mutability shapes lists, tuples, dictionaries, and your own classes."
-  },
-  {
-    "title": "Quiz: Dictionaries and Arrays: Selecting the Ideal Data Structure",
-    "url": "https://realpython.com/quizzes/dicts-arrays-ideal-data-structure",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-29T12:00:00Z",
-    "description": "Test your understanding of Python dictionaries and arrays, from dict, defaultdict, and ChainMap to lists, typed arrays, and bytearray."
-  },
-  {
-    "title": "Build a Python MCP Client to Test Servers From Your Terminal",
-    "url": "https://realpython.com/python-mcp-client",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-28T14:00:00Z",
-    "description": "Follow this Python project to build an MCP client that discovers MCP server capabilities and feeds an AI-powered chat with tool calls."
-  },
-  {
-    "title": "Quiz: Creating a Scalable Flask Web Application From Scratch",
-    "url": "https://realpython.com/quizzes/create-scalable-flask-web-app",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-28T12:00:00Z",
-    "description": "Test your understanding of Flask project structure, from the application factory and blueprints to Jinja templates and static files."
-  },
-  {
-    "title": "Quiz: Exploring AI Coding Agent Workflows",
-    "url": "https://realpython.com/quizzes/exploring-ai-coding-agent-workflows",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-27T12:00:00Z",
-    "description": "Test your understanding of IDE, terminal, PR, and cloud AI coding agents, and learn which workflow fits each development task."
-  },
-  {
-    "title": "ChromaDB: Embeddings and Vector Databases in Python",
-    "url": "https://realpython.com/chromadb-vector-database",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-26T14:00:00Z",
-    "description": "Learn what embeddings and vector databases are, then store, query, and filter text with ChromaDB in Python and use it to give an LLM context."
   }
 ]
