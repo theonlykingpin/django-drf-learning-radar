@@ -480,6 +480,62 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Quiz: AI Red Teaming in Python: Attack Your LLM Agent With PyRIT",
+    "url": "https://realpython.com/quizzes/ai-red-teaming",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-21T12:00:00Z",
+    "description": "Test your understanding of AI red teaming in Python with PyRIT, from prompt injection probes to scoring replies and verifying fixes."
+  },
+  {
+    "title": "Quiz: Using Python datetime to Work With Dates and Times",
+    "url": "https://realpython.com/quizzes/python-datetime",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-21T12:00:00Z",
+    "description": "Practice working with dates and times in Python, from parsing strings and handling time zones to date arithmetic with timedelta and relativedelta."
+  },
+  {
+    "title": "Exploring HTTPS With Python",
+    "url": "https://realpython.com/python-https",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-20T14:00:00Z",
+    "description": "See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority."
+  },
+  {
+    "title": "Hugging Face Transformers: Leverage Open-Source AI in Python",
+    "url": "https://realpython.com/huggingface-transformers",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-20T14:00:00Z",
+    "description": "Get hands-on with Hugging Face Transformers in Python. Download, run, and inspect pretrained open-source AI models, and speed up inference on GPUs."
+  },
+  {
+    "title": "Python's deque: Implement Efficient Queues and Stacks",
+    "url": "https://realpython.com/python-deque",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-20T14:00:00Z",
+    "description": "Use a Python deque to efficiently append and pop elements from both ends of a sequence, build queues and stacks, and set maxlen for history buffers."
+  },
+  {
+    "title": "Python's sum(): The Pythonic Way to Sum Values",
+    "url": "https://realpython.com/python-sum-function",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-20T14:00:00Z",
+    "description": "Learn how to use Python's sum() to add numeric values, concatenate lists and tuples, and pick better alternatives when sum() falls short."
+  },
+  {
+    "title": "Quiz: Asynchronous Tasks With Django and Celery",
+    "url": "https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-20T12:00:00Z",
+    "description": "Test your understanding of Celery in Django. Offload slow work to a task queue, use Redis as a message broker, and send tasks with .delay()."
+  },
+  {
     "title": "Continuous Integration With Python: An Introduction",
     "url": "https://realpython.com/python-continuous-integration",
     "source": "Real Python",
@@ -1942,61 +1998,5 @@
     "category": "Other",
     "discovered": "2026-11-02T12:00:00Z",
     "description": "Test your advanced Git skills: selecting revisions and ranges, stashing work, comparing commits, and rewriting local history safely."
-  },
-  {
-    "title": "Recursion in Python: An Introduction",
-    "url": "https://realpython.com/python-recursion",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-01T14:00:00Z",
-    "description": "Get to grips with Python recursion: what it is, how it works, when to reach for it, and how recursive and iterative solutions compare."
-  },
-  {
-    "title": "Object-Oriented Programming in Python vs Java",
-    "url": "https://realpython.com/oop-in-python-vs-java",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-31T14:00:00Z",
-    "description": "Compare Python vs Java for object-oriented programming and learn how to apply your Java knowledge of classes and objects to Python in a Pythonic way."
-  },
-  {
-    "title": "OpenAI Halves the Price of Its New Everyday AI Model",
-    "url": "https://realpython.com/ai-news-weekly-2026-10-30",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-31T14:00:00Z",
-    "description": "Real Python's weekly AI news for October 24–30, 2026, explained in plain language: Cheaper OpenAI Model, Free Mistral Model, and New Kimi Model."
-  },
-  {
-    "title": "Using the Python zip() Function for Parallel Iteration",
-    "url": "https://realpython.com/python-zip-function",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-31T14:00:00Z",
-    "description": "Learn how to use the Python zip() function to iterate over multiple iterables in parallel, unzip sequences, and build dictionaries with less code."
-  },
-  {
-    "title": "Quiz: Socket Programming in Python",
-    "url": "https://realpython.com/quizzes/socket-programming-in-python",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-31T12:00:00Z",
-    "description": "In this quiz, you'll test your understanding of Python sockets. With this knowledge, you'll be able to create your own client-server applications, handle multiple connections simultaneously, and send messages and data between endpoints."
-  },
-  {
-    "title": "Getters and Setters: Manage Attributes in Python",
-    "url": "https://realpython.com/python-getter-setter",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-30T14:00:00Z",
-    "description": "Learn what Python getter and setter methods are, why properties are usually the better choice, and when getters and setters still make sense."
-  },
-  {
-    "title": "GPT-6.1 Terra Draws a Python Reading a Book",
-    "url": "https://realpython.com/ai-benchmark-gpt-6-1-terra",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-10-30T14:00:00Z",
-    "description": "Explore GPT-6.1 Terra's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
   }
 ]

@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-20 10:50 UTC  
+**Last updated:** 2026-12-21 12:58 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -149,6 +149,20 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Quiz: AI Red Teaming in Python: Attack Your LLM Agent With PyRIT](https://realpython.com/quizzes/ai-red-teaming) — Test your understanding of AI red teaming in Python with PyRIT, from prompt injection probes to scoring replies and verifying fixes.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Quiz: Using Python datetime to Work With Dates and Times](https://realpython.com/quizzes/python-datetime) — Practice working with dates and times in Python, from parsing strings and handling time zones to date arithmetic with timedelta and relativedelta.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Exploring HTTPS With Python](https://realpython.com/python-https) — See how HTTPS keeps your data safe on the internet, then use cryptography to build your own Python HTTPS application and certificate authority.  
+  <sub>Source: Real Python · Discovered: 2026-12-20</sub>
+- [Hugging Face Transformers: Leverage Open-Source AI in Python](https://realpython.com/huggingface-transformers) — Get hands-on with Hugging Face Transformers in Python. Download, run, and inspect pretrained open-source AI models, and speed up inference on GPUs.  
+  <sub>Source: Real Python · Discovered: 2026-12-20</sub>
+- [Python's deque: Implement Efficient Queues and Stacks](https://realpython.com/python-deque) — Use a Python deque to efficiently append and pop elements from both ends of a sequence, build queues and stacks, and set maxlen for history buffers.  
+  <sub>Source: Real Python · Discovered: 2026-12-20</sub>
+- [Python's sum(): The Pythonic Way to Sum Values](https://realpython.com/python-sum-function) — Learn how to use Python's sum() to add numeric values, concatenate lists and tuples, and pick better alternatives when sum() falls short.  
+  <sub>Source: Real Python · Discovered: 2026-12-20</sub>
+- [Quiz: Asynchronous Tasks With Django and Celery](https://realpython.com/quizzes/asynchronous-tasks-with-django-and-celery) — Test your understanding of Celery in Django. Offload slow work to a task queue, use Redis as a message broker, and send tasks with .delay().  
+  <sub>Source: Real Python · Discovered: 2026-12-20</sub>
 - [Continuous Integration With Python: An Introduction](https://realpython.com/python-continuous-integration) — Learn the core concepts of continuous integration and set up Python CI that automatically creates environments, installs dependencies, and runs tests.  
   <sub>Source: Real Python · Discovered: 2026-12-19</sub>
 - [Gemini Helium Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gemini-helium) — Explore Gemini Helium's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
@@ -515,20 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-11-02</sub>
 - [Quiz: Advanced Git Tips for Python Developers](https://realpython.com/quizzes/advanced-git-for-pythonistas) — Test your advanced Git skills: selecting revisions and ranges, stashing work, comparing commits, and rewriting local history safely.  
   <sub>Source: Real Python · Discovered: 2026-11-02</sub>
-- [Recursion in Python: An Introduction](https://realpython.com/python-recursion) — Get to grips with Python recursion: what it is, how it works, when to reach for it, and how recursive and iterative solutions compare.  
-  <sub>Source: Real Python · Discovered: 2026-11-01</sub>
-- [Object-Oriented Programming in Python vs Java](https://realpython.com/oop-in-python-vs-java) — Compare Python vs Java for object-oriented programming and learn how to apply your Java knowledge of classes and objects to Python in a Pythonic way.  
-  <sub>Source: Real Python · Discovered: 2026-10-31</sub>
-- [OpenAI Halves the Price of Its New Everyday AI Model](https://realpython.com/ai-news-weekly-2026-10-30) — Real Python's weekly AI news for October 24–30, 2026, explained in plain language: Cheaper OpenAI Model, Free Mistral Model, and New Kimi Model.  
-  <sub>Source: Real Python · Discovered: 2026-10-31</sub>
-- [Using the Python zip() Function for Parallel Iteration](https://realpython.com/python-zip-function) — Learn how to use the Python zip() function to iterate over multiple iterables in parallel, unzip sequences, and build dictionaries with less code.  
-  <sub>Source: Real Python · Discovered: 2026-10-31</sub>
-- [Quiz: Socket Programming in Python](https://realpython.com/quizzes/socket-programming-in-python) — In this quiz, you'll test your understanding of Python sockets. With this knowledge, you'll be able to create your own client-server applications, handle multiple connections simultaneously, and send messages and data between endpoints.  
-  <sub>Source: Real Python · Discovered: 2026-10-31</sub>
-- [Getters and Setters: Manage Attributes in Python](https://realpython.com/python-getter-setter) — Learn what Python getter and setter methods are, why properties are usually the better choice, and when getters and setters still make sense.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
-- [GPT-6.1 Terra Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gpt-6-1-terra) — Explore GPT-6.1 Terra's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-10-30</sub>
 
 ## How updates work
 
