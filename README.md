@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-21 12:58 UTC  
+**Last updated:** 2026-12-22 12:41 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -149,6 +149,28 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Quiz: Creating a Hash Table in Python Using TDD](https://realpython.com/quizzes/creating-hash-table-python-tdd) — Test your understanding of hash tables in Python, from hash functions and test-driven development with pytest to collisions and resizing.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Quiz: HTTP Requests With Python's urllib.request](https://realpython.com/quizzes/python-urllib-request) — Check your understanding of HTTP requests with Python's urllib.request, from reading headers to decoding response bytes into text, files, and JSON.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [AI Red Teaming in Python: Attack Your LLM Agent With PyRIT](https://realpython.com/ai-red-teaming) — Learn AI red teaming in Python. Point PyRIT at your own LLM agent, run prompt injection attacks, and rerun them to verify your hardening works.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Claude Opus 5.6 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-claude-opus-5-6) — Explore Claude Opus 5.6's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Claude Sonnet 5.6 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-claude-sonnet-5-6) — Explore Claude Sonnet 5.6's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Django Templates: Built-in Tags and Filters](https://realpython.com/django-templates-tags-filters) — Learn how Django templates use built-in tags and filters for conditional blocks, loops, inheritance, and string and list formatting in your HTML.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Linear Algebra in Python: Matrix Inverses and Least Squares](https://realpython.com/python-linear-algebra) — Learn Python linear algebra with scipy.linalg: use determinants and matrix inverses, fit polynomials, and predict car prices with least squares.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Python Descriptors: An Introduction](https://realpython.com/python-descriptors) — Learn what Python descriptors are, how the descriptor protocol and the attribute lookup chain work, and when descriptors come in handy.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Representing Rational Numbers With Python Fractions](https://realpython.com/python-fractions) — Learn how the Python Fraction data type represents rational numbers precisely, avoiding the rounding errors of binary floating-point arithmetic.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Using the "not" Boolean Operator in Python](https://realpython.com/python-not-operator) — Learn how Python's not operator works, how to use it in Boolean and non-Boolean contexts, and how to avoid unnecessary negative logic.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
+- [Using the len() Function in Python](https://realpython.com/len-python-function) — Learn how to use len() in Python with strings, lists, NumPy arrays, and pandas DataFrames, and how to support len() in your own classes.  
+  <sub>Source: Real Python · Discovered: 2026-12-21</sub>
 - [Quiz: AI Red Teaming in Python: Attack Your LLM Agent With PyRIT](https://realpython.com/quizzes/ai-red-teaming) — Test your understanding of AI red teaming in Python with PyRIT, from prompt injection probes to scoring replies and verifying fixes.  
   <sub>Source: Real Python · Discovered: 2026-12-21</sub>
 - [Quiz: Using Python datetime to Work With Dates and Times](https://realpython.com/quizzes/python-datetime) — Practice working with dates and times in Python, from parsing strings and handling time zones to date arithmetic with timedelta and relativedelta.  
@@ -507,28 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-11-06</sub>
 - [Regular Expressions: Regexes in Python (Part 1)](https://realpython.com/regex-python) — Learn regex matching in Python with re.search(), and use metacharacters, groups, lookarounds, and flags to find complex patterns in strings.  
   <sub>Source: Real Python · Discovered: 2026-11-06</sub>
-- [Regular Expressions: Regexes in Python (Part 2)](https://realpython.com/regex-python-part-2) — Explore more regex tools in Python, including the re module's search, substitution, and utility functions, compiled regexes, and match objects.  
-  <sub>Source: Real Python · Discovered: 2026-11-06</sub>
-- [Quiz: LBYL vs EAFP: Preventing or Handling Errors in Python](https://realpython.com/quizzes/python-lbyl-vs-eafp) — Test your grasp of Python's LBYL and EAFP coding styles, and learn when to prevent errors and when to handle them in your code.  
-  <sub>Source: Real Python · Discovered: 2026-11-06</sub>
-- [The Real Python Podcast – Episode #318: Free-Threaded Python: Why Python Devs Should Know About the ABI](https://realpython.com/podcasts/rpp/318) — Why should every Python developer know about the CPython ABI? This week on the show, we speak with Nathan Goldbaum about free-threaded Python and the changes to the Python Application Binary Interface.  
-  <sub>Source: Real Python · Discovered: 2026-11-06</sub>
-- [Beautiful Soup: Build a Web Scraper With Python](https://realpython.com/beautiful-soup-web-scraper-python) — Build a Python web scraper with Requests and Beautiful Soup. Learn to fetch a page's HTML and extract the specific data you're interested in.  
-  <sub>Source: Real Python · Discovered: 2026-11-05</sub>
-- [Polars vs pandas: What's the Difference?](https://realpython.com/polars-vs-pandas) — Discover the key differences in Polars vs pandas to help you choose the right Python library for faster, more efficient data analysis.  
-  <sub>Source: Real Python · Discovered: 2026-11-05</sub>
-- [Quiz: Beautiful Soup: Build a Web Scraper With Python](https://realpython.com/quizzes/beautiful-soup-web-scraper-python) — In this quiz, you'll test your understanding of web scraping using Python. By working through this quiz, you'll revisit how to inspect the HTML structure of a target site, decipher data encoded in URLs, and use Requests and Beautiful Soup …  
-  <sub>Source: Real Python · Discovered: 2026-11-05</sub>
-- [An Effective Python Development Environment](https://realpython.com/effective-python-environment) — Choose a Python development environment that helps you get coding. Find tutorials and courses on editors, uv, virtual environments, and useful tools.  
-  <sub>Source: Real Python · Discovered: 2026-11-04</sub>
-- [Quiz: Converting Documents to Markdown With MarkItDown](https://realpython.com/quizzes/converting-documents-markdown-markitdown) — Check your MarkItDown skills. Convert documents to LLM-ready Markdown, use the MCP server, and get image descriptions. Try the quiz.  
-  <sub>Source: Real Python · Discovered: 2026-11-03</sub>
-- [Python 3.15 Ships and Other Python News for November 2026](https://realpython.com/python-news-november-2026) — Python 3.15 ships, 3.16 eyes None-aware operators, eight broken CA keys trigger security releases, and Anthropic drops temperature.  
-  <sub>Source: Real Python · Discovered: 2026-11-02</sub>
-- [SimPy: Simulating Real-World Processes With Python](https://realpython.com/simpy-simulating-with-python) — Use the SimPy package to model real-world processes in Python, then design and run a simulation that shows where a system gets congested.  
-  <sub>Source: Real Python · Discovered: 2026-11-02</sub>
-- [Quiz: Advanced Git Tips for Python Developers](https://realpython.com/quizzes/advanced-git-for-pythonistas) — Test your advanced Git skills: selecting revisions and ranges, stashing work, comparing commits, and rewriting local history safely.  
-  <sub>Source: Real Python · Discovered: 2026-11-02</sub>
 
 ## How updates work
 
