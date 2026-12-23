@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-22 12:41 UTC  
+**Last updated:** 2026-12-23 12:18 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Creating a Hash Table in Python Using TDD](https://realpython.com/courses/creating-hash-table-python-tdd) — Build a hash table in Python from scratch with test-driven development, from hash functions to collisions and resizing by the load factor.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
 - [Python Class Constructors: Control Your Object Instantiation](https://realpython.com/python-class-constructor) — Learn how a Python class constructor works, from creating an instance with .__new__() to initializing it with .__init__(), and when to override each.  
   <sub>Source: Real Python · Discovered: 2026-12-16</sub>
 - [Python Metaclasses](https://realpython.com/python-metaclasses) — How Python's metaclasses work as an OOP concept, what they are good for—and why you might want to avoid them in your own programs.  
@@ -128,6 +130,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Deployment & Performance
 
+- [Quiz: Caching in Python Using the LRU Cache Strategy](https://realpython.com/quizzes/lru-cache-python) — Test your understanding of caching in Python with the @lru_cache decorator, LRU eviction, memoization, and cache expiration.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
 - [The Real Python Podcast – Episode #320: Optimizing Python Performance & Building a Django Static Site](https://realpython.com/podcasts/rpp/320) — What goes into moving from profiling the performance of a Python program to optimizing it? What are common techniques you should consider for speeding up your code, and which ones should you avoid? Christopher Trudeau is back on the show t…  
   <sub>Source: Real Python · Discovered: 2026-11-27</sub>
 - [Scientific Python: Using SciPy for Optimization](https://realpython.com/python-scipy-cluster-optimize) — Learn how the SciPy ecosystem differs from the SciPy library, then install SciPy and use its clustering and optimization modules in Python.  
@@ -149,6 +153,28 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Quiz: AI Agent Memory in Python: A Primer](https://realpython.com/quizzes/ai-agent-memory) — Test your understanding of AI agent memory in Python, from short-term and long-term memory to letting an agent save, update, and forget its own facts.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Build a Command-Line To-Do App With Python and Typer](https://realpython.com/python-typer-cli) — Create a command-line to-do app with Python and Typer. You'll learn the basics of Typer, a versatile library for building CLI applications.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Build a Django Front End With Bulma – Part 2](https://realpython.com/django-social-front-end-2) — Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Build a Social Network With Django – Part 1](https://realpython.com/django-social-network-1) — Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Build and Handle POST Requests in Django – Part 3](https://realpython.com/django-social-post-3) — Handle Django POST requests with follow and unfollow buttons, then add a model for short text posts to the social network you're building.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Build and Submit HTML Forms With Django – Part 4](https://realpython.com/django-social-forms-4) — Finish your social network by building Django forms in this tutorial. You'll submit dweets, display helpful error messages, and set up dynamic URLs.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Django Templates: Implementing Custom Tags and Filters](https://realpython.com/django-template-custom-tags-filters) — Write your own Django template custom tags and filters, including simple tags, inclusion tags, block tags, and autoescape-aware filters.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Draw the Mandelbrot Set in Python](https://realpython.com/mandelbrot-set-python) — Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Python's zipfile: Manipulate Your ZIP Files Efficiently](https://realpython.com/python-zipfile) — Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [The Python math Module: Everything You Need to Know](https://realpython.com/python-math-module) — Learn to use the Python math module for constants, factorials, powers, and logarithms, and see how it compares to cmath and NumPy.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
+- [Using the Python defaultdict Type for Handling Missing Keys](https://realpython.com/python-defaultdict) — Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries.  
+  <sub>Source: Real Python · Discovered: 2026-12-22</sub>
 - [Quiz: Creating a Hash Table in Python Using TDD](https://realpython.com/quizzes/creating-hash-table-python-tdd) — Test your understanding of hash tables in Python, from hash functions and test-driven development with pytest to collisions and resizing.  
   <sub>Source: Real Python · Discovered: 2026-12-22</sub>
 - [Quiz: HTTP Requests With Python's urllib.request](https://realpython.com/quizzes/python-urllib-request) — Check your understanding of HTTP requests with Python's urllib.request, from reading headers to decoding response bytes into text, files, and JSON.  
@@ -503,32 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-11-10</sub>
 - [Gemini 4 Carbon Explained: Google's Model That Thinks Longer](https://realpython.com/gemini-4-carbon) — Gemini 4 Carbon is Google's new reasoning model. Learn what it is, what it costs, and how to call it from Python with the google-genai SDK.  
   <sub>Source: Real Python · Discovered: 2026-11-10</sub>
-- [Quiz: Getting Started With Git](https://realpython.com/quizzes/getting-started-with-git) — Test your Git basics, from configuring your identity and committing changes to rewriting history and ignoring files you don't need.  
-  <sub>Source: Real Python · Discovered: 2026-11-10</sub>
-- [Quiz: Python Coding Interview Practice: Hashing, Pointers, and Windows](https://realpython.com/quizzes/coding-interview-practice-hashing-two-pointers-sliding-windows) — Check your grasp of hashing, two pointers, and sliding windows, and learn to pick an approach from a problem's time and space constraints.  
-  <sub>Source: Real Python · Discovered: 2026-11-10</sub>
-- [Quiz: Python Coding Interview Practice: Prefix Sums and Binary Search](https://realpython.com/quizzes/coding-interview-practice-prefix-sums-binary-search) — Check your grasp of prefix sums and binary search, and learn to pick between them from a problem's values, ordering, and time bounds.  
-  <sub>Source: Real Python · Discovered: 2026-11-10</sub>
-- [TDD With AI Agents: Design the Tests First, Let the Agent Implement](https://realpython.com/tdd-ai-agents) — Learn how to use test-driven development (TDD) with AI agents in Python. Design the tests first, then let a coding agent write code that passes them.  
-  <sub>Source: Real Python · Discovered: 2026-11-09</sub>
-- [Quiz: TDD With AI Agents: Design the Tests First, Let the Agent Implement](https://realpython.com/quizzes/tdd-ai-agents) — Check your grasp of TDD with AI agents in Python. Write the contract and tests first, then let a coding agent implement code that passes them.  
-  <sub>Source: Real Python · Discovered: 2026-11-09</sub>
-- [Memory Management in Python](https://realpython.com/python-memory-management) — Take a deep dive into Python memory management and learn how CPython allocates and frees memory for your objects with arenas, pools, and blocks.  
-  <sub>Source: Real Python · Discovered: 2026-11-08</sub>
-- [Absolute vs Relative Imports in Python](https://realpython.com/absolute-vs-relative-python-imports) — Compare Python relative imports with absolute imports, weigh the pros and cons of each, and learn best practices for writing clean import statements.  
-  <sub>Source: Real Python · Discovered: 2026-11-07</sub>
-- [Managing Multiple Python Versions With pyenv](https://realpython.com/intro-to-pyenv) — Learn how to use pyenv to manage multiple Python versions, prevent conflicts, and keep your projects compatible and development smooth.  
-  <sub>Source: Real Python · Discovered: 2026-11-07</sub>
-- [Thonny: The Beginner-Friendly Python Editor](https://realpython.com/python-thonny) — Learn how to use Thonny, the free Python IDE built for beginners, to write, run, and debug your code with its step-by-step debugger.  
-  <sub>Source: Real Python · Discovered: 2026-11-07</sub>
-- [Quiz: Managing Multiple Python Versions With pyenv](https://realpython.com/quizzes/intro-to-pyenv) — Test your knowledge of pyenv with this quiz and see how well you can manage multiple Python versions, virtual environments, and dependencies.  
-  <sub>Source: Real Python · Discovered: 2026-11-07</sub>
-- [A Fake Claude Code Extension Tried to Open a Backdoor to Your PC](https://realpython.com/ai-news-weekly-2026-11-06) — Real Python's weekly AI news for October 31–November 6, 2026, explained in plain language: A Rigged AI Add-On, an AI Bug Hunter, and Siri Opens Up.  
-  <sub>Source: Real Python · Discovered: 2026-11-06</sub>
-- [Introduction to Python SQL Libraries](https://realpython.com/python-sql-libraries) — Connect to SQLite, MySQL, and PostgreSQL databases with Python SQL libraries, then run common queries from a single Python application.  
-  <sub>Source: Real Python · Discovered: 2026-11-06</sub>
-- [Regular Expressions: Regexes in Python (Part 1)](https://realpython.com/regex-python) — Learn regex matching in Python with re.search(), and use metacharacters, groups, lookarounds, and flags to find complex patterns in strings.  
-  <sub>Source: Real Python · Discovered: 2026-11-06</sub>
 
 ## How updates work
 

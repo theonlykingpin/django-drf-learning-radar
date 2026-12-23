@@ -112,6 +112,14 @@
     "description": "DRF JWT AUTHENTICATION MANAGEMENT SYSTEM YouTube"
   },
   {
+    "title": "Creating a Hash Table in Python Using TDD",
+    "url": "https://realpython.com/courses/creating-hash-table-python-tdd",
+    "source": "Real Python",
+    "category": "Courses \u0026 Training",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Build a hash table in Python from scratch with test-driven development, from hash functions to collisions and resizing by the load factor."
+  },
+  {
     "title": "Python Class Constructors: Control Your Object Instantiation",
     "url": "https://realpython.com/python-class-constructor",
     "source": "Real Python",
@@ -392,6 +400,14 @@
     "description": "Learn how to test Python code with unittest, doctest, pytest, and mock objects. Set up continuous integration with GitHub Actions and Docker."
   },
   {
+    "title": "Quiz: Caching in Python Using the LRU Cache Strategy",
+    "url": "https://realpython.com/quizzes/lru-cache-python",
+    "source": "Real Python",
+    "category": "Deployment \u0026 Performance",
+    "discovered": "2026-12-23T12:00:00Z",
+    "description": "Test your understanding of caching in Python with the @lru_cache decorator, LRU eviction, memoization, and cache expiration."
+  },
+  {
     "title": "The Real Python Podcast – Episode #320: Optimizing Python Performance \u0026 Building a Django Static Site",
     "url": "https://realpython.com/podcasts/rpp/320",
     "source": "Real Python",
@@ -478,6 +494,94 @@
     "category": "Official Documentation",
     "discovered": "2026-10-30T05:42:46.45323262Z",
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
+  },
+  {
+    "title": "Quiz: AI Agent Memory in Python: A Primer",
+    "url": "https://realpython.com/quizzes/ai-agent-memory",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-23T12:00:00Z",
+    "description": "Test your understanding of AI agent memory in Python, from short-term and long-term memory to letting an agent save, update, and forget its own facts."
+  },
+  {
+    "title": "Build a Command-Line To-Do App With Python and Typer",
+    "url": "https://realpython.com/python-typer-cli",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Create a command-line to-do app with Python and Typer. You'll learn the basics of Typer, a versatile library for building CLI applications."
+  },
+  {
+    "title": "Build a Django Front End With Bulma – Part 2",
+    "url": "https://realpython.com/django-social-front-end-2",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Continue building a Django social network with routing, views, and templates, then style the Django front end using the Bulma CSS framework."
+  },
+  {
+    "title": "Build a Social Network With Django – Part 1",
+    "url": "https://realpython.com/django-social-network-1",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Build a Django social network for your portfolio. You'll extend the User model with profiles, tailor the admin, and create profiles with signals."
+  },
+  {
+    "title": "Build and Handle POST Requests in Django – Part 3",
+    "url": "https://realpython.com/django-social-post-3",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Handle Django POST requests with follow and unfollow buttons, then add a model for short text posts to the social network you're building."
+  },
+  {
+    "title": "Build and Submit HTML Forms With Django – Part 4",
+    "url": "https://realpython.com/django-social-forms-4",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Finish your social network by building Django forms in this tutorial. You'll submit dweets, display helpful error messages, and set up dynamic URLs."
+  },
+  {
+    "title": "Django Templates: Implementing Custom Tags and Filters",
+    "url": "https://realpython.com/django-template-custom-tags-filters",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Write your own Django template custom tags and filters, including simple tags, inclusion tags, block tags, and autoescape-aware filters."
+  },
+  {
+    "title": "Draw the Mandelbrot Set in Python",
+    "url": "https://realpython.com/mandelbrot-set-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Visualize the famous Mandelbrot set with Python's Matplotlib and Pillow, and learn to draw the fractal in black and white, grayscale, and color."
+  },
+  {
+    "title": "Python's zipfile: Manipulate Your ZIP Files Efficiently",
+    "url": "https://realpython.com/python-zipfile",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Use Python's zipfile module to read, write, compress, and extract ZIP files, with hands-on examples built on the standard library."
+  },
+  {
+    "title": "The Python math Module: Everything You Need to Know",
+    "url": "https://realpython.com/python-math-module",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Learn to use the Python math module for constants, factorials, powers, and logarithms, and see how it compares to cmath and NumPy."
+  },
+  {
+    "title": "Using the Python defaultdict Type for Handling Missing Keys",
+    "url": "https://realpython.com/python-defaultdict",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-22T14:00:00Z",
+    "description": "Learn how the Python defaultdict type handles missing keys, and use it to group, count, and accumulate values in your dictionaries."
   },
   {
     "title": "Quiz: Creating a Hash Table in Python Using TDD",
@@ -1894,109 +1998,5 @@
     "category": "Other",
     "discovered": "2026-11-10T14:00:00Z",
     "description": "Gemini 4 Carbon is Google's new reasoning model. Learn what it is, what it costs, and how to call it from Python with the google-genai SDK."
-  },
-  {
-    "title": "Quiz: Getting Started With Git",
-    "url": "https://realpython.com/quizzes/getting-started-with-git",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-10T12:00:00Z",
-    "description": "Test your Git basics, from configuring your identity and committing changes to rewriting history and ignoring files you don't need."
-  },
-  {
-    "title": "Quiz: Python Coding Interview Practice: Hashing, Pointers, and Windows",
-    "url": "https://realpython.com/quizzes/coding-interview-practice-hashing-two-pointers-sliding-windows",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-10T12:00:00Z",
-    "description": "Check your grasp of hashing, two pointers, and sliding windows, and learn to pick an approach from a problem's time and space constraints."
-  },
-  {
-    "title": "Quiz: Python Coding Interview Practice: Prefix Sums and Binary Search",
-    "url": "https://realpython.com/quizzes/coding-interview-practice-prefix-sums-binary-search",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-10T12:00:00Z",
-    "description": "Check your grasp of prefix sums and binary search, and learn to pick between them from a problem's values, ordering, and time bounds."
-  },
-  {
-    "title": "TDD With AI Agents: Design the Tests First, Let the Agent Implement",
-    "url": "https://realpython.com/tdd-ai-agents",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-09T14:00:00Z",
-    "description": "Learn how to use test-driven development (TDD) with AI agents in Python. Design the tests first, then let a coding agent write code that passes them."
-  },
-  {
-    "title": "Quiz: TDD With AI Agents: Design the Tests First, Let the Agent Implement",
-    "url": "https://realpython.com/quizzes/tdd-ai-agents",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-09T12:00:00Z",
-    "description": "Check your grasp of TDD with AI agents in Python. Write the contract and tests first, then let a coding agent implement code that passes them."
-  },
-  {
-    "title": "Memory Management in Python",
-    "url": "https://realpython.com/python-memory-management",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-08T14:00:00Z",
-    "description": "Take a deep dive into Python memory management and learn how CPython allocates and frees memory for your objects with arenas, pools, and blocks."
-  },
-  {
-    "title": "Absolute vs Relative Imports in Python",
-    "url": "https://realpython.com/absolute-vs-relative-python-imports",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-07T14:00:00Z",
-    "description": "Compare Python relative imports with absolute imports, weigh the pros and cons of each, and learn best practices for writing clean import statements."
-  },
-  {
-    "title": "Managing Multiple Python Versions With pyenv",
-    "url": "https://realpython.com/intro-to-pyenv",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-07T14:00:00Z",
-    "description": "Learn how to use pyenv to manage multiple Python versions, prevent conflicts, and keep your projects compatible and development smooth."
-  },
-  {
-    "title": "Thonny: The Beginner-Friendly Python Editor",
-    "url": "https://realpython.com/python-thonny",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-07T14:00:00Z",
-    "description": "Learn how to use Thonny, the free Python IDE built for beginners, to write, run, and debug your code with its step-by-step debugger."
-  },
-  {
-    "title": "Quiz: Managing Multiple Python Versions With pyenv",
-    "url": "https://realpython.com/quizzes/intro-to-pyenv",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-07T12:00:00Z",
-    "description": "Test your knowledge of pyenv with this quiz and see how well you can manage multiple Python versions, virtual environments, and dependencies."
-  },
-  {
-    "title": "A Fake Claude Code Extension Tried to Open a Backdoor to Your PC",
-    "url": "https://realpython.com/ai-news-weekly-2026-11-06",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-06T14:00:00Z",
-    "description": "Real Python's weekly AI news for October 31–November 6, 2026, explained in plain language: A Rigged AI Add-On, an AI Bug Hunter, and Siri Opens Up."
-  },
-  {
-    "title": "Introduction to Python SQL Libraries",
-    "url": "https://realpython.com/python-sql-libraries",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-06T14:00:00Z",
-    "description": "Connect to SQLite, MySQL, and PostgreSQL databases with Python SQL libraries, then run common queries from a single Python application."
-  },
-  {
-    "title": "Regular Expressions: Regexes in Python (Part 1)",
-    "url": "https://realpython.com/regex-python",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-06T14:00:00Z",
-    "description": "Learn regex matching in Python with re.search(), and use metacharacters, groups, lookarounds, and flags to find complex patterns in strings."
   }
 ]
