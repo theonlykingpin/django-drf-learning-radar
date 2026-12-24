@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-23 12:18 UTC  
+**Last updated:** 2026-12-24 12:27 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Providing Multiple Constructors in Your Python Classes](https://realpython.com/python-multiple-constructors) — Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
 - [Creating a Hash Table in Python Using TDD](https://realpython.com/courses/creating-hash-table-python-tdd) — Build a hash table in Python from scratch with test-driven development, from hash functions to collisions and resizing by the load factor.  
   <sub>Source: Real Python · Discovered: 2026-12-22</sub>
 - [Python Class Constructors: Control Your Object Instantiation](https://realpython.com/python-class-constructor) — Learn how a Python class constructor works, from creating an instance with .__new__() to initializing it with .__init__(), and when to override each.  
@@ -153,7 +155,27 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [AI Agent Memory in Python: A Primer](https://realpython.com/ai-agent-memory) — Learn how AI agent memory works in Python: short-term vs long-term memory, and how an agent can save, search, and forget its own memories.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Build a Platform Game in Python With Arcade](https://realpython.com/platformer-python-arcade) — Build a platform game with the Python arcade library. You'll design levels, source game assets, and add advanced features like enemies and joysticks.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Manage Your To-Do Lists Using Python and Django](https://realpython.com/django-todo-lists) — Build a Django to-do list app step by step. You'll design a data model, use the admin interface, and create, update, and delete items.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Modulo String Formatting in Python](https://realpython.com/python-modulo-string-formatting) — Use the Python modulo operator for string formatting to convert values, align output, and understand the % syntax you'll find in older codebases.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Null in Python: Understanding Python's NoneType Object](https://realpython.com/null-in-python) — Learn how None acts as the null in Python, how to test for it, when to use it as a default parameter, and what NoneType means in tracebacks.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Prettify Your Data Structures With Pretty Print in Python](https://realpython.com/python-pretty-print) — Use Python's pprint module to pretty print dictionaries, lists, and JSON data, and tune the output with parameters like depth, indent, and width.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Python Zip Imports: Distribute Modules and Packages Quickly](https://realpython.com/python-zip-import) — Learn how Python Zip imports work, how to bundle modules and packages into importable ZIP files, and how to load that code with zipimport.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Python's all(): Check Your Iterables for Truthiness](https://realpython.com/python-all) — Learn how to use Python's all() function to check if all the items in an iterable are truthy, and explore practical examples and common use cases.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Python's zipapp: Build Executable Zip Applications](https://realpython.com/python-zipapp) — Learn what Python Zip applications are, build them with zipapp from the standard library, and compare third-party tools such as pex and shiv.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
 - [Quiz: AI Agent Memory in Python: A Primer](https://realpython.com/quizzes/ai-agent-memory) — Test your understanding of AI agent memory in Python, from short-term and long-term memory to letting an agent save, update, and forget its own facts.  
+  <sub>Source: Real Python · Discovered: 2026-12-23</sub>
+- [Quiz: Null in Python: Understanding Python's NoneType Object](https://realpython.com/quizzes/null-in-python) — Learn how None works as the null in Python, when to use it as a default parameter, how to test for it, and what NoneType means in your traceback.  
   <sub>Source: Real Python · Discovered: 2026-12-23</sub>
 - [Build a Command-Line To-Do App With Python and Typer](https://realpython.com/python-typer-cli) — Create a command-line to-do app with Python and Typer. You'll learn the basics of Typer, a versatile library for building CLI applications.  
   <sub>Source: Real Python · Discovered: 2026-12-22</sub>
@@ -507,28 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-11-17</sub>
 - [Quiz: Understanding Python Namespace Packages](https://realpython.com/quizzes/understanding-python-namespace-packages) — Test your understanding of Python namespace packages, how they differ from regular packages, and how to build, publish, and install them with uv.  
   <sub>Source: Real Python · Discovered: 2026-11-17</sub>
-- [Anthropic and Google Make Their Best AI Models Cheaper](https://realpython.com/ai-news-weekly-2026-11-13) — Real Python's weekly AI news for November 7–13, 2026, explained in plain language: Cheaper Claude, Google's Strongest Gemini, and a Faster Gemini.  
-  <sub>Source: Real Python · Discovered: 2026-11-13</sub>
-- [Get Started With Meta Muse in Python: Spark and Glimmer](https://realpython.com/meta-muse-python) — Get started with Meta Muse in Python. Make your first Muse Spark call, then add streaming, images, and tool calls, and try the open-weights Glimmer.  
-  <sub>Source: Real Python · Discovered: 2026-11-13</sub>
-- [Quiz: Working With JSON in Python](https://realpython.com/quizzes/working-json-data-python) — Test your understanding of Python's json module, from serializing and deserializing data to encoding and decoding custom types.  
-  <sub>Source: Real Python · Discovered: 2026-11-13</sub>
-- [The Real Python Podcast – Episode #319: Mentoring Developers Beyond the Code With Tim Schilling](https://realpython.com/podcasts/rpp/319) — What's it take to be a mentor to developers? Where in an engineer's career can a mentor make an impact? This week we speak with Tim Schilling, Django Steering Council member and Djangonaut Space administrator, about mentoring Python develo…  
-  <sub>Source: Real Python · Discovered: 2026-11-13</sub>
-- [Learn With Mentor AI: Working Through a Coding Exercise](https://realpython.com/mentor-ai-coding-exercise) — Learn how to use Mentor AI on a Real Python coding exercise. Ask why a test failed, get hints instead of the answer, and check your understanding.  
-  <sub>Source: Real Python · Discovered: 2026-11-12</sub>
-- [Quiz: Learn With Mentor AI: Working Through a Coding Exercise](https://realpython.com/quizzes/mentor-ai-coding-exercise) — Practice getting unstuck on a Python coding exercise with Mentor AI, from mutable default arguments to checking for None with is.  
-  <sub>Source: Real Python · Discovered: 2026-11-12</sub>
-- [Python HTTPX: Making HTTP Requests With HTTPX2](https://realpython.com/python-httpx) — Learn how to use Python HTTPX (now HTTPX2) to make HTTP requests, send async calls, set safe timeouts, stream large downloads, and enable HTTP/2.  
-  <sub>Source: Real Python · Discovered: 2026-11-11</sub>
-- [Quiz: Python HTTPX: Making HTTP Requests With HTTPX2](https://realpython.com/quizzes/python-httpx) — Test your knowledge of Python HTTPX2 by reusing clients, sending async requests, setting timeouts, streaming responses, and enabling HTTP/2.  
-  <sub>Source: Real Python · Discovered: 2026-11-11</sub>
-- [Claude Fable 5.2 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-claude-fable-5-2) — Explore Claude Fable 5.2's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-10</sub>
-- [Gemini 4 Carbon Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gemini-4-carbon) — Explore Gemini 4 Carbon's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-10</sub>
-- [Gemini 4 Carbon Explained: Google's Model That Thinks Longer](https://realpython.com/gemini-4-carbon) — Gemini 4 Carbon is Google's new reasoning model. Learn what it is, what it costs, and how to call it from Python with the google-genai SDK.  
-  <sub>Source: Real Python · Discovered: 2026-11-10</sub>
 
 ## How updates work
 
