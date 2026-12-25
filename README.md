@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-24 12:27 UTC  
+**Last updated:** 2026-12-25 12:12 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Quiz: Python's Magic Methods: Leverage Their Power in Your Classes](https://realpython.com/quizzes/python-magic-methods) — In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to customize the behavior of your classes.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
 - [Providing Multiple Constructors in Your Python Classes](https://realpython.com/python-multiple-constructors) — Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods.  
   <sub>Source: Real Python · Discovered: 2026-12-23</sub>
 - [Creating a Hash Table in Python Using TDD](https://realpython.com/courses/creating-hash-table-python-tdd) — Build a hash table in Python from scratch with test-driven development, from hash functions to collisions and resizing by the load factor.  
@@ -132,6 +134,10 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Deployment & Performance
 
+- [Build Robust Continuous Integration With Docker and Friends](https://realpython.com/docker-continuous-integration) — Build a robust Docker continuous integration pipeline for a Python web app with Flask and Redis, using Docker Compose and GitHub Actions.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
+- [Profiling in Python: How to Find Performance Bottlenecks](https://realpython.com/python-profiling) — Learn Python profiling with timeit, cProfile, Pyinstrument, and perf to find performance bottlenecks in your code before you start optimizing it.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
 - [Quiz: Caching in Python Using the LRU Cache Strategy](https://realpython.com/quizzes/lru-cache-python) — Test your understanding of caching in Python with the @lru_cache decorator, LRU eviction, memoization, and cache expiration.  
   <sub>Source: Real Python · Discovered: 2026-12-23</sub>
 - [The Real Python Podcast – Episode #320: Optimizing Python Performance & Building a Django Static Site](https://realpython.com/podcasts/rpp/320) — What goes into moving from profiling the performance of a Python program to optimizing it? What are common techniques you should consider for speeding up your code, and which ones should you avoid? Christopher Trudeau is back on the show t…  
@@ -152,9 +158,27 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework tutorial · Discovered: 2024-12-20</sub>
 - [Building and Scaling an AI Startup with Async Django | Dr. Piotr Gryko - YouTube](https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3VkdaZnA2Z2pXUWVROWhhU0ltRjRHRU94ZC1MUU5oR0NuUmF4cDUzRHFCZXhUT2tPX2ZGS1A0R0xmQ1VrSUxJczR3?oc=5) — Building and Scaling an AI Startup with Async Django | Dr. Piotr Gryko YouTube  
   <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2024-11-24</sub>
+- [Build a fully production ready machine learning app with Python Django, React, and Docker - Towards Data Science](https://news.google.com/rss/articles/CBMizAFBVV95cUxQTmJzaTNMcG5XNktuNkhiYmprbG9lRUZDZV9iZ0l2bDVjc0JYbUFncEZqWlNQRWtDNGROcXJ5c0dNQVZVMzBCakNyb1RvbElqNmFIei1raVRjNkJrRUVHRFpnOGhCVHBRRVUtODlwNU81Um54c0xhN1JyUGxTY3lKQWtTcVdQd3RsRmJSbUVSZXlWNFFCeDIyX2g1Q1ExcV9ST2ZiVWU3OG5Xb3FRSEUzNjlTcGlXN2xobm9PRGI5T1ZNZ1g3UmE5ckVQaUc?oc=5) — Build a fully production ready machine learning app with Python Django, React, and Docker Towards Data Science  
+  <sub>Source: Google News search: Django REST framework YouTube · Discovered: 2020-09-03</sub>
 
 ## Other
 
+- [Quiz: Python Bindings: Calling C or C++ From Python](https://realpython.com/quizzes/python-bindings-overview) — Test your understanding of Python bindings, from marshaling data and managing memory to calling C and C++ with ctypes, CFFI, PyBind11, and Cython.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
+- [Generate Beautiful QR Codes With Python](https://realpython.com/python-generate-qr-code) — Use Python to generate QR code images with Segno, then adjust their size, border, and colors, rotate them, and add animated backgrounds.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
+- [Hy4.1 flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-hy4-1-flash) — Explore Hy4.1 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
+- [LBYL vs EAFP: Preventing or Handling Errors in Python](https://realpython.com/python-lbyl-vs-eafp) — Choose your Python coding style: look before you leap (LBYL) vs easier to ask forgiveness than permission (EAFP). See clear pros, cons, and examples.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
+- [Pydantic: Simplifying Data Validation in Python](https://realpython.com/python-pydantic) — Use Python's Pydantic library to parse, validate, and serialize data with models, custom validators, validated functions, and environment settings.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
+- [Python != Is Not is not: Comparing Objects in Python](https://realpython.com/python-is-identity-vs-equality) — Learn when to use the Python is, is not, ==, and != operators, and see how object identity, equality, and interning work under the hood.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
+- [What Does if __name__ == "__main__" Do in Python?](https://realpython.com/if-name-main-python) — See how Python's if __name__ == "__main__" check runs code only when a file is executed, keeping imports clean and giving scripts a clear entry point.  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
+- [Quiz: Pydantic: Simplifying Data Validation in Python](https://realpython.com/quizzes/python-pydantic) — In this quiz, you'll test your understanding of Pydantic, a powerful data validation library for Python. You'll revisit concepts such as working with data schemas, writing custom validators, validating function arguments, and managing sett…  
+  <sub>Source: Real Python · Discovered: 2026-12-24</sub>
 - [AI Agent Memory in Python: A Primer](https://realpython.com/ai-agent-memory) — Learn how AI agent memory works in Python: short-term vs long-term memory, and how an agent can save, search, and forget its own memories.  
   <sub>Source: Real Python · Discovered: 2026-12-23</sub>
 - [Build a Platform Game in Python With Arcade](https://realpython.com/platformer-python-arcade) — Build a platform game with the Python arcade library. You'll design levels, source game assets, and add advanced features like enemies and joysticks.  
@@ -505,30 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-11-21</sub>
 - [OpenAI Cuts the Price of Its Best AI Model by 20 Percent](https://realpython.com/ai-news-weekly-2026-11-20) — Real Python's weekly AI news for November 14–20, 2026, explained in plain language: Cheaper GPT-6.2, a Poisoned AI Toolkit, and Gemini 4 Neon.  
   <sub>Source: Real Python · Discovered: 2026-11-20</sub>
-- [Quiz: Python Practice Problems: Parsing CSV Files](https://realpython.com/quizzes/python-interview-problem-parsing-csv-files) — Practice parsing CSV files in Python with the csv module, generators, pytest, and pandas, and get ready to discuss your solutions in an interview.  
-  <sub>Source: Real Python · Discovered: 2026-11-20</sub>
-- [Build an AI Agent From Scratch in Python: The Agentic Loop](https://realpython.com/agentic-loop) — Learn how the agentic loop works by building a Python AI agent from scratch, with conversation context and tool calling in about 90 lines of code.  
-  <sub>Source: Real Python · Discovered: 2026-11-19</sub>
-- [Data Management With Python, SQLite, and SQLAlchemy](https://realpython.com/python-sqlite-sqlalchemy) — Store and retrieve data with Python, SQLite, and SQLAlchemy. You'll compare flat files with SQL and work with your data as Python objects.  
-  <sub>Source: Real Python · Discovered: 2026-11-19</sub>
-- [Hy4 flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-hy4-flash) — Explore Hy4 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-19</sub>
-- [Quiz: Exploring the Python math Module](https://realpython.com/quizzes/exploring-python-math-module) — Test your knowledge of Python's math module, from constants and rounding to logarithms, gcd(), and isqrt(), plus how it compares with cmath and NumPy.  
-  <sub>Source: Real Python · Discovered: 2026-11-19</sub>
-- [Combining Data in pandas With merge(), .join(), and concat()](https://realpython.com/pandas-merge-join-and-concat) — Learn how to combine data in pandas with merge(), .join(), and concat(), and when to use each one to unify your Series and DataFrame objects.  
-  <sub>Source: Real Python · Discovered: 2026-11-18</sub>
-- [GPT-6.2 Astra Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gpt-6-2-astra) — Explore GPT-6.2 Astra's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-18</sub>
-- [GPT-6.2 Sol Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gpt-6-2-sol) — Explore GPT-6.2 Sol's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-18</sub>
-- [Nuitka: Compile Python Into a Standalone Executable](https://realpython.com/nuitka) — Learn to compile Python into a standalone executable with Nuitka. Compare standalone and onefile builds, test speed, and see when PyInstaller fits better.  
-  <sub>Source: Real Python · Discovered: 2026-11-18</sub>
-- [Quiz: Nuitka: Compile Python Into a Standalone Executable](https://realpython.com/quizzes/nuitka) — Test your understanding of compiling Python with Nuitka, from standalone and onefile builds to speedups and when PyInstaller fits better.  
-  <sub>Source: Real Python · Discovered: 2026-11-18</sub>
-- [Python Bindings: Calling C or C++ From Python](https://realpython.com/python-bindings-overview) — Learn how Python bindings let you call C or C++ code from Python, and compare tools like ctypes, CFFI, PyBind11, and Cython.  
-  <sub>Source: Real Python · Discovered: 2026-11-17</sub>
-- [Quiz: Understanding Python Namespace Packages](https://realpython.com/quizzes/understanding-python-namespace-packages) — Test your understanding of Python namespace packages, how they differ from regular packages, and how to build, publish, and install them with uv.  
-  <sub>Source: Real Python · Discovered: 2026-11-17</sub>
 
 ## How updates work
 

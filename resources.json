@@ -112,6 +112,14 @@
     "description": "DRF JWT AUTHENTICATION MANAGEMENT SYSTEM YouTube"
   },
   {
+    "title": "Quiz: Python's Magic Methods: Leverage Their Power in Your Classes",
+    "url": "https://realpython.com/quizzes/python-magic-methods",
+    "source": "Real Python",
+    "category": "Courses \u0026 Training",
+    "discovered": "2026-12-25T12:00:00Z",
+    "description": "In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to customize the behavior of your classes."
+  },
+  {
     "title": "Providing Multiple Constructors in Your Python Classes",
     "url": "https://realpython.com/python-multiple-constructors",
     "source": "Real Python",
@@ -408,6 +416,22 @@
     "description": "Learn how to test Python code with unittest, doctest, pytest, and mock objects. Set up continuous integration with GitHub Actions and Docker."
   },
   {
+    "title": "Build Robust Continuous Integration With Docker and Friends",
+    "url": "https://realpython.com/docker-continuous-integration",
+    "source": "Real Python",
+    "category": "Deployment \u0026 Performance",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "Build a robust Docker continuous integration pipeline for a Python web app with Flask and Redis, using Docker Compose and GitHub Actions."
+  },
+  {
+    "title": "Profiling in Python: How to Find Performance Bottlenecks",
+    "url": "https://realpython.com/python-profiling",
+    "source": "Real Python",
+    "category": "Deployment \u0026 Performance",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "Learn Python profiling with timeit, cProfile, Pyinstrument, and perf to find performance bottlenecks in your code before you start optimizing it."
+  },
+  {
     "title": "Quiz: Caching in Python Using the LRU Cache Strategy",
     "url": "https://realpython.com/quizzes/lru-cache-python",
     "source": "Real Python",
@@ -488,6 +512,14 @@
     "description": "Building and Scaling an AI Startup with Async Django | Dr. Piotr Gryko YouTube"
   },
   {
+    "title": "Build a fully production ready machine learning app with Python Django, React, and Docker - Towards Data Science",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTmJzaTNMcG5XNktuNkhiYmprbG9lRUZDZV9iZ0l2bDVjc0JYbUFncEZqWlNQRWtDNGROcXJ5c0dNQVZVMzBCakNyb1RvbElqNmFIei1raVRjNkJrRUVHRFpnOGhCVHBRRVUtODlwNU81Um54c0xhN1JyUGxTY3lKQWtTcVdQd3RsRmJSbUVSZXlWNFFCeDIyX2g1Q1ExcV9ST2ZiVWU3OG5Xb3FRSEUzNjlTcGlXN2xobm9PRGI5T1ZNZ1g3UmE5ckVQaUc?oc=5",
+    "source": "Google News search: Django REST framework YouTube",
+    "category": "Deployment \u0026 Performance",
+    "discovered": "2020-09-03T07:00:00Z",
+    "description": "Build a fully production ready machine learning app with Python Django, React, and Docker Towards Data Science"
+  },
+  {
     "title": "Django documentation",
     "url": "https://docs.djangoproject.com",
     "source": "Curated starter list",
@@ -502,6 +534,70 @@
     "category": "Official Documentation",
     "discovered": "2026-10-30T05:42:46.45323262Z",
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
+  },
+  {
+    "title": "Quiz: Python Bindings: Calling C or C++ From Python",
+    "url": "https://realpython.com/quizzes/python-bindings-overview",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-25T12:00:00Z",
+    "description": "Test your understanding of Python bindings, from marshaling data and managing memory to calling C and C++ with ctypes, CFFI, PyBind11, and Cython."
+  },
+  {
+    "title": "Generate Beautiful QR Codes With Python",
+    "url": "https://realpython.com/python-generate-qr-code",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "Use Python to generate QR code images with Segno, then adjust their size, border, and colors, rotate them, and add animated backgrounds."
+  },
+  {
+    "title": "Hy4.1 flash Draws a Python Reading a Book",
+    "url": "https://realpython.com/ai-benchmark-hy4-1-flash",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "Explore Hy4.1 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "LBYL vs EAFP: Preventing or Handling Errors in Python",
+    "url": "https://realpython.com/python-lbyl-vs-eafp",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "Choose your Python coding style: look before you leap (LBYL) vs easier to ask forgiveness than permission (EAFP). See clear pros, cons, and examples."
+  },
+  {
+    "title": "Pydantic: Simplifying Data Validation in Python",
+    "url": "https://realpython.com/python-pydantic",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "Use Python's Pydantic library to parse, validate, and serialize data with models, custom validators, validated functions, and environment settings."
+  },
+  {
+    "title": "Python != Is Not is not: Comparing Objects in Python",
+    "url": "https://realpython.com/python-is-identity-vs-equality",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "Learn when to use the Python is, is not, ==, and != operators, and see how object identity, equality, and interning work under the hood."
+  },
+  {
+    "title": "What Does if __name__ == \"__main__\" Do in Python?",
+    "url": "https://realpython.com/if-name-main-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-24T14:00:00Z",
+    "description": "See how Python's if __name__ == \"__main__\" check runs code only when a file is executed, keeping imports clean and giving scripts a clear entry point."
+  },
+  {
+    "title": "Quiz: Pydantic: Simplifying Data Validation in Python",
+    "url": "https://realpython.com/quizzes/python-pydantic",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-24T12:00:00Z",
+    "description": "In this quiz, you'll test your understanding of Pydantic, a powerful data validation library for Python. You'll revisit concepts such as working with data schemas, writing custom validators, validating function arguments, and managing sett…"
   },
   {
     "title": "AI Agent Memory in Python: A Primer",
@@ -1902,101 +1998,5 @@
     "category": "Other",
     "discovered": "2026-11-20T14:00:00Z",
     "description": "Real Python's weekly AI news for November 14–20, 2026, explained in plain language: Cheaper GPT-6.2, a Poisoned AI Toolkit, and Gemini 4 Neon."
-  },
-  {
-    "title": "Quiz: Python Practice Problems: Parsing CSV Files",
-    "url": "https://realpython.com/quizzes/python-interview-problem-parsing-csv-files",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-20T12:00:00Z",
-    "description": "Practice parsing CSV files in Python with the csv module, generators, pytest, and pandas, and get ready to discuss your solutions in an interview."
-  },
-  {
-    "title": "Build an AI Agent From Scratch in Python: The Agentic Loop",
-    "url": "https://realpython.com/agentic-loop",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-19T14:00:00Z",
-    "description": "Learn how the agentic loop works by building a Python AI agent from scratch, with conversation context and tool calling in about 90 lines of code."
-  },
-  {
-    "title": "Data Management With Python, SQLite, and SQLAlchemy",
-    "url": "https://realpython.com/python-sqlite-sqlalchemy",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-19T14:00:00Z",
-    "description": "Store and retrieve data with Python, SQLite, and SQLAlchemy. You'll compare flat files with SQL and work with your data as Python objects."
-  },
-  {
-    "title": "Hy4 flash Draws a Python Reading a Book",
-    "url": "https://realpython.com/ai-benchmark-hy4-flash",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-19T14:00:00Z",
-    "description": "Explore Hy4 flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-    "title": "Quiz: Exploring the Python math Module",
-    "url": "https://realpython.com/quizzes/exploring-python-math-module",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-19T12:00:00Z",
-    "description": "Test your knowledge of Python's math module, from constants and rounding to logarithms, gcd(), and isqrt(), plus how it compares with cmath and NumPy."
-  },
-  {
-    "title": "Combining Data in pandas With merge(), .join(), and concat()",
-    "url": "https://realpython.com/pandas-merge-join-and-concat",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-18T14:00:00Z",
-    "description": "Learn how to combine data in pandas with merge(), .join(), and concat(), and when to use each one to unify your Series and DataFrame objects."
-  },
-  {
-    "title": "GPT-6.2 Astra Draws a Python Reading a Book",
-    "url": "https://realpython.com/ai-benchmark-gpt-6-2-astra",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-18T14:00:00Z",
-    "description": "Explore GPT-6.2 Astra's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-    "title": "GPT-6.2 Sol Draws a Python Reading a Book",
-    "url": "https://realpython.com/ai-benchmark-gpt-6-2-sol",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-18T14:00:00Z",
-    "description": "Explore GPT-6.2 Sol's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-    "title": "Nuitka: Compile Python Into a Standalone Executable",
-    "url": "https://realpython.com/nuitka",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-18T14:00:00Z",
-    "description": "Learn to compile Python into a standalone executable with Nuitka. Compare standalone and onefile builds, test speed, and see when PyInstaller fits better."
-  },
-  {
-    "title": "Quiz: Nuitka: Compile Python Into a Standalone Executable",
-    "url": "https://realpython.com/quizzes/nuitka",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-18T12:00:00Z",
-    "description": "Test your understanding of compiling Python with Nuitka, from standalone and onefile builds to speedups and when PyInstaller fits better."
-  },
-  {
-    "title": "Python Bindings: Calling C or C++ From Python",
-    "url": "https://realpython.com/python-bindings-overview",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-17T14:00:00Z",
-    "description": "Learn how Python bindings let you call C or C++ code from Python, and compare tools like ctypes, CFFI, PyBind11, and Cython."
-  },
-  {
-    "title": "Quiz: Understanding Python Namespace Packages",
-    "url": "https://realpython.com/quizzes/understanding-python-namespace-packages",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-17T12:00:00Z",
-    "description": "Test your understanding of Python namespace packages, how they differ from regular packages, and how to build, publish, and install them with uv."
   }
 ]
