@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-25 12:12 UTC  
+**Last updated:** 2026-12-26 11:40 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [Python's Magic Methods: Leverage Their Power in Your Classes](https://realpython.com/python-magic-methods) — Learn what Python magic methods are and how to use them to customize your classes, from object creation and operator overloading to context managers.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
 - [Quiz: Python's Magic Methods: Leverage Their Power in Your Classes](https://realpython.com/quizzes/python-magic-methods) — In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to customize the behavior of your classes.  
   <sub>Source: Real Python · Discovered: 2026-12-25</sub>
 - [Providing Multiple Constructors in Your Python Classes](https://realpython.com/python-multiple-constructors) — Learn how to give your Python classes multiple constructors using optional arguments, type checks, class methods, and single-dispatch methods.  
@@ -163,6 +165,16 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Anthropic's New AI Models Can Break Apps Built on Old Models](https://realpython.com/ai-news-weekly-2026-12-25) — Real Python's weekly AI news for December 19–25, 2026, explained in plain language: New Claude Models, a Hidden Password Stealer, and Gemini Helium.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
+- [Python Callables: Make Objects Callable With .__call__()](https://realpython.com/python-callable-instances) — Learn what makes functions and objects callable in Python, then add .__call__() to your own classes to build counters, caches, and decorators.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
+- [Python Stacks, Queues, and Priority Queues in Practice](https://realpython.com/queue-in-python) — Learn how to build a queue in Python, choose between FIFO, LIFO, and priority queues, and use thread-safe, async, and distributed queues.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
+- [Python's unittest: Writing Unit Tests for Your Code](https://realpython.com/python-unittest) — Learn to use the Python unittest framework to write and run unit tests for your code with test cases, fixtures, test suites, and assert methods.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
+- [Sorting Algorithms in Python](https://realpython.com/sorting-algorithms-python) — Learn five sorting algorithms in Python, from bubble sort to Timsort, and see how Big O notation and recursion shape their performance.  
+  <sub>Source: Real Python · Discovered: 2026-12-25</sub>
 - [Quiz: Python Bindings: Calling C or C++ From Python](https://realpython.com/quizzes/python-bindings-overview) — Test your understanding of Python bindings, from marshaling data and managing memory to calling C and C++ with ctypes, CFFI, PyBind11, and Cython.  
   <sub>Source: Real Python · Discovered: 2026-12-25</sub>
 - [Generate Beautiful QR Codes With Python](https://realpython.com/python-generate-qr-code) — Use Python to generate QR code images with Segno, then adjust their size, border, and colors, rotate them, and add animated backgrounds.  
@@ -517,18 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-11-24</sub>
 - [Quiz: Plotting Declarative Charts With Altair](https://realpython.com/quizzes/plotting-declarative-charts-with-altair) — Test your knowledge of Altair, from marks and encoding channels to linked interactive charts and HTML export, in this quick Python quiz.  
   <sub>Source: Real Python · Discovered: 2026-11-24</sub>
-- [Quiz: Python Conditional Statements](https://realpython.com/quizzes/python-conditional-statements) — Test your understanding of Python conditional statements. You'll practice using if, elif, and else to control the flow of your programs.  
-  <sub>Source: Real Python · Discovered: 2026-11-24</sub>
-- [DaisyRose 27B Draws a Python Reading a Book](https://realpython.com/ai-benchmark-daisyrose-27b) — Explore DaisyRose 27B's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-22</sub>
-- [Top Python Game Engines](https://realpython.com/top-python-game-engines) — Explore the top Python game engines, code a basic example and a full game in each, and learn the strengths and weaknesses of every engine.  
-  <sub>Source: Real Python · Discovered: 2026-11-22</sub>
-- [Gemini 4 Neon Draws a Python Reading a Book](https://realpython.com/ai-benchmark-gemini-4-neon) — Explore Gemini 4 Neon's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-21</sub>
-- [Inkling 2 Mini Draws a Python Reading a Book](https://realpython.com/ai-benchmark-inkling-2-mini) — Explore Inkling 2 Mini's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-11-21</sub>
-- [OpenAI Cuts the Price of Its Best AI Model by 20 Percent](https://realpython.com/ai-news-weekly-2026-11-20) — Real Python's weekly AI news for November 14–20, 2026, explained in plain language: Cheaper GPT-6.2, a Poisoned AI Toolkit, and Gemini 4 Neon.  
-  <sub>Source: Real Python · Discovered: 2026-11-20</sub>
 
 ## How updates work
 
