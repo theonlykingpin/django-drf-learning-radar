@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-26 11:40 UTC  
+**Last updated:** 2026-12-27 11:47 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -90,6 +90,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Google News search: Django REST framework course training · Discovered: 2025-12-19</sub>
 - [Learning Path: Python Coding With AI](https://realpython.com/learning-paths/coding-with-ai) — Use AI coding assistants to write, review, and debug Python code faster. Choose an editor-based assistant like Cursor or a terminal-based one like Claude Code, then make it part of your daily workflow.  
   <sub>Source: Real Python · Discovered: 2025-12-07</sub>
+- [Inside DRF Luftrettung’s hoistAR simulator: Elevating safety in helicopter rescue training - Vertical Mag](https://news.google.com/rss/articles/CBMidEFVX3lxTE96bEd2b001cUxGTVNyZXhjUVpxYjlrR1BsTkREdXlGcTdadl9hV182R3F1TnhDRzJpSkNxM19sQzVnNFE2VWozaFBZSzFYeXMwQjU4Ry1kQ2FZdWNZNVQyeXlWSnJuenFTTVRVRW5DSmRvbk0t?oc=5) — Inside DRF Luftrettung’s hoistAR simulator: Elevating safety in helicopter rescue training Vertical Mag  
+  <sub>Source: Google News search: Django REST framework course training · Discovered: 2025-08-28</sub>
 - [Learning Path: Ace Your Python Coding Interview](https://realpython.com/learning-paths/python-interview) — Prepare for Python coding interviews with practice problems, tips for standing out, and resources from top PyCon talks and Python books.  
   <sub>Source: Real Python · Discovered: 2024-11-14</sub>
 - [Learning Path: Create Graphical User Interfaces (GUI)](https://realpython.com/learning-paths/python-gui-programming) — Build Python GUI applications with Tkinter, PyQt, wxPython, and Kivy. Learn layouts, event handling, threading, and database integration.  
@@ -102,6 +104,12 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2024-11-14</sub>
 - [Learning Path: Testing and Continuous Integration](https://realpython.com/learning-paths/test-your-python-apps) — Learn how to test Python code with unittest, doctest, pytest, and mock objects. Set up continuous integration with GitHub Actions and Docker.  
   <sub>Source: Real Python · Discovered: 2024-11-14</sub>
+- [DRF Luftrettung starts initial professional helicopter pilot training - Vertical Mag](https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ2RFSFhoWEU0NDRrWnFfbUdsb3Fia0ktM1JsWnZLcEZoOTREMVQ4VW40V0pHeUhNVVRpVTNzRTgwVjhSekhaNzlCLTIzeHhLaDJjRUJYdV9iRXBVRDdVemhfT29MZDhMekFDbVlKS0FaWjNQaHd6c3B3bGRpVVZFbEQtR014NUVjc1RsaVFHcmt2UHl0VHZWU1U4UzUwZTJzcldneUhzVERPSjAxT2c?oc=5) — DRF Luftrettung starts initial professional helicopter pilot training Vertical Mag  
+  <sub>Source: Google News search: Django REST framework course training · Discovered: 2022-09-06</sub>
+- [Reiser & DRF Luftrettung Raise Training’s Safety and Efficiency - Halldale Group](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNnZFU3hNSFFuN01yUk51SXdVWG1qQlYybnlIOVVVYUxRbm11enZYMXBJcVY0U19SZEtkMjZzM2k3TUlfLVlXXzlQMTVDWV9IaE9IeEExc1VsNVQ3WnhfU1VTT0dnMzV4akxqT2VCRkV0b3ZweDZiYlNXdjdYVTZ0eWFpOS00Z2dUa09NaVJuT2hPZ084bnBGUF9MZy1hNk5fR2hIS2hDbm9oQlYxU2NPLVFuUlc?oc=5) — Reiser & DRF Luftrettung Raise Training’s Safety and Efficiency Halldale Group  
+  <sub>Source: Google News search: Django REST framework course training · Discovered: 2022-08-17</sub>
+- [DRF Offering Basic Mediation Training For Attorneys - Jamaica Information Service (JIS)](https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbEJrRngxdUkzWnp2XzlPNzhYc2IwU3Q2bHhmVHd4R2VnWi1yc01FOVAzZ3hoZWp1cUJ3VG1JcEFLUDBqcFJiZnNxTlA3LUo5RnpQaU83WWlhY1hTWVpxblFHZS1lQlZCdVU0RmY2SDdlOEdZeWFERGVYTQ?oc=5) — DRF Offering Basic Mediation Training For Attorneys Jamaica Information Service (JIS)  
+  <sub>Source: Google News search: Django REST framework course training · Discovered: 2021-08-23</sub>
 
 ## API Security & Authentication
 
@@ -165,6 +173,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Kimi K3.2 Flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-kimi-k3-2-flash) — Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-26</sub>
 - [Anthropic's New AI Models Can Break Apps Built on Old Models](https://realpython.com/ai-news-weekly-2026-12-25) — Real Python's weekly AI news for December 19–25, 2026, explained in plain language: New Claude Models, a Hidden Password Stealer, and Gemini Helium.  
   <sub>Source: Real Python · Discovered: 2026-12-25</sub>
 - [Python Callables: Make Objects Callable With .__call__()](https://realpython.com/python-callable-instances) — Learn what makes functions and objects callable in Python, then add .__call__() to your own classes to build counters, caches, and decorators.  
@@ -519,16 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-11-26</sub>
 - [LLM Evaluation in Python: Build an Eval Harness From Scratch](https://realpython.com/llm-evaluation) — Build an LLM evaluation harness in Python that scores model outputs with code-based checks and an LLM judge you calibrate against human labels.  
   <sub>Source: Real Python · Discovered: 2026-11-25</sub>
-- [The No AI Slop Manifesto: A Pledge to Own What Agents Ship](https://realpython.com/no-ai-slop-manifesto) — The No AI Slop Manifesto explained: what the slop manifesto says, why it appeared now, and what its beliefs mean for Python developers using AI.  
-  <sub>Source: Real Python · Discovered: 2026-11-25</sub>
-- [Quiz: LLM Evaluation in Python: Build an Eval Harness From Scratch](https://realpython.com/quizzes/llm-evaluation) — Test your understanding of LLM evaluation in Python, from rubrics and code checks to LLM judges, calibration, and release gates.  
-  <sub>Source: Real Python · Discovered: 2026-11-25</sub>
-- [Quiz: The No AI Slop Manifesto: A Pledge to Own What Agents Ship](https://realpython.com/quizzes/no-ai-slop-manifesto) — Check what you know about the No AI Slop Manifesto, from how it defines slop to owning AI code and what critics dispute.  
-  <sub>Source: Real Python · Discovered: 2026-11-25</sub>
-- [Conditional Statements in Python](https://realpython.com/python-conditional-statements) — Master Python conditional statements: write if, elif, and else blocks, and build the complex decision-making logic your programs need.  
-  <sub>Source: Real Python · Discovered: 2026-11-24</sub>
-- [Quiz: Plotting Declarative Charts With Altair](https://realpython.com/quizzes/plotting-declarative-charts-with-altair) — Test your knowledge of Altair, from marks and encoding channels to linked interactive charts and HTML export, in this quick Python quiz.  
-  <sub>Source: Real Python · Discovered: 2026-11-24</sub>
 
 ## How updates work
 
