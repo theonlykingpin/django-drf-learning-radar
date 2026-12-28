@@ -576,6 +576,94 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Build a Maze Solver in Python Using Graphs",
+    "url": "https://realpython.com/python-maze-solver",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T14:00:00Z",
+    "description": "Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG."
+  },
+  {
+    "title": "Build Conway's Game of Life With Python",
+    "url": "https://realpython.com/conway-game-of-life-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T14:00:00Z",
+    "description": "Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal."
+  },
+  {
+    "title": "Full Stack Python: Why JavaScript Is Worth Learning",
+    "url": "https://realpython.com/full-stack-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T14:00:00Z",
+    "description": "Full stack Python keeps your backend in Python and adds the JavaScript your pages run on. Here's why it's worth learning, and where to start on RealJS."
+  },
+  {
+    "title": "Image Processing With the Python Pillow Library",
+    "url": "https://realpython.com/image-processing-with-the-python-pillow-library",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T14:00:00Z",
+    "description": "Learn how to use the Python Pillow library to crop, rotate, filter, and segment images, then create GIF animations with NumPy."
+  },
+  {
+    "title": "Python and TOML: Read, Write, and Configure With tomllib",
+    "url": "https://realpython.com/python-toml",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T14:00:00Z",
+    "description": "Learn how to read, write, and manage TOML files in Python using tomllib and tomli. Parse config data, validate settings, and support pyproject.toml."
+  },
+  {
+    "title": "Python's raise: Effectively Raising Exceptions in Your Code",
+    "url": "https://realpython.com/python-raise-exception",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T14:00:00Z",
+    "description": "Learn how to use Python's raise statement to trigger built-in and custom exceptions, chain and reraise errors, and write robust, maintainable code."
+  },
+  {
+    "title": "What Is Python's __init__.py For?",
+    "url": "https://realpython.com/python-init-py",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T14:00:00Z",
+    "description": "Learn to declare packages with Python's __init__.py, set package variables, simplify imports, and understand what happens if this module is missing."
+  },
+  {
+    "title": "Quiz: Full Stack Python: Why JavaScript Is Worth Learning",
+    "url": "https://realpython.com/quizzes/full-stack-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T12:00:00Z",
+    "description": "Check how well you can spot the JavaScript traps in a full stack Python app, from a missing await to fetch() errors and choosing htmx."
+  },
+  {
+    "title": "Quiz: Python Development in Visual Studio Code",
+    "url": "https://realpython.com/quizzes/python-development-visual-studio-code",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T12:00:00Z",
+    "description": "Test your knowledge of Python development in VS Code, from extensions and workspace settings to linting, testing, debugging, and Git."
+  },
+  {
+    "title": "Quiz: Python Keywords: An Introduction",
+    "url": "https://realpython.com/quizzes/python-keywords",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-28T12:00:00Z",
+    "description": "In this quiz, you'll test your understanding of Python keywords and soft keywords. These reserved words have specific functions and restrictions in Python, and understanding how to use them correctly is fundamental for building Python prog…"
+  },
+  {
+    "title": "Quiz: SimPy: Simulating Real-World Processes With Python",
+    "url": "https://realpython.com/quizzes/simpy-simulating-with-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-27T12:00:00Z",
+    "description": "Test your SimPy skills. Model resources, processes, and arrivals in Python, then tune the parameters to cut wait times in a simulated system."
+  },
+  {
     "title": "Kimi K3.2 Flash Draws a Python Reading a Book",
     "url": "https://realpython.com/ai-benchmark-kimi-k3-2-flash",
     "source": "Real Python",
@@ -1910,93 +1998,5 @@
     "category": "Other",
     "discovered": "2026-12-02T12:00:00Z",
     "description": "Test your understanding of how an AI agent works in Python, from the harness and conversation context to tool calls and the agentic loop."
-  },
-  {
-    "title": "Python Microservices With gRPC",
-    "url": "https://realpython.com/python-microservices-grpc",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-01T14:00:00Z",
-    "description": "Learn to build robust, developer-friendly Python microservices with gRPC and Kubernetes, then add interceptors, integration tests, and TLS."
-  },
-  {
-    "title": "Step 5 Draws a Python Reading a Book",
-    "url": "https://realpython.com/ai-benchmark-step-5",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-01T14:00:00Z",
-    "description": "Explore Step 5's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-    "title": "Quiz: Using Python for Data Analysis",
-    "url": "https://realpython.com/quizzes/using-python-for-data-analysis",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-01T12:00:00Z",
-    "description": "Test your understanding of a Python data analysis workflow, from cleansing data with pandas to running a linear regression with scikit-learn."
-  },
-  {
-    "title": "Generating Python Tests With AI: A Suite You Can Trust",
-    "url": "https://realpython.com/ai-python-test-generation",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-30T14:00:00Z",
-    "description": "Generating Python tests with AI can retrofit an untested project. Build a reviewed pytest suite, measure branch coverage, and check it with mutmut."
-  },
-  {
-    "title": "Quiz: Generating Python Tests With AI: A Suite You Can Trust",
-    "url": "https://realpython.com/quizzes/ai-python-test-generation",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-30T12:00:00Z",
-    "description": "Check how well you can generate Python tests with AI, from behavior tables and branch coverage to mutation testing with mutmut."
-  },
-  {
-    "title": "Quiz: What Are Python Wheels and Why Should You Care?",
-    "url": "https://realpython.com/quizzes/python-wheels",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-29T12:00:00Z",
-    "description": "Test your understanding of Python wheels, how they compare to source distributions, and how to build portable wheels for your own packages."
-  },
-  {
-    "title": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
-    "url": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-28T12:00:00Z",
-    "description": "Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments."
-  },
-  {
-    "title": "Google Sets a Deadline for AI Agents Working in Gmail",
-    "url": "https://realpython.com/ai-news-weekly-2026-11-27",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-27T14:00:00Z",
-    "description": "Real Python's weekly AI news for November 21–27, 2026, explained in plain language: Workspace Agent Rules, Claude Skills, and Stolen Prompts."
-  },
-  {
-    "title": "Quiz: Python Timer Functions: Three Ways to Monitor Your Code",
-    "url": "https://realpython.com/quizzes/python-timer",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-27T12:00:00Z",
-    "description": "Test your knowledge of Python timer functions, from time.perf_counter() to timers built with classes, context managers, and decorators."
-  },
-  {
-    "title": "Quiz: Python and TOML: Read, Write, and Configure with tomllib",
-    "url": "https://realpython.com/quizzes/python-toml",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-26T12:00:00Z",
-    "description": "Test your knowledge of TOML in Python. Review the syntax for tables and arrays, and read and write config files with tomllib, tomli_w, and tomlkit."
-  },
-  {
-    "title": "LLM Evaluation in Python: Build an Eval Harness From Scratch",
-    "url": "https://realpython.com/llm-evaluation",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-11-25T14:00:00Z",
-    "description": "Build an LLM evaluation harness in Python that scores model outputs with code-based checks and an LLM judge you calibrate against human labels."
   }
 ]

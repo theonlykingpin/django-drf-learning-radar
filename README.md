@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-27 11:47 UTC  
+**Last updated:** 2026-12-28 14:16 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -173,6 +173,28 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Build a Maze Solver in Python Using Graphs](https://realpython.com/python-maze-solver) — Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Build Conway's Game of Life With Python](https://realpython.com/conway-game-of-life-python) — Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Full Stack Python: Why JavaScript Is Worth Learning](https://realpython.com/full-stack-python) — Full stack Python keeps your backend in Python and adds the JavaScript your pages run on. Here's why it's worth learning, and where to start on RealJS.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Image Processing With the Python Pillow Library](https://realpython.com/image-processing-with-the-python-pillow-library) — Learn how to use the Python Pillow library to crop, rotate, filter, and segment images, then create GIF animations with NumPy.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Python and TOML: Read, Write, and Configure With tomllib](https://realpython.com/python-toml) — Learn how to read, write, and manage TOML files in Python using tomllib and tomli. Parse config data, validate settings, and support pyproject.toml.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Python's raise: Effectively Raising Exceptions in Your Code](https://realpython.com/python-raise-exception) — Learn how to use Python's raise statement to trigger built-in and custom exceptions, chain and reraise errors, and write robust, maintainable code.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [What Is Python's __init__.py For?](https://realpython.com/python-init-py) — Learn to declare packages with Python's __init__.py, set package variables, simplify imports, and understand what happens if this module is missing.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Quiz: Full Stack Python: Why JavaScript Is Worth Learning](https://realpython.com/quizzes/full-stack-python) — Check how well you can spot the JavaScript traps in a full stack Python app, from a missing await to fetch() errors and choosing htmx.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Quiz: Python Development in Visual Studio Code](https://realpython.com/quizzes/python-development-visual-studio-code) — Test your knowledge of Python development in VS Code, from extensions and workspace settings to linting, testing, debugging, and Git.  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Quiz: Python Keywords: An Introduction](https://realpython.com/quizzes/python-keywords) — In this quiz, you'll test your understanding of Python keywords and soft keywords. These reserved words have specific functions and restrictions in Python, and understanding how to use them correctly is fundamental for building Python prog…  
+  <sub>Source: Real Python · Discovered: 2026-12-28</sub>
+- [Quiz: SimPy: Simulating Real-World Processes With Python](https://realpython.com/quizzes/simpy-simulating-with-python) — Test your SimPy skills. Model resources, processes, and arrivals in Python, then tune the parameters to cut wait times in a simulated system.  
+  <sub>Source: Real Python · Discovered: 2026-12-27</sub>
 - [Kimi K3.2 Flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-kimi-k3-2-flash) — Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
   <sub>Source: Real Python · Discovered: 2026-12-26</sub>
 - [Anthropic's New AI Models Can Break Apps Built on Old Models](https://realpython.com/ai-news-weekly-2026-12-25) — Real Python's weekly AI news for December 19–25, 2026, explained in plain language: New Claude Models, a Hidden Password Stealer, and Gemini Helium.  
@@ -507,28 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-12-02</sub>
 - [Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop](https://realpython.com/quizzes/agentic-loop) — Test your understanding of how an AI agent works in Python, from the harness and conversation context to tool calls and the agentic loop.  
   <sub>Source: Real Python · Discovered: 2026-12-02</sub>
-- [Python Microservices With gRPC](https://realpython.com/python-microservices-grpc) — Learn to build robust, developer-friendly Python microservices with gRPC and Kubernetes, then add interceptors, integration tests, and TLS.  
-  <sub>Source: Real Python · Discovered: 2026-12-01</sub>
-- [Step 5 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-step-5) — Explore Step 5's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-12-01</sub>
-- [Quiz: Using Python for Data Analysis](https://realpython.com/quizzes/using-python-for-data-analysis) — Test your understanding of a Python data analysis workflow, from cleansing data with pandas to running a linear regression with scikit-learn.  
-  <sub>Source: Real Python · Discovered: 2026-12-01</sub>
-- [Generating Python Tests With AI: A Suite You Can Trust](https://realpython.com/ai-python-test-generation) — Generating Python tests with AI can retrofit an untested project. Build a reviewed pytest suite, measure branch coverage, and check it with mutmut.  
-  <sub>Source: Real Python · Discovered: 2026-11-30</sub>
-- [Quiz: Generating Python Tests With AI: A Suite You Can Trust](https://realpython.com/quizzes/ai-python-test-generation) — Check how well you can generate Python tests with AI, from behavior tables and branch coverage to mutation testing with mutmut.  
-  <sub>Source: Real Python · Discovered: 2026-11-30</sub>
-- [Quiz: What Are Python Wheels and Why Should You Care?](https://realpython.com/quizzes/python-wheels) — Test your understanding of Python wheels, how they compare to source distributions, and how to build portable wheels for your own packages.  
-  <sub>Source: Real Python · Discovered: 2026-11-29</sub>
-- [Quiz: What Are Python Asterisk and Slash Special Parameters For?](https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters) — Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.  
-  <sub>Source: Real Python · Discovered: 2026-11-28</sub>
-- [Google Sets a Deadline for AI Agents Working in Gmail](https://realpython.com/ai-news-weekly-2026-11-27) — Real Python's weekly AI news for November 21–27, 2026, explained in plain language: Workspace Agent Rules, Claude Skills, and Stolen Prompts.  
-  <sub>Source: Real Python · Discovered: 2026-11-27</sub>
-- [Quiz: Python Timer Functions: Three Ways to Monitor Your Code](https://realpython.com/quizzes/python-timer) — Test your knowledge of Python timer functions, from time.perf_counter() to timers built with classes, context managers, and decorators.  
-  <sub>Source: Real Python · Discovered: 2026-11-27</sub>
-- [Quiz: Python and TOML: Read, Write, and Configure with tomllib](https://realpython.com/quizzes/python-toml) — Test your knowledge of TOML in Python. Review the syntax for tables and arrays, and read and write config files with tomllib, tomli_w, and tomlkit.  
-  <sub>Source: Real Python · Discovered: 2026-11-26</sub>
-- [LLM Evaluation in Python: Build an Eval Harness From Scratch](https://realpython.com/llm-evaluation) — Build an LLM evaluation harness in Python that scores model outputs with code-based checks and an LLM judge you calibrate against human labels.  
-  <sub>Source: Real Python · Discovered: 2026-11-25</sub>
 
 ## How updates work
 
