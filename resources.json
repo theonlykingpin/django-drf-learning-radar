@@ -576,6 +576,14 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Quiz: Python Microservices With gRPC",
+    "url": "https://realpython.com/quizzes/python-microservices-grpc",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-29T12:00:00Z",
+    "description": "Test your understanding of Python microservices with gRPC, from protobufs and Docker to Kubernetes, interceptors, and graceful shutdowns."
+  },
+  {
     "title": "Build a Maze Solver in Python Using Graphs",
     "url": "https://realpython.com/python-maze-solver",
     "source": "Real Python",
@@ -670,6 +678,14 @@
     "category": "Other",
     "discovered": "2026-12-26T14:00:00Z",
     "description": "Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
+  },
+  {
+    "title": "Quiz: What Are Python Asterisk and Slash Special Parameters For?",
+    "url": "https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-26T12:00:00Z",
+    "description": "Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments."
   },
   {
     "title": "Anthropic's New AI Models Can Break Apps Built on Old Models",
@@ -1982,21 +1998,5 @@
     "category": "Other",
     "discovered": "2026-12-02T14:00:00Z",
     "description": "Explore Amazon Ergo's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-    "title": "GLM 5.4 Draws a Python Reading a Book",
-    "url": "https://realpython.com/ai-benchmark-glm-5-4",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-02T14:00:00Z",
-    "description": "Explore GLM 5.4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
-  },
-  {
-    "title": "Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop",
-    "url": "https://realpython.com/quizzes/agentic-loop",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-02T12:00:00Z",
-    "description": "Test your understanding of how an AI agent works in Python, from the harness and conversation context to tool calls and the agentic loop."
   }
 ]

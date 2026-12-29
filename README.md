@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-28 14:16 UTC  
+**Last updated:** 2026-12-29 13:31 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -173,6 +173,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Quiz: Python Microservices With gRPC](https://realpython.com/quizzes/python-microservices-grpc) — Test your understanding of Python microservices with gRPC, from protobufs and Docker to Kubernetes, interceptors, and graceful shutdowns.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
 - [Build a Maze Solver in Python Using Graphs](https://realpython.com/python-maze-solver) — Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG.  
   <sub>Source: Real Python · Discovered: 2026-12-28</sub>
 - [Build Conway's Game of Life With Python](https://realpython.com/conway-game-of-life-python) — Build Conway's Game of Life in Python with a curses view and a command-line interface that lets you run different life patterns in your terminal.  
@@ -196,6 +198,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 - [Quiz: SimPy: Simulating Real-World Processes With Python](https://realpython.com/quizzes/simpy-simulating-with-python) — Test your SimPy skills. Model resources, processes, and arrivals in Python, then tune the parameters to cut wait times in a simulated system.  
   <sub>Source: Real Python · Discovered: 2026-12-27</sub>
 - [Kimi K3.2 Flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-kimi-k3-2-flash) — Explore Kimi K3.2 Flash's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
+  <sub>Source: Real Python · Discovered: 2026-12-26</sub>
+- [Quiz: What Are Python Asterisk and Slash Special Parameters For?](https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters) — Test your understanding of how Python's asterisk and slash special parameters control positional-only and keyword-only arguments.  
   <sub>Source: Real Python · Discovered: 2026-12-26</sub>
 - [Anthropic's New AI Models Can Break Apps Built on Old Models](https://realpython.com/ai-news-weekly-2026-12-25) — Real Python's weekly AI news for December 19–25, 2026, explained in plain language: New Claude Models, a Hidden Password Stealer, and Gemini Helium.  
   <sub>Source: Real Python · Discovered: 2026-12-25</sub>
@@ -524,10 +528,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 - [What You Need to Know to Manage Users in Django Admin](https://realpython.com/manage-users-in-django-admin) — Learn how to manage users in Django admin safely. Protect your Python web app from permission escalation and keep user permissions tidy with groups.  
   <sub>Source: Real Python · Discovered: 2026-12-03</sub>
 - [Amazon Ergo Draws a Python Reading a Book](https://realpython.com/ai-benchmark-amazon-ergo) — Explore Amazon Ergo's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-12-02</sub>
-- [GLM 5.4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-glm-5-4) — Explore GLM 5.4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-12-02</sub>
-- [Quiz: Build an AI Agent From Scratch in Python: The Agentic Loop](https://realpython.com/quizzes/agentic-loop) — Test your understanding of how an AI agent works in Python, from the harness and conversation context to tool calls and the agentic loop.  
   <sub>Source: Real Python · Discovered: 2026-12-02</sub>
 
 ## How updates work
