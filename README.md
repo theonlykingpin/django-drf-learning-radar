@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-29 13:31 UTC  
+**Last updated:** 2026-12-30 12:50 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -144,6 +144,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Deployment & Performance
 
+- [Hands-On Linear Programming: Optimization With Python](https://realpython.com/linear-programming-python) — Learn how to solve optimization problems in Python with linear programming. Use SciPy and PuLP to define models, add constraints, and find solutions.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
 - [Build Robust Continuous Integration With Docker and Friends](https://realpython.com/docker-continuous-integration) — Build a robust Docker continuous integration pipeline for a Python web app with Flask and Redis, using Docker Compose and GitHub Actions.  
   <sub>Source: Real Python · Discovered: 2026-12-24</sub>
 - [Profiling in Python: How to Find Performance Bottlenecks](https://realpython.com/python-profiling) — Learn Python profiling with timeit, cProfile, Pyinstrument, and perf to find performance bottlenecks in your code before you start optimizing it.  
@@ -173,7 +175,21 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Quiz: Why Is It Important to Close Files in Python?](https://realpython.com/quizzes/why-close-file-python) — Test your understanding of why closing files matters in Python, from file descriptors and open file limits to buffered writes and context managers.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Python's Assignment Operator: Write Robust Assignments](https://realpython.com/python-assignment-operator) — Learn how to use Python's assignment operators to write assignment statements that create, initialize, and update variables in your code.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
+- [Python's doctest: Document and Test Your Code at Once](https://realpython.com/python-doctest) — Learn how Python's doctest module turns the usage examples in your documentation and docstrings into automated tests that keep your code reliable.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
+- [Ruff: A Modern Python Linter for Error-Free and Maintainable Code](https://realpython.com/ruff-python) — Learn how to use Ruff, an extremely fast Python linter and formatter, to check your code for errors, fix them automatically, and keep it readable.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
+- [SOLID Design Principles: Improve Object-Oriented Python Code](https://realpython.com/solid-principles-python) — Learn how to apply SOLID design principles in Python and build maintainable, reusable, and testable object-oriented code.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
+- [The Python Standard REPL: Try Out Code and Ideas Quickly](https://realpython.com/python-repl) — The Python REPL gives you instant feedback as you code. Learn to use this powerful tool to type, run, debug, edit, and explore Python interactively.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
 - [Quiz: Python Microservices With gRPC](https://realpython.com/quizzes/python-microservices-grpc) — Test your understanding of Python microservices with gRPC, from protobufs and Docker to Kubernetes, interceptors, and graceful shutdowns.  
+  <sub>Source: Real Python · Discovered: 2026-12-29</sub>
+- [Quiz: The Python Standard REPL: Try Out Code and Ideas Quickly](https://realpython.com/quizzes/python-repl) — Test your understanding of the Python standard REPL, which lets you run code interactively to try out ideas, explore libraries, and debug code.  
   <sub>Source: Real Python · Discovered: 2026-12-29</sub>
 - [Build a Maze Solver in Python Using Graphs](https://realpython.com/python-maze-solver) — Build a Python maze solver using graph algorithms from NetworkX, store mazes in a custom binary file format, and visualize the solutions with SVG.  
   <sub>Source: Real Python · Discovered: 2026-12-28</sub>
@@ -513,22 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-12-04</sub>
 - [The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE](https://realpython.com/podcasts/rpp/321) — What tools can help a data scientist explore data, manage plots, and write Python code? This week on the show, Isabel Zimmerman, Senior Software Engineer at Posit, shares how Positron brings those tasks together in a single IDE.  
   <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Async Programming in Python: From Generators to asyncio](https://realpython.com/python-async-features) — Learn how Python async programming works. Write async functions with async and await, and run slow I/O operations concurrently with asyncio.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Introducing RealJS: The Real Python Approach, Now for JavaScript](https://realpython.com/introducing-realjs) — RealJS, the JavaScript sibling of Real Python, is live. Here's why we built it, what it means for Real Python, and where Python developers can start.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Iterators and Iterables in Python: Run Efficient Iterations](https://realpython.com/python-iterators-iterables) — Learn what Python iterators and iterables are, how they differ, and how to write your own to make your data processing more efficient.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Natural Language Processing With spaCy in Python](https://realpython.com/natural-language-processing-spacy-python) — Use spaCy for natural language processing in Python. Learn tokenization, lemmatization, part-of-speech tagging, and named-entity recognition.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Python Constants: Improve Your Code's Maintainability](https://realpython.com/python-constants) — In this tutorial, you'll learn how to properly define constants in Python. By coding a bunch of practical example, you'll also learn how Python constants can improve your code's readability, reusability, and maintainability.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Python's min() and max(): Find Smallest and Largest Values](https://realpython.com/python-min-and-max) — Use Python's max() and min() to find the largest and smallest values, customize comparisons with a key function, and handle empty iterables.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [What You Need to Know to Manage Users in Django Admin](https://realpython.com/manage-users-in-django-admin) — Learn how to manage users in Django admin safely. Protect your Python web app from permission escalation and keep user permissions tidy with groups.  
-  <sub>Source: Real Python · Discovered: 2026-12-03</sub>
-- [Amazon Ergo Draws a Python Reading a Book](https://realpython.com/ai-benchmark-amazon-ergo) — Explore Amazon Ergo's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-12-02</sub>
 
 ## How updates work
 
