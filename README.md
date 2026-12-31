@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-30 12:50 UTC  
+**Last updated:** 2026-12-31 13:06 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -175,6 +175,24 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Build a Python Turtle Game: Space Invaders Clone](https://realpython.com/build-python-turtle-game-space-invaders-clone) — Build a Python turtle game by coding a Space Invaders clone. You'll create sprites, handle key presses, detect collisions, and write a game loop.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Build a Quiz Application With Python](https://realpython.com/python-quiz-application) — Build a Python quiz application for the terminal that asks multiple-choice questions, keeps score, gives hints, and explains the answers.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Bytes Objects: Handling Binary Data in Python](https://realpython.com/python-bytes) — Learn how to use Python bytes objects to handle binary data, convert between bytes and strings, and read binary files, with hands-on examples.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Learn IP Address Concepts With Python's ipaddress Module](https://realpython.com/python-ipaddress-module) — Inspect and manipulate IP addresses as Python objects with Python's ipaddress module, and learn the composition pattern behind its API.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [NumPy's max() and maximum(): Find Extreme Values in Arrays](https://realpython.com/numpy-max-maximum) — Learn how to use NumPy's max() and maximum() functions to find extreme values in arrays, handle missing data, and compare arrays with broadcasting.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Python's assert: Debug and Test Your Code Like a Pro](https://realpython.com/python-assert-statement) — Use Python's assert statement to document, debug, and test your code, and learn why you shouldn't rely on assertions to validate data in production.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Python's reduce(): From Functional to Pythonic Style](https://realpython.com/python-reduce-function) — Learn how Python's reduce() works and how to use it effectively. You'll also explore modern, Pythonic tools that can replace it in your code.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Structural Pattern Matching in Python](https://realpython.com/structural-pattern-matching) — Learn structural pattern matching in Python, from the match statement and its pattern types to practical uses and common pitfalls to avoid.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
+- [Quiz: Python Bytes](https://realpython.com/quizzes/python-bytes) — In this quiz, you'll test your understanding of Python bytes objects. By working through this quiz, you'll revisit the key concepts related to this low-level data type.  
+  <sub>Source: Real Python · Discovered: 2026-12-30</sub>
 - [Quiz: Why Is It Important to Close Files in Python?](https://realpython.com/quizzes/why-close-file-python) — Test your understanding of why closing files matters in Python, from file descriptors and open file limits to buffered writes and context managers.  
   <sub>Source: Real Python · Discovered: 2026-12-30</sub>
 - [Python's Assignment Operator: Write Robust Assignments](https://realpython.com/python-assignment-operator) — Learn how to use Python's assignment operators to write assignment statements that create, initialize, and update variables in your code.  
@@ -511,24 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-12-06</sub>
 - [MiniMax M4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-minimax-m4) — Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
   <sub>Source: Real Python · Discovered: 2026-12-05</sub>
-- [Quiz: Emacs: The Best Python Editor?](https://realpython.com/quizzes/emacs-the-best-python-editor) — Test your knowledge of Emacs for Python, from buffers and the init file to running, debugging, and committing your code without leaving the editor.  
-  <sub>Source: Real Python · Discovered: 2026-12-05</sub>
-- [Amazon Releases a Giant Coding AI That Anyone Can Download](https://realpython.com/ai-news-weekly-2026-12-04) — Real Python's weekly AI news for November 28–December 4, 2026, explained in plain language: Amazon's Open Coding AI, Qwen4 Goes Open, and Faster Code Checks.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Implementing Interfaces in Python: ABCs and Protocols](https://realpython.com/python-interface) — Learn how to implement interfaces in Python using abstract base classes, Protocols, and duck typing, and enforce method contracts cleanly.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Linked Lists in Python: An Introduction](https://realpython.com/linked-lists-python) — Learn what linked lists are in Python, when to use them for queues, stacks, and graphs, and how to implement your own or use collections.deque.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Modern Web Automation With Python and Selenium](https://realpython.com/modern-web-automation-with-python-and-selenium) — Automate the browser with Python and Selenium: headless browsing, interacting with web elements, and the Page Object Model pattern.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Python Scope and the LEGB Rule: Resolving Names in Your Code](https://realpython.com/python-scope-legb-rule) — Understanding Python's variable scope and the LEGB rule helps you avoid name collisions and unexpected behavior. Learn to manage scope and write better code.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Working With JSON Data in Python](https://realpython.com/python-json) — Use the Python json module to convert, read, write, and validate JSON data for APIs, config files, and on-disk storage.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [Quiz: Build a Command-Line To-Do App With Python and Typer](https://realpython.com/quizzes/python-typer-cli) — Test your Typer skills by revisiting how to build and test a command-line to-do app in Python with commands, arguments, and options.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
-- [The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE](https://realpython.com/podcasts/rpp/321) — What tools can help a data scientist explore data, manage plots, and write Python code? This week on the show, Isabel Zimmerman, Senior Software Engineer at Posit, shares how Positron brings those tasks together in a single IDE.  
-  <sub>Source: Real Python · Discovered: 2026-12-04</sub>
 
 ## How updates work
 
