@@ -584,6 +584,86 @@
     "description": "Official API guide and tutorials for serializers, views, authentication, permissions, and more."
   },
   {
+    "title": "Quiz: Three Ways of Storing and Accessing Lots of Images in Python",
+    "url": "https://realpython.com/quizzes/storing-images-in-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2027-01-01T12:00:00Z",
+    "description": "Test what you know about storing lots of images in Python as PNG files, in LMDB, and in HDF5, and how each method handles speed and disk space."
+  },
+  {
+    "title": "Bypassing the GIL for Parallel Processing in Python",
+    "url": "https://realpython.com/python-parallel-processing",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T14:00:00Z",
+    "description": "Learn Python parallel processing techniques that sidestep the GIL, from processes to NumPy, Cython, and ctypes, and speed up your CPU-bound code."
+  },
+  {
+    "title": "Create and Modify PDF Files in Python",
+    "url": "https://realpython.com/creating-modifying-pdf",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T14:00:00Z",
+    "description": "Use Python to create PDF files and modify them. You'll extract text, merge files, crop and rotate pages, encrypt documents, and build new PDFs."
+  },
+  {
+    "title": "Efficient String Concatenation in Python",
+    "url": "https://realpython.com/python-string-concatenation",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T14:00:00Z",
+    "description": "Learn Python string concatenation with the + and += operators, and join many strings efficiently using .join(), StringIO, and print()."
+  },
+  {
+    "title": "Model-View-Controller (MVC) in Python Web Apps: Explained With Lego",
+    "url": "https://realpython.com/lego-model-view-controller-python",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T14:00:00Z",
+    "description": "Learn how the Model-View-Controller (MVC) pattern works in Python web apps with a Lego analogy, then connect each part to concrete Flask code."
+  },
+  {
+    "title": "Python Packages: Five Real Python Favorites",
+    "url": "https://realpython.com/python-packages",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T14:00:00Z",
+    "description": "Explore five Python packages that Real Python authors use as alternatives to the standard library: pudb, requests, parse, dateutil, and typer."
+  },
+  {
+    "title": "Python's __all__: Packages, Modules, and Wildcard Imports",
+    "url": "https://realpython.com/python-all-attribute",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T14:00:00Z",
+    "description": "Learn how the Python __all__ variable controls wildcard imports, so you can choose which names your modules and packages expose as their public API."
+  },
+  {
+    "title": "When Do You Use an Ellipsis in Python?",
+    "url": "https://realpython.com/python-ellipsis",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T14:00:00Z",
+    "description": "Learn when to use the Python ellipsis literal as a placeholder for unwritten code, in type hints for tuples and callables, and to slice NumPy arrays."
+  },
+  {
+    "title": "Quiz: Python 3.14: Template Strings (T-Strings)",
+    "url": "https://realpython.com/quizzes/python-t-strings",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T12:00:00Z",
+    "description": "Evaluate your grasp of Python's t-strings, which provide a structured and secure way to handle string templates."
+  },
+  {
+    "title": "Quiz: Python's __all__: Packages, Modules, and Wildcard Imports",
+    "url": "https://realpython.com/quizzes/python-all-attribute",
+    "source": "Real Python",
+    "category": "Other",
+    "discovered": "2026-12-31T12:00:00Z",
+    "description": "Test your understanding of wildcard imports, the dunder all variable, and how to control your module and package public APIs in Python."
+  },
+  {
     "title": "Build a Python Turtle Game: Space Invaders Clone",
     "url": "https://realpython.com/build-python-turtle-game-space-invaders-clone",
     "source": "Real Python",
@@ -1918,85 +1998,5 @@
     "category": "Other",
     "discovered": "2026-12-06T14:00:00Z",
     "description": "Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise."
-  },
-  {
-    "title": "Interacting With Python",
-    "url": "https://realpython.com/interacting-with-python",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Explore the ways of interacting with Python: the REPL for quick tests, running scripts from a file, IDEs, and Jupyter Notebooks."
-  },
-  {
-    "title": "Python Timer Functions: Three Ways to Monitor Your Code",
-    "url": "https://realpython.com/python-timer",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators."
-  },
-  {
-    "title": "Pythonic Data Cleaning With pandas and NumPy",
-    "url": "https://realpython.com/python-data-cleaning-numpy-pandas",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy."
-  },
-  {
-    "title": "The Factory Method Pattern and Its Implementation in Python",
-    "url": "https://realpython.com/factory-method-python",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Use the Python factory pattern to decouple object creation from your code. Learn Factory Method's components, when to use it, and how to refactor."
-  },
-  {
-    "title": "The Ultimate List of Python YouTube Channels",
-    "url": "https://realpython.com/python-youtube-channels",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Find the best Python YouTube channels for tutorials, talks, and conference recordings, from beginner-friendly walkthroughs to expert talks."
-  },
-  {
-    "title": "Thinking Recursively in Python",
-    "url": "https://realpython.com/python-thinking-recursively",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits."
-  },
-  {
-    "title": "Using ggplot in Python: Visualizing Data With plotnine",
-    "url": "https://realpython.com/ggplot-python",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Learn how to use ggplot in Python with plotnine. Combine the elements of a grammar of graphics to build concise, consistent data visualizations."
-  },
-  {
-    "title": "Variables in Python: Usage and Best Practices",
-    "url": "https://realpython.com/python-variables",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T14:00:00Z",
-    "description": "Explore Python variables from creation to best practices, covering naming conventions, dynamic typing, scope, and type hints with examples."
-  },
-  {
-    "title": "Quiz: Python Histogram Plotting: NumPy, Matplotlib, pandas \u0026 Seaborn",
-    "url": "https://realpython.com/quizzes/python-histograms",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-06T12:00:00Z",
-    "description": "Check your understanding of Python histograms, from frequency tables and NumPy bins to plots with Matplotlib, pandas, and Seaborn."
-  },
-  {
-    "title": "MiniMax M4 Draws a Python Reading a Book",
-    "url": "https://realpython.com/ai-benchmark-minimax-m4",
-    "source": "Real Python",
-    "category": "Other",
-    "discovered": "2026-12-05T14:00:00Z",
-    "description": "Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions."
   }
 ]

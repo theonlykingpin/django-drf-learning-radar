@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2026-12-31 13:06 UTC  
+**Last updated:** 2027-01-01 13:39 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -175,6 +175,26 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Quiz: Three Ways of Storing and Accessing Lots of Images in Python](https://realpython.com/quizzes/storing-images-in-python) — Test what you know about storing lots of images in Python as PNG files, in LMDB, and in HDF5, and how each method handles speed and disk space.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [Bypassing the GIL for Parallel Processing in Python](https://realpython.com/python-parallel-processing) — Learn Python parallel processing techniques that sidestep the GIL, from processes to NumPy, Cython, and ctypes, and speed up your CPU-bound code.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [Create and Modify PDF Files in Python](https://realpython.com/creating-modifying-pdf) — Use Python to create PDF files and modify them. You'll extract text, merge files, crop and rotate pages, encrypt documents, and build new PDFs.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [Efficient String Concatenation in Python](https://realpython.com/python-string-concatenation) — Learn Python string concatenation with the + and += operators, and join many strings efficiently using .join(), StringIO, and print().  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [Model-View-Controller (MVC) in Python Web Apps: Explained With Lego](https://realpython.com/lego-model-view-controller-python) — Learn how the Model-View-Controller (MVC) pattern works in Python web apps with a Lego analogy, then connect each part to concrete Flask code.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [Python Packages: Five Real Python Favorites](https://realpython.com/python-packages) — Explore five Python packages that Real Python authors use as alternatives to the standard library: pudb, requests, parse, dateutil, and typer.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [Python's __all__: Packages, Modules, and Wildcard Imports](https://realpython.com/python-all-attribute) — Learn how the Python __all__ variable controls wildcard imports, so you can choose which names your modules and packages expose as their public API.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [When Do You Use an Ellipsis in Python?](https://realpython.com/python-ellipsis) — Learn when to use the Python ellipsis literal as a placeholder for unwritten code, in type hints for tuples and callables, and to slice NumPy arrays.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [Quiz: Python 3.14: Template Strings (T-Strings)](https://realpython.com/quizzes/python-t-strings) — Evaluate your grasp of Python's t-strings, which provide a structured and secure way to handle string templates.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
+- [Quiz: Python's __all__: Packages, Modules, and Wildcard Imports](https://realpython.com/quizzes/python-all-attribute) — Test your understanding of wildcard imports, the dunder all variable, and how to control your module and package public APIs in Python.  
+  <sub>Source: Real Python · Discovered: 2026-12-31</sub>
 - [Build a Python Turtle Game: Space Invaders Clone](https://realpython.com/build-python-turtle-game-space-invaders-clone) — Build a Python turtle game by coding a Space Invaders clone. You'll create sprites, handle key presses, detect collisions, and write a game loop.  
   <sub>Source: Real Python · Discovered: 2026-12-30</sub>
 - [Build a Quiz Application With Python](https://realpython.com/python-quiz-application) — Build a Python quiz application for the terminal that asks multiple-choice questions, keeps score, gives hints, and explains the answers.  
@@ -509,26 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-12-07</sub>
 - [Fourier Transforms With scipy.fft: Python Signal Processing](https://realpython.com/python-scipy-fft) — Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise.  
   <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [Interacting With Python](https://realpython.com/interacting-with-python) — Explore the ways of interacting with Python: the REPL for quick tests, running scripts from a file, IDEs, and Jupyter Notebooks.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [Python Timer Functions: Three Ways to Monitor Your Code](https://realpython.com/python-timer) — Use Python timer functions to measure how quickly your code runs, and build timers with classes, context managers, and decorators.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [Pythonic Data Cleaning With pandas and NumPy](https://realpython.com/python-data-cleaning-numpy-pandas) — Get started with pandas data cleaning: handle missing values, tidy messy columns, and reshape real datasets with pandas and NumPy.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [The Factory Method Pattern and Its Implementation in Python](https://realpython.com/factory-method-python) — Use the Python factory pattern to decouple object creation from your code. Learn Factory Method's components, when to use it, and how to refactor.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [The Ultimate List of Python YouTube Channels](https://realpython.com/python-youtube-channels) — Find the best Python YouTube channels for tutorials, talks, and conference recordings, from beginner-friendly walkthroughs to expert talks.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [Thinking Recursively in Python](https://realpython.com/python-thinking-recursively) — Get comfortable thinking recursively in Python by mastering recursive functions, recursive data structures, and when recursion fits.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [Using ggplot in Python: Visualizing Data With plotnine](https://realpython.com/ggplot-python) — Learn how to use ggplot in Python with plotnine. Combine the elements of a grammar of graphics to build concise, consistent data visualizations.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [Variables in Python: Usage and Best Practices](https://realpython.com/python-variables) — Explore Python variables from creation to best practices, covering naming conventions, dynamic typing, scope, and type hints with examples.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [Quiz: Python Histogram Plotting: NumPy, Matplotlib, pandas & Seaborn](https://realpython.com/quizzes/python-histograms) — Check your understanding of Python histograms, from frequency tables and NumPy bins to plots with Matplotlib, pandas, and Seaborn.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
-- [MiniMax M4 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-minimax-m4) — Explore MiniMax M4's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-12-05</sub>
 
 ## How updates work
 
