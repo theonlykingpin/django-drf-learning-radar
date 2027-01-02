@@ -4,7 +4,7 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 > Updated automatically by GitHub Actions. Discovery uses public RSS/search feeds and is not an exhaustive crawl of the internet. Check the original source for current availability, pricing, and version compatibility.
 
-**Last updated:** 2027-01-01 13:39 UTC  
+**Last updated:** 2027-01-02 12:14 UTC  
 **Unique resources:** 250
 
 ## Start here
@@ -24,6 +24,8 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Courses & Training
 
+- [What Are Mixin Classes in Python?](https://realpython.com/python-mixin) — Learn how to use Python mixin classes to write modular, reusable, and flexible code with practical examples and design tips.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
 - [Python's Magic Methods: Leverage Their Power in Your Classes](https://realpython.com/python-magic-methods) — Learn what Python magic methods are and how to use them to customize your classes, from object creation and operator overloading to context managers.  
   <sub>Source: Real Python · Discovered: 2026-12-25</sub>
 - [Quiz: Python's Magic Methods: Leverage Their Power in Your Classes](https://realpython.com/quizzes/python-magic-methods) — In this quiz, you'll test your understanding of Python's magic methods. These special methods are fundamental to object-oriented programming in Python, allowing you to customize the behavior of your classes.  
@@ -175,6 +177,26 @@ A curated, automatically refreshed directory of documentation, articles, videos,
 
 ## Other
 
+- [Build a Tic-Tac-Toe Game Engine With an AI Player in Python](https://realpython.com/tic-tac-toe-ai-python) — Build a tic-tac-toe game engine with an unbeatable AI player in Python using the minimax algorithm, then add a console front end to play against it.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [GitHub Copilot: Fly With Python at the Speed of Thought](https://realpython.com/github-copilot-python) — Learn how to use GitHub Copilot in Python to complete code, generate tests, and explore new libraries with an AI pair programmer in your editor.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [Pydantic AI: Build Type-Safe LLM Agents in Python](https://realpython.com/pydantic-ai) — Learn how to use Pydantic AI to build type-safe LLM agents in Python with structured outputs, function calling, and dependency injection patterns.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [PySimpleGUI: The Simple Way to Create a GUI With Python](https://realpython.com/pysimplegui-python) — Create a cross-platform GUI with Python and PySimpleGUI. Build an image viewer, embed Matplotlib plots, add OpenCV filters, and package your app.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [Python 3.14: Lazy Annotations](https://realpython.com/python-annotations) — Explore how Python 3.14's lazy evaluation of annotations boosts performance, fixes chronic type hinting issues, and unlocks powerful new runtime uses.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [SpaceX's New Grok 5 Model Takes On Anthropic and OpenAI](https://realpython.com/ai-news-weekly-2027-01-01) — Real Python's weekly AI news for December 26, 2026–January 1, 2027, explained in plain language: Grok 5, an AI Add-On Attack, and Encryption Advice.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [What Are Python Wheels and Why Should You Care?](https://realpython.com/python-wheels) — Learn what Python wheels are, why they make package installs faster and more stable, and how you can build your own wheels as a developer.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [Why Is It Important to Close Files in Python?](https://realpython.com/why-close-file-python) — See why it's important to close files in Python, what happens when you hit the open file limit, and how a crash can cost you unwritten data.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [Quiz: Pydantic AI: Build Type-Safe LLM Agents in Python](https://realpython.com/quizzes/pydantic-ai) — Learn the trade-offs of using Pydantic AI in production, including validation retries, structured outputs, tool usage, and token costs.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
+- [Quiz: Python Annotations](https://realpython.com/quizzes/python-annotations) — Test your knowledge of annotations and type hints, including how different Python versions evaluate them at runtime.  
+  <sub>Source: Real Python · Discovered: 2027-01-01</sub>
 - [Quiz: Three Ways of Storing and Accessing Lots of Images in Python](https://realpython.com/quizzes/storing-images-in-python) — Test what you know about storing lots of images in Python as PNG files, in LMDB, and in HDF5, and how each method handles speed and disk space.  
   <sub>Source: Real Python · Discovered: 2027-01-01</sub>
 - [Bypassing the GIL for Parallel Processing in Python](https://realpython.com/python-parallel-processing) — Learn Python parallel processing techniques that sidestep the GIL, from processes to NumPy, Cython, and ctypes, and speed up your CPU-bound code.  
@@ -507,28 +529,6 @@ A curated, automatically refreshed directory of documentation, articles, videos,
   <sub>Source: Real Python · Discovered: 2026-12-08</sub>
 - [Python import: Advanced Techniques and Tips](https://realpython.com/python-import) — Learn how the Python import system works and use it to structure your code with packages, resource files, dynamic imports, and custom importers.  
   <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [SettingWithCopyWarning in pandas: Views vs Copies](https://realpython.com/pandas-settingwithcopywarning) — Learn what the SettingWithCopyWarning meant, how views and copies work in NumPy and pandas, and how Copy-on-Write in pandas 3.0 replaces the warning.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [Split Your Dataset With scikit-learn's train_test_split()](https://realpython.com/train-test-split-python-data) — Learn why splitting your dataset matters in supervised machine learning and how to do it with train_test_split() from scikit-learn.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [Top 10 Must-Watch PyCon Talks](https://realpython.com/must-watch-pycon-talks) — Discover ten must-watch PyCon talks, from classics like Beyond PEP 8 to recent picks on Python performance, strings, and code design.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [What Does isinstance() Do in Python?](https://realpython.com/what-does-isinstance-do-in-python) — Learn what isinstance() does in Python and how to use it to check an object's type. Discover its practical uses along with its key limitations.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [Quiz: Build an AI Agent From Scratch in Python](https://realpython.com/quizzes/build-ai-agent-scratch-python) — Check your understanding of building an AI agent in Python, from the harness and conversation context to tool calls and the agentic loop.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [Quiz: Split Your Dataset With scikit-learn's train_test_split()](https://realpython.com/quizzes/train-test-split-python-data) — In this quiz, you'll test your understanding of how to use the train_test_split() function from the scikit-learn library to split your dataset into subsets for unbiased evaluation in machine learning.  
-  <sub>Source: Real Python · Discovered: 2026-12-08</sub>
-- [Python Gets a ?? Operator and Other Python News for December 2026](https://realpython.com/python-news-december-2026) — Python 3.16 gets a ?? operator, CPython's JIT loses its PEP, the community remembers Tim Peters, and a hijacked AI package hits PyPI.  
-  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
-- [Qwen4 35B A3B Draws a Python Reading a Book](https://realpython.com/ai-benchmark-qwen4-35b-a3b) — Explore Qwen4 35B A3B's Python code, turtle drawing, and responses to small tasks that check modern syntax, release knowledge, focused edits, and made-up functions.  
-  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
-- [Quiz: Get Started With Meta Muse in Python: Spark and Glimmer](https://realpython.com/quizzes/meta-muse-python) — Check your grasp of calling Muse Spark from Python, from reasoning tokens and images to tool calls, typed output, and the open Muse Glimmer.  
-  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
-- [Quiz: Python Type Checking](https://realpython.com/quizzes/python-type-checking) — In this quiz, you'll test your understanding of Python type checking. You'll revisit concepts such as type annotations, type hints, adding static types to code, running a static type checker, and enforcing types at runtime. This knowledge …  
-  <sub>Source: Real Python · Discovered: 2026-12-07</sub>
-- [Fourier Transforms With scipy.fft: Python Signal Processing](https://realpython.com/python-scipy-fft) — Learn how to use Python's scipy.fft module to apply the Fourier transform, view a signal's frequency spectrum, and filter out unwanted noise.  
-  <sub>Source: Real Python · Discovered: 2026-12-06</sub>
 
 ## How updates work
 
